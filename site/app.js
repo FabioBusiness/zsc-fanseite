@@ -144,7 +144,7 @@ function gameRow(g) {
   return `<li class="game ${r ? "game--" + r : ""} ${g.hasDetail ? "game--link" : ""}"><${tag} class="game__in"${href}>
     <span class="game__date">${esc(dateFmt.format(d))}<br><small>${esc(g.time)}</small></span>
     <span class="game__team game__team--home ${g.home === TEAM ? "is-zsc" : ""}"><span>${esc(g.home)}</span>${logo(g.home)}</span>
-    <span class="game__score">${g.played ? `${g.homeScore}:${g.guestScore}<small>${suffix(g)}</small>` : "–:–"}</span>
+    <span class="game__score">${g.played ? `${g.homeScore}:${g.guestScore}<small>${suffix(g)}</small>` : "–:–"}${state.highlights?.[g.id] ? `<span class="game__video" title="Video-Zusammenfassung vorhanden">▶ Video</span>` : ""}</span>
     <span class="game__team ${g.guest === TEAM ? "is-zsc" : ""}">${logo(g.guest)}<span>${esc(g.guest)}</span></span>
   </${tag}></li>`;
 }
@@ -169,7 +169,8 @@ async function showGame(id) {
       </div>
       <p class="gd-periods">${esc(g.periods.replace(/ \/ n\.[VP]/, ""))}</p>
       <p class="gd-meta" id="gd-meta"></p>
-    </div>`;
+    </div>
+    ${videoBlock(state.highlights?.[g.id])}`;
   $("#gd-verlauf").innerHTML = `<p class="muted">Lade Spieldaten…</p>`;
   $("#gd-statistik").innerHTML = "";
   let d;
@@ -178,6 +179,19 @@ async function showGame(id) {
   $("#gd-meta").textContent = meta;
   renderTimeline(g, d);
   renderGameStats(g, d);
+}
+
+// Video-Zusammenfassung vom YouTube-Kanal der National League
+function videoBlock(v) {
+  if (!v) return "";
+  const url = `https://www.youtube.com/watch?v=${encodeURIComponent(v.videoId)}`;
+  return `<div class="wrap gd-video">
+    <div class="gd-video__frame">
+      <iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.videoId)}" title="${esc(v.title)}" loading="lazy"
+        allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+    <p class="gd-video__src">Zusammenfassung: <a href="${url}" target="_blank" rel="noopener">${esc(v.title)} ↗</a> · Quelle: National League auf YouTube</p>
+  </div>`;
 }
 
 function renderTimeline(g, d) {
@@ -463,10 +477,11 @@ async function main() {
   applyView(location.hash.startsWith("#spiel-") ? "spiel" : VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : "start");
   firstView = false;
   addEventListener("hashchange", showView);
-  const [standings, games, players, news, meta, logos] = await Promise.all(
-    ["standings", "games", "players", "news", "meta", "logos"].map((n) => load(n).catch(() => null))
+  const [standings, games, players, news, meta, logos, highlights] = await Promise.all(
+    ["standings", "games", "players", "news", "meta", "logos", "highlights"].map((n) => load(n).catch(() => null))
   );
   state.logos = logos || {};
+  state.highlights = highlights || {};
   if (games) { state.games = games; renderHero(games); renderGames(); }
   if (standings) renderStandings(standings);
   if (standings || players) renderQuickStats(standings || [], players);

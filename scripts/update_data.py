@@ -515,6 +515,59 @@ def update_logos():
     return old
 
 
+# ---------- Video-Zusammenfassungen (YouTube-Kanal der National League) ----------
+
+YT_FEED = "https://www.youtube.com/feeds/videos.xml?channel_id=UCpcNPLRXF-DU2YzNAinU9wQ"
+
+# Stichworte, an denen man einen Club im Videotitel erkennt
+TEAM_KEYS = {
+    "ZSC Lions": ["zsc", "zürich", "zurich"],
+    "EV Zug": ["zug"],
+    "HC Davos": ["davos", "hcd"],
+    "SC Bern": ["bern", "scb"],
+    "HC Lugano": ["lugano"],
+    "Lausanne HC": ["lausanne"],
+    "Genève-Servette HC": ["genève", "geneve", "servette", "gshc"],
+    "Fribourg-Gottéron": ["fribourg", "gottéron", "gotteron"],
+    "EHC Biel-Bienne": ["biel", "bienne"],
+    "EHC Kloten": ["kloten"],
+    "HC Ambri-Piotta": ["ambri", "ambrì"],
+    "SCL Tigers": ["tigers", "langnau"],
+    "SC Rapperswil-Jona Lakers": ["rapperswil", "lakers", "scrj"],
+    "HC Ajoie": ["ajoie"],
+}
+
+
+def _has_team(title, team):
+    t = title.lower()
+    return any(re.search(r"(?<![a-zà-ü])" + re.escape(k) + r"(?![a-zà-ü])", t) for k in TEAM_KEYS.get(team, []))
+
+
+def get_highlights(games):
+    """Ordnet neue Videos aus dem Kanal-Feed den gespielten Spielen zu.
+    Der Feed zeigt nur die letzten ~15 Videos, darum werden alte Treffer behalten."""
+    path = OUT / "highlights.json"
+    known = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    xml = fetch(YT_FEED)
+    entries = []
+    for e in re.findall(r"<entry>(.*?)</entry>", xml, re.S):
+        vid = first(r"<yt:videoId>([^<]+)</yt:videoId>", e)
+        title = html.unescape(first(r"<title>([^<]*)</title>", e) or "")
+        pub = first(r"<published>([^<]+)</published>", e)
+        if vid and pub:
+            entries.append({"videoId": vid, "title": title, "published": pub[:10]})
+    for g in games:
+        if not g.get("played") or g["id"] in known or g["home"] not in TEAM_KEYS or g["guest"] not in TEAM_KEYS:
+            continue
+        day = datetime.fromisoformat(g["date"]).date()
+        for v in entries:
+            pub = datetime.fromisoformat(v["published"]).date()
+            if 0 <= (pub - day).days <= 3 and _has_team(v["title"], g["home"]) and _has_team(v["title"], g["guest"]):
+                known[g["id"]] = v
+                break
+    return known
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     jobs = {
@@ -530,6 +583,12 @@ def main():
             data = fn()
             if name == "games":
                 update_game_details(data)
+                try:
+                    hl = get_highlights(data)
+                    (OUT / "highlights.json").write_text(json.dumps(hl, ensure_ascii=False, indent=1), encoding="utf-8")
+                    print(f"ok   highlights ({len(hl)})")
+                except Exception as e:
+                    print(f"FAIL highlights: {e}", file=sys.stderr)
             (OUT / f"{name}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
             print(f"ok   {name}")
         except Exception as e:  # alte Daten bleiben stehen, wenn eine Quelle ausfällt

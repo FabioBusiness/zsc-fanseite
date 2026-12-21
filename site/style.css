@@ -396,3 +396,11 @@ tr:last-child td { border-bottom: 0; }
   .news-row__title { grid-column: 1 / -1; }
   .news-row__go { display: none; }
 }
+
+/* Video-Zusammenfassungen */
+.game__video { display: block; margin-top: 4px; font: 700 0.62rem/1 var(--body); letter-spacing: 0.04em; text-transform: uppercase; color: #fff; background: var(--red); border-radius: 999px; padding: 3px 7px; white-space: nowrap; }
+.gd-video { margin-top: 22px; }
+.gd-video__frame { position: relative; aspect-ratio: 16 / 9; max-width: 720px; margin: 0 auto; border-radius: 14px; overflow: hidden; background: #000; box-shadow: 0 12px 30px rgb(0 0 0 / 0.35); }
+.gd-video__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.gd-video__src { max-width: 720px; margin: 10px auto 0; font-size: 0.85rem; opacity: 0.85; text-align: center; }
+.gd-video__src a { color: inherit; }
