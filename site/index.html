@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Löwenbau · Inoffizielle ZSC-Lions-Fanseite</title>
+  <meta name="description" content="Tabelle, Resultate, Spielerstatistiken und News der ZSC Lions auf einen Blick. Inoffizielle Fanseite.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="#top" aria-label="Zur Startseite">
+        <span class="brand__mark" aria-hidden="true">Z</span>
+        <span class="brand__name">Löwenbau</span>
+      </a>
+      <nav class="nav" aria-label="Hauptnavigation">
+        <a href="#spiele">Spiele</a>
+        <a href="#tabelle">Tabelle</a>
+        <a href="#stats">Stats</a>
+        <a href="#news">News</a>
+        <a href="#community">Community</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__card" id="next-game">
+          <p class="eyebrow">Nächstes Spiel</p>
+          <div class="skeleton">Lade Daten…</div>
+        </div>
+        <div class="hero__card" id="last-game">
+          <p class="eyebrow">Letztes Resultat</p>
+          <div class="skeleton">Lade Daten…</div>
+        </div>
+        <div class="hero__card hero__card--stats" id="quick-stats">
+          <p class="eyebrow">Saison <span data-season></span></p>
+          <div class="skeleton">Lade Daten…</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="spiele">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Spiele</h2>
+          <div class="tabs" role="tablist">
+            <button role="tab" aria-selected="true" data-games="recent">Letzte</button>
+            <button role="tab" aria-selected="false" data-games="upcoming">Nächste</button>
+            <button role="tab" aria-selected="false" data-games="all">Alle NL-Spiele</button>
+          </div>
+        </div>
+        <ol class="games" id="games-list"></ol>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="tabelle">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Tabelle National League</h2>
+        </div>
+        <div class="table-scroll">
+          <table class="standings" id="standings">
+            <thead>
+              <tr>
+                <th>#</th><th class="left">Team</th><th title="Spiele">SP</th><th title="Punkte">PKT</th>
+                <th title="Tordifferenz">+/-</th><th title="Siege (regulär)">S</th><th title="Siege n.V./n.P.">S n.V.</th>
+                <th title="Niederlagen n.V./n.P.">N n.V.</th><th title="Niederlagen (regulär)">N</th><th title="Tore">Tore</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="legend">Linien: Platz 1–6 direkt Playoffs, 7–10 Play-In, ab 11 Abstiegskampf.</p>
+      </div>
+    </section>
+
+    <section class="section" id="stats">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Spielerstatistik</h2>
+          <div class="tabs" role="tablist">
+            <button role="tab" aria-selected="true" data-sort="pts">Punkte</button>
+            <button role="tab" aria-selected="false" data-sort="g">Tore</button>
+            <button role="tab" aria-selected="false" data-sort="a">Assists</button>
+            <button role="tab" aria-selected="false" data-sort="plusMinus">+/-</button>
+          </div>
+        </div>
+        <div class="stats-grid">
+          <div class="table-scroll">
+            <table class="players" id="skaters">
+              <thead>
+                <tr><th>Nr.</th><th class="left">Spieler</th><th>SP</th><th>T</th><th>A</th><th>PKT</th><th>+/-</th><th>Strafmin.</th><th>Eiszeit</th></tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <aside class="goalies">
+            <h3>Torhüter</h3>
+            <ul id="goalies"></ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="news">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>News</h2>
+          <p class="muted">Schlagzeilen vom Club. Ein Klick öffnet den Originalartikel.</p>
+        </div>
+        <ul class="news" id="news-list"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="community">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Community</h2>
+        </div>
+        <div class="soon-grid">
+          <div class="soon">
+            <h3>Fan-Forum</h3>
+            <p>Hier kannst du bald mit anderen Fans über Spiele, Transfers und die Playoffs diskutieren.</p>
+            <span class="badge">Kommt bald</span>
+          </div>
+          <div class="soon">
+            <h3>Fan-Wall</h3>
+            <p>Poste deine Bilder auf Instagram mit dem Hashtag <strong>#löwenbaufans</strong>. Sie erscheinen bald hier.</p>
+            <span class="badge">Kommt bald</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p><strong>Inoffizielle Fanseite.</strong> Kein Angebot der ZSC Lions. Daten und Schlagzeilen stammen von
+        <a href="https://www.zsclions.ch" rel="noopener">zsclions.ch</a>.</p>
+      <p class="muted">Zuletzt aktualisiert: <span id="updated">–</span></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
