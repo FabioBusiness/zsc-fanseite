@@ -2,8 +2,8 @@ name: Daten aktualisieren und veröffentlichen
 
 on:
   schedule:
-    # Alle 30 Minuten (Zeiten in UTC)
-    - cron: "*/30 * * * *"
+    # Alle 15 Minuten (Zeiten in UTC): Resultate, News und neue Video-Zusammenfassungen
+    - cron: "*/15 * * * *"
   push:
     branches: [main]
   workflow_dispatch:
