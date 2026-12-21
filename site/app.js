@@ -171,7 +171,7 @@ function renderTimeline(g, d) {
   const summary = `
     <div class="gd-summary">
       <div><span>Tore</span><b>${goals.filter((e) => e.team === "home").length} : ${goals.filter((e) => e.team === "guest").length}</b></div>
-      <div><span>Strafen</span><b>${pens.filter((e) => e.team === "home").length} : ${pens.filter((e) => e.team === "guest").length}</b></div>
+      ${d.stats?.sog ? `<div><span>Schüsse aufs Tor</span><b>${d.stats.sog[0]} : ${d.stats.sog[1]}</b></div>` : ""}
       <div><span>Strafminuten</span><b>${pim("home")} : ${pim("guest")}</b></div>
       ${d.bestPlayers?.length ? `<div><span>Best Player</span><b class="small">${d.bestPlayers.map((p) => `#${esc(p.nr)} ${esc(p.name)}`).join(", ")}</b></div>` : ""}
     </div>
