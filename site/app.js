@@ -694,9 +694,9 @@ function setupIce() {
 // ---------- Über den ZSC: Zeitstrahl ----------
 // kind: title = Meistertitel, cup = internationaler Titel, arena = Stadion, club = Vereinsgeschichte
 const HISTORY = [
-  { year: "1930", img: "choreo2010", cap: "Choreo der ZSC-Fans mit dem Gründungsjahr 1930 (2010)", kind: "club", title: "Gründung", short: "Der Zürcher Schlittschuh-Club wird am 15. Oktober gegründet.",
+  { year: "1930", img: "dolder1930", cap: "Die Freiluft-Kunsteisbahn Dolder in den 1930er-Jahren", kind: "club", title: "Gründung", short: "Der Zürcher Schlittschuh-Club wird am 15. Oktober gegründet.",
     text: "Am 15. Oktober 1930 wird in Zürich der Zürcher Schlittschuh-Club gegründet, kurz ZSC. Gespielt wird unter freiem Himmel auf der Kunsteisbahn Dolder hoch über der Stadt. Das Gründungsjahr steckt bis heute im Namen dieser Fanseite." },
-  { year: "1936", img: "c1932", cap: "Eishockey in den 1930er-Jahren: Spengler Cup 1932 mit dem Akademischen EHC Zürich", kind: "title", title: "Erster Meistertitel", short: "Nur sechs Jahre nach der Gründung ist der ZSC Schweizer Meister.",
+  { year: "1936", img: "dolder1933", cap: "Die Kunsteisbahn Dolder aus der Luft, 1933", kind: "title", title: "Erster Meistertitel", short: "Nur sechs Jahre nach der Gründung ist der ZSC Schweizer Meister.",
     text: "Schon 1936 holt der junge Club seinen ersten Schweizer Meistertitel. Der ZSC gehört damit früh zu den grossen Namen im Schweizer Eishockey." },
   { year: "1944", img: "spengler", cap: "Der Spengler Cup (Pokal)", kind: "cup", title: "Spengler Cup", short: "Zwei Siege in Davos: 1944 und 1945.",
     text: "1944 und 1945 gewinnt der ZSC den Spengler Cup in Davos, das traditionsreichste Klubturnier im Eishockey." },
@@ -708,7 +708,7 @@ const HISTORY = [
     text: "1961 folgt der dritte Meistertitel. Danach beginnt eine lange Durststrecke von fast 40 Jahren ohne Titel." },
   { year: "1981", kind: "club", title: "Lift-Jahre", short: "Ein ständiges Auf und Ab zwischen NLA und NLB.",
     text: "Die 1980er-Jahre sind schwierig: Zwischen 1981 und 1989 steigt der ZSC mehrmals auf und wieder ab. Erst mit dem Aufstieg 1989 setzt sich der Club wieder dauerhaft in der höchsten Liga fest." },
-  { year: "1997", kind: "club", title: "Fusion: ZSC Lions", short: "Fusion mit der Eishockey-Abteilung des GC. Neuer Name: ZSC Lions.",
+  { year: "1997", img: "fusion1997", cap: "Aus GC und ZSC werden die ZSC Lions", kind: "club", title: "Fusion: ZSC Lions", short: "Fusion mit der Eishockey-Abteilung des GC. Neuer Name: ZSC Lions.",
     text: "1997 fusioniert der ZSC mit der Eishockey-Abteilung der Grasshoppers. Der neue Club heisst ZSC Lions. Der ursprünglich geplante Name «Zürich Lions» scheitert am Widerstand der Fans, das «ZSC» bleibt. Aus dem GC-Teil entstehen die GCK Lions als Farmteam." },
   { year: "2000", kind: "title", title: "Titel nach 39 Jahren", short: "Das Ende der langen Durststrecke.",
     text: "Im Jahr 2000 ist es endlich wieder so weit: Die ZSC Lions schlagen im Final den HC Lugano und holen den ersten Meistertitel seit 1961." },
@@ -741,7 +741,7 @@ const imgSrc = (e) => (e.img ? `img/geschichte/${e.img}.jpg` : "");
 const creditLine = (e) => {
   const c = IMG_CREDITS[e.img];
   if (!c) return "";
-  return `Foto: ${esc(c.artist || "Unbekannt")} · <a href="${esc(c.page)}" target="_blank" rel="noopener">${esc(c.license)}, Wikimedia Commons</a>`;
+  return `${esc(c.label || "Foto")}: ${esc(c.artist || "Unbekannt")} · <a href="${esc(c.page)}" target="_blank" rel="noopener">${esc(c.license)}, Wikimedia Commons</a>`;
 };
 const KIND_LABEL = { title: "Meistertitel", cup: "Internationaler Titel", arena: "Stadion", club: "Club", now: "Heute" };
 
@@ -801,8 +801,43 @@ function renderHistory() {
       li.classList.toggle("stop--l", left); li.classList.toggle("stop--r", !left);
     });
     stops.querySelectorAll(".stop").forEach((li, i) => { li.style.left = pts[i].x + "px"; li.style.top = pts[i].y + "px"; });
+    placeEras(w, narrow);
     onScroll();
   };
+  // Logo der jeweiligen Ära, ausgegraut im Hintergrund neben dem Zeitstrahl
+  const eras = document.createElement("div");
+  eras.className = "road__eras"; eras.setAttribute("aria-hidden", "true");
+  road.prepend(eras);
+  const eraMark = (e) => (+e.year < 1997)
+    ? `<span class="era era--old"><b>ZSC</b><small>Zürcher Schlittschuh-Club</small></span>`
+    : `<img class="era era--logo" src="img/era/zsc-lions.png" alt="">`;
+  function placeEras(w, narrow) {
+    eras.innerHTML = "";
+    if (narrow) return;
+    const SIZE = 240, LABEL = 240;
+    let lastY = -1e9;
+    HISTORY.forEach((e, i) => {
+      if (i === 0 || pts[i].y - lastY < 3 * GAP) return;
+      const near = [i - 1, i, i + 1].filter((k) => pts[k]);
+      let lo = Infinity, hi = -Infinity;
+      near.forEach((k) => {
+        const left = pts[k].x < w / 2 - 10;
+        lo = Math.min(lo, pts[k].x - (left ? LABEL : 40));
+        hi = Math.max(hi, pts[k].x + (left ? 40 : LABEL));
+      });
+      // Die Logos dürfen auch in den Seitenrand neben dem Zeitstrahl ragen
+      const m = Math.max(0, (document.documentElement.clientWidth - w) / 2);
+      const freeL = lo + m, freeR = w + m - hi;
+      if (Math.max(freeL, freeR) < SIZE) return;
+      const x = freeL > freeR ? lo - freeL / 2 : hi + freeR / 2;
+      const el = document.createElement("div");
+      el.className = "road__era";
+      el.style.left = x + "px"; el.style.top = pts[i].y + "px";
+      el.innerHTML = eraMark(e);
+      eras.append(el);
+      lastY = pts[i].y;
+    });
+  }
   // Wie weit der Strahl reicht: bis zur Bildschirmmitte
   const lenAtY = (y) => { let lo = 0, hi = len; for (let k = 0; k < 18; k++) { const m = (lo + hi) / 2; if (beam.getPointAtLength(m).y < y) lo = m; else hi = m; } return lo; };
   // Die helle Linie reicht bis zum Mauszeiger (ohne Maus, z.B. auf dem Handy: bis zur Bildschirmmitte)
@@ -831,7 +866,7 @@ function renderHistory() {
   // Vorschau beim Darüberfahren
   const showTip = (li) => {
     const e = HISTORY[+li.dataset.i];
-    tip.innerHTML = `${e.img ? `<img class="road__img" src="${imgSrc(e)}" alt="${esc(e.cap)}">` : ""}
+    tip.innerHTML = `${e.img ? `<div class="road__pic" style="--bg:url('${imgSrc(e)}')"><img class="road__img" src="${imgSrc(e)}" alt="${esc(e.cap)}"></div>` : ""}
       <div class="road__tipbody"><p class="kicker">${esc(KIND_LABEL[e.kind])} · ${esc(e.year)}</p><b>${esc(e.title)}</b><p>${esc(e.text)}</p>
       ${e.img ? `<small class="road__credit">${esc(e.cap)}. ${creditLine(e)}</small>` : ""}
       <span class="road__more">Klick für die Detailseite →</span></div>`;

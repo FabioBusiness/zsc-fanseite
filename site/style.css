@@ -505,12 +505,14 @@ tr:last-child td { border-bottom: 0; }
 /* Bilder im Zeitstrahl */
 .road__tip { width: 340px; padding: 0; overflow: hidden; }
 .road__tipbody { padding: 14px 18px 16px; }
-.road__img { display: block; width: 100%; height: 170px; object-fit: cover; }
+.road__pic { position: relative; height: 190px; overflow: hidden; background: #0b0d11; }
+.road__pic::before { content: ""; position: absolute; inset: -20px; background: var(--bg) center / cover; filter: blur(18px) brightness(0.45); }
+.road__img { position: relative; display: block; width: 100%; height: 100%; object-fit: contain; }
 .road__credit { display: block; color: #8a929d; font-size: 0.72rem; line-height: 1.35; margin: -2px 0 10px; }
 .road__credit a { color: inherit; }
 .station-hero.has-img { background-size: cover; background-position: center; }
 .station-fig { margin: 0 0 26px; }
-.station-fig img { display: block; width: 100%; max-height: 460px; object-fit: cover; border-radius: var(--radius); }
+.station-fig img { display: block; width: auto; max-width: 100%; height: auto; max-height: 520px; border-radius: var(--radius); }
 .station-fig figcaption { margin-top: 8px; font-size: 0.8rem; color: #8a929d; }
 .station-fig figcaption a { color: inherit; }
 /* Einstieg Über den ZSC */
@@ -534,3 +536,12 @@ tr:last-child td { border-bottom: 0; }
 .club-intro__hint span { display: inline-block; animation: hintBob 1.6s ease-in-out infinite; }
 @keyframes hintBob { 50% { transform: translateY(4px); } }
 @media (max-width: 600px) { .club-intro { padding-top: 48px; } .club-intro__stats li { min-width: 0; flex: 1 1 40%; } }
+
+/* Ära-Logos im Hintergrund des Zeitstrahls */
+.road__eras { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
+.road__era { position: absolute; transform: translate(-50%, -50%); width: 260px; display: grid; place-items: center; }
+.era--logo { width: 220px; height: auto; opacity: 0.07; filter: grayscale(1) brightness(1.6); }
+.era--old { display: grid; justify-items: center; color: transparent; -webkit-text-stroke: 2px rgba(255, 255, 255, 0.09); }
+.era--old b { font: 400 9rem/0.85 var(--display); letter-spacing: 0.02em; }
+.era--old small { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.25em; text-transform: uppercase; color: rgba(255, 255, 255, 0.08); -webkit-text-stroke: 0; margin-top: 8px; }
+.era--old small { white-space: nowrap; }
