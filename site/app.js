@@ -163,7 +163,8 @@ async function showGame(id) {
 
 function renderTimeline(g, d) {
   const evs = d.events.filter((e) => e.type === "goal" || e.type === "penalty");
-  const periods = [...new Set(evs.map((e) => e.period))];
+  // Neuestes Ereignis zuerst: Spielende oben, Spielbeginn unten
+  const periods = [...new Set(evs.map((e) => e.period))].reverse();
   const goals = evs.filter((e) => e.type === "goal");
   const pens = evs.filter((e) => e.type === "penalty");
   const pim = (side) => pens.filter((e) => e.team === side).reduce((a, e) => a + (e.minutes || 0), 0);
@@ -177,7 +178,7 @@ function renderTimeline(g, d) {
     ${legend(g)}`;
   const body = periods.map((p) => `
     <h3 class="gd-period">${PERIOD_NAMES[p] || esc(p)}</h3>
-    <ol class="timeline">${evs.filter((e) => e.period === p).map(eventRow).join("")}</ol>`).join("");
+    <ol class="timeline">${evs.filter((e) => e.period === p).reverse().map(eventRow).join("")}</ol>`).join("");
   $("#gd-verlauf").innerHTML = summary + (body || `<p class="muted">Keine Ereignisse erfasst.</p>`);
 }
 
