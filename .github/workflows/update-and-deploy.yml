@@ -38,6 +38,10 @@ jobs:
           git diff --cached --quiet -- site/data ':!site/data/meta.json' || git commit -m "Daten aktualisiert"
           git push || true
       - uses: actions/configure-pages@v5
+      - name: Neue Versionen von CSS und JS erzwingen (gegen alten Browser-Cache)
+        run: |
+          v=$(git rev-parse --short HEAD)
+          sed -i "s#href=\"style.css\"#href=\"style.css?v=$v\"#; s#src=\"app.js\"#src=\"app.js?v=$v\"#" site/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
