@@ -349,3 +349,10 @@ tr:last-child td { border-bottom: 0; }
 .ev__icon { font-size: 0.65rem; padding: 2px 7px; }
 .ev__time { font-size: 0.8rem; }
 .gd-period { margin: 20px 0 8px; font-size: 1.1rem; }
+
+/* Geteilter Teamkopf in Clubfarben */
+.gd-legend { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 0; background: none; overflow: hidden; border-radius: var(--radius); }
+.gd-legend .gd-side { padding: 10px 16px; font: 400 1.3rem/1.1 var(--display); gap: 12px; color: #fff; }
+.gd-legend .gd-side--r { justify-content: flex-start; flex-direction: row-reverse; text-align: right; }
+.gd-legend .gd-side:not(.is-zsc) { color: inherit; }
+.gd-legend .logo { width: 36px; height: 36px; padding: 3px; }

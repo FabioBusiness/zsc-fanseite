@@ -2,6 +2,19 @@
 const TEAM = "ZSC Lions";
 const state = { games: [], players: null, gamesView: "recent", sortKey: "pts", logos: {} };
 
+// Hauptfarben der Clubs (für den geteilten Teamkopf)
+const TEAM_COLORS = {
+  "ZSC Lions": "#2a6ebb", "SC Bern": "#d0021b", "EV Zug": "#0a4da2", "HC Ambri-Piotta": "#1b3f8b",
+  "SCL Tigers": "#f2b705", "Genève-Servette HC": "#8c1d2c", "Lausanne HC": "#0b2d6b", "HC Lugano": "#1a1a1a",
+  "HC Ajoie": "#f1c400", "Fribourg-Gottéron": "#2b2b2b", "SC Rapperswil-Jona Lakers": "#00467f",
+  "EHC Kloten": "#c8102e", "HC Davos": "#0a3a8a", "EHC Biel-Bienne": "#e30613",
+};
+function teamColor(team) { return TEAM_COLORS[team] || "#333333"; }
+function textOn(hex) {
+  const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+  return 0.299 * r + 0.587 * g + 0.114 * b > 160 ? "#111111" : "#ffffff";
+}
+
 // Team-Logo als <img>, oder nichts, wenn keins vorhanden ist
 function logo(team, cls = "logo") {
   const src = state.logos[team];
@@ -189,7 +202,11 @@ function renderTimeline(g, d) {
 }
 
 function legend(g) {
-  return `<div class="gd-legend"><span class="gd-side ${g.home === TEAM ? "is-zsc" : ""}">${logo(g.home)}${esc(g.home)}</span><span class="gd-side gd-side--r ${g.guest === TEAM ? "is-zsc" : ""}">${logo(g.guest)}${esc(g.guest)}</span></div>`;
+  const side = (team, cls) => {
+    const c = teamColor(team);
+    return `<span class="gd-side ${cls}" style="background:${c};color:${textOn(c)}">${logo(team)}${esc(team)}</span>`;
+  };
+  return `<div class="gd-legend">${side(g.home, "")}${side(g.guest, "gd-side--r")}</div>`;
 }
 
 function eventRow(e) {
