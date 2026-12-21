@@ -117,18 +117,6 @@
    "toi": "17:01"
   },
   {
-   "nr": "46",
-   "name": "Dean Kukan",
-   "gp": 30,
-   "g": 3,
-   "a": 9,
-   "pts": 12,
-   "pim": 8,
-   "plusMinus": -3,
-   "sog": 50,
-   "toi": "19:09"
-  },
-  {
    "nr": "6",
    "name": "Yannick Weber",
    "gp": 29,
@@ -139,6 +127,18 @@
    "plusMinus": 19,
    "sog": 43,
    "toi": "18:05"
+  },
+  {
+   "nr": "46",
+   "name": "Dean Kukan",
+   "gp": 30,
+   "g": 3,
+   "a": 9,
+   "pts": 12,
+   "pim": 8,
+   "plusMinus": -3,
+   "sog": 50,
+   "toi": "19:09"
   },
   {
    "nr": "8",
@@ -261,6 +261,30 @@
    "toi": "12:07"
   },
   {
+   "nr": "86",
+   "name": "Victor Oejdemark",
+   "gp": 1,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pim": 0,
+   "plusMinus": 0,
+   "sog": 0,
+   "toi": "11:59"
+  },
+  {
+   "nr": "9",
+   "name": "Endo Meier",
+   "gp": 1,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pim": 0,
+   "plusMinus": 0,
+   "sog": 0,
+   "toi": "06:35"
+  },
+  {
    "nr": "80",
    "name": "Lionel Dedial",
    "gp": 2,
@@ -295,30 +319,6 @@
    "plusMinus": 0,
    "sog": 1,
    "toi": "04:14"
-  },
-  {
-   "nr": "86",
-   "name": "Victor Oejdemark",
-   "gp": 1,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 0,
-   "plusMinus": 0,
-   "sog": 0,
-   "toi": "11:59"
-  },
-  {
-   "nr": "9",
-   "name": "Endo Meier",
-   "gp": 1,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 0,
-   "plusMinus": 0,
-   "sog": 0,
-   "toi": "06:35"
   }
  ],
  "goalies": [
