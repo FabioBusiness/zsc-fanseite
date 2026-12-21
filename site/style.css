@@ -317,3 +317,22 @@ tr:last-child td { border-bottom: 0; }
   .ev__score { font-size: 1.25rem; }
   .gd-score { gap: 12px; }
 }
+
+/* Team-Logos */
+.logo { width: 28px; height: 28px; object-fit: contain; flex: none; }
+.game__team { display: flex; align-items: center; gap: 10px; }
+.game__team--home { justify-content: flex-end; }
+.team-cell, .mt__team { display: flex; align-items: center; gap: 10px; }
+.mt__team .logo, .team-cell .logo { width: 24px; height: 24px; }
+.gd-side .logo { width: 26px; height: 26px; }
+.gd-side::before { display: none; }
+.gd-team { display: flex; align-items: center; justify-content: flex-end; gap: 16px; }
+.gd-team:last-child { justify-content: flex-start; }
+.gd-logo { width: clamp(44px, 7vw, 76px); height: auto; aspect-ratio: 1; object-fit: contain; flex: none; background: #fff; border-radius: 50%; padding: 8px; }
+.hero-logo { width: 0.85em; height: 0.85em; object-fit: contain; vertical-align: -0.08em; margin-right: 0.25em; background: #fff; border-radius: 50%; padding: 0.08em; }
+@media (max-width: 600px) {
+  .game__team .logo { width: 22px; height: 22px; }
+  .game__team { gap: 6px; }
+  .gd-team { flex-direction: column-reverse; gap: 8px; text-align: center; }
+  .gd-team:last-child { flex-direction: column; }
+}

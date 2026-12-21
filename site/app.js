@@ -1,6 +1,12 @@
 // Lädt die JSON-Daten aus /data und füllt die Seite.
 const TEAM = "ZSC Lions";
-const state = { games: [], players: null, gamesView: "recent", sortKey: "pts" };
+const state = { games: [], players: null, gamesView: "recent", sortKey: "pts", logos: {} };
+
+// Team-Logo als <img>, oder nichts, wenn keins vorhanden ist
+function logo(team, cls = "logo") {
+  const src = state.logos[team];
+  return src ? `<img class="${cls}" src="${esc(src)}" alt="" width="40" height="40" loading="lazy">` : "";
+}
 
 const $ = (sel) => document.querySelector(sel);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -47,9 +53,9 @@ function renderHero(games) {
     nextEl.innerHTML = `
       <p class="kicker">Nächstes Spiel · ${home ? "Heimspiel" : "Auswärts"}</p>
       <h1 class="matchup">
-        <span class="${home ? "is-zsc" : ""}">${esc(next.home)}</span>
+        <span class="${home ? "is-zsc" : ""}">${logo(next.home, "hero-logo")}${esc(next.home)}</span>
         <span class="matchup__vs">gegen</span>
-        <span class="${!home ? "is-zsc" : ""}">${esc(next.guest)}</span>
+        <span class="${!home ? "is-zsc" : ""}">${logo(next.guest, "hero-logo")}${esc(next.guest)}</span>
       </h1>
       <p class="when">${esc(longFmt.format(d))} · ${esc(next.time)} Uhr${home ? " · Swiss Life Arena" : ""}</p>
       <div class="countdown" data-countdown="${esc(next.date)}"></div>`;
@@ -124,9 +130,9 @@ function gameRow(g) {
   const href = g.hasDetail ? ` href="#spiel-${esc(g.id)}"` : "";
   return `<li class="game ${r ? "game--" + r : ""} ${g.hasDetail ? "game--link" : ""}"><${tag} class="game__in"${href}>
     <span class="game__date">${esc(dateFmt.format(d))}<br><small>${esc(g.time)}</small></span>
-    <span class="game__team game__team--home ${g.home === TEAM ? "is-zsc" : ""}">${esc(g.home)}</span>
+    <span class="game__team game__team--home ${g.home === TEAM ? "is-zsc" : ""}"><span>${esc(g.home)}</span>${logo(g.home)}</span>
     <span class="game__score">${g.played ? `${g.homeScore}:${g.guestScore}<small>${suffix(g)}</small>` : "–:–"}</span>
-    <span class="game__team ${g.guest === TEAM ? "is-zsc" : ""}">${esc(g.guest)}</span>
+    <span class="game__team ${g.guest === TEAM ? "is-zsc" : ""}">${logo(g.guest)}<span>${esc(g.guest)}</span></span>
   </${tag}></li>`;
 }
 
@@ -144,9 +150,9 @@ async function showGame(id) {
       <p class="kicker">${esc(longFmt.format(parseDate(g.date)))} · ${esc(g.time)} Uhr · ${esc(g.league === "NL" ? "National League" : g.league)}
         ${r ? `<span class="pill pill--${r}">${r === "win" ? "Sieg" : "Niederlage"}</span>` : ""}</p>
       <div class="gd-score">
-        <span class="gd-team ${g.home === TEAM ? "is-zsc" : ""}">${esc(g.home)}</span>
+        <span class="gd-team ${g.home === TEAM ? "is-zsc" : ""}"><span>${esc(g.home)}</span>${logo(g.home, "gd-logo")}</span>
         <strong>${g.homeScore ?? "–"}:${g.guestScore ?? "–"}<small>${suffix(g)}</small></strong>
-        <span class="gd-team ${g.guest === TEAM ? "is-zsc" : ""}">${esc(g.guest)}</span>
+        <span class="gd-team ${g.guest === TEAM ? "is-zsc" : ""}">${logo(g.guest, "gd-logo")}<span>${esc(g.guest)}</span></span>
       </div>
       <p class="gd-periods">${esc(g.periods.replace(/ \/ n\.[VP]/, ""))}</p>
       <p class="gd-meta" id="gd-meta"></p>
@@ -183,7 +189,7 @@ function renderTimeline(g, d) {
 }
 
 function legend(g) {
-  return `<div class="gd-legend"><span class="gd-side ${g.home === TEAM ? "is-zsc" : ""}">${esc(g.home)}</span><span class="gd-side gd-side--r ${g.guest === TEAM ? "is-zsc" : ""}">${esc(g.guest)}</span></div>`;
+  return `<div class="gd-legend"><span class="gd-side ${g.home === TEAM ? "is-zsc" : ""}">${logo(g.home)}${esc(g.home)}</span><span class="gd-side gd-side--r ${g.guest === TEAM ? "is-zsc" : ""}">${logo(g.guest)}${esc(g.guest)}</span></div>`;
 }
 
 function eventRow(e) {
@@ -247,7 +253,7 @@ function renderStandings(rows) {
   $("#standings tbody").innerHTML = rows.map((t) => `
     <tr class="${t.team === TEAM ? "is-zsc" : ""} ${[6, 10].includes(t.rank) ? "cut" : ""}">
       <td>${t.rank}</td>
-      <td class="left">${esc(t.team)}</td>
+      <td class="left"><span class="team-cell">${logo(t.team)}${esc(t.team)}</span></td>
       <td>${t.gp}</td>
       <td class="strong">${t.pts}</td>
       <td>${t.diff > 0 ? "+" : ""}${t.diff}</td>
@@ -311,7 +317,7 @@ function renderOverview(standings, games, players, news) {
     if (zsc && zsc.rank > 6) rows.push(zsc);
     $("#ov-table").innerHTML = rows.map((t) => `
       <li class="${t.team === TEAM ? "is-zsc" : ""}"><span class="mt__rank">${t.rank}</span>
-      <span class="mt__team">${esc(t.team)}</span><span class="mt__gp">${t.gp} Sp.</span><span class="mt__pts">${t.pts}</span></li>`).join("");
+      <span class="mt__team">${logo(t.team)}${esc(t.team)}</span><span class="mt__gp">${t.gp} Sp.</span><span class="mt__pts">${t.pts}</span></li>`).join("");
   }
   if (players) {
     $("#ov-scorers").innerHTML = players.skaters.slice(0, 5).map((p, i) => `
@@ -385,9 +391,10 @@ async function main() {
   applyView(location.hash.startsWith("#spiel-") ? "spiel" : VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : "start");
   firstView = false;
   addEventListener("hashchange", showView);
-  const [standings, games, players, news, meta] = await Promise.all(
-    ["standings", "games", "players", "news", "meta"].map((n) => load(n).catch(() => null))
+  const [standings, games, players, news, meta, logos] = await Promise.all(
+    ["standings", "games", "players", "news", "meta", "logos"].map((n) => load(n).catch(() => null))
   );
+  state.logos = logos || {};
   if (games) { state.games = games; renderHero(games); renderGames(); }
   if (standings) renderStandings(standings);
   if (standings || players) renderQuickStats(standings || [], players);

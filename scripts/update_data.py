@@ -407,6 +407,46 @@ def update_game_details(games, max_new=40):
     print(f"ok   details ({fetched} neu geladen)")
 
 
+# ---------- Team-Logos ----------
+
+LOGO_DIR = OUT.parent / "logos"
+
+
+def slug(name: str) -> str:
+    import unicodedata
+    n = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", n).strip("-")
+
+
+def update_logos():
+    """Speichert die Team-Logos lokal (site/logos/<team>.png) und gibt die Zuordnung zurück."""
+    LOGO_DIR.mkdir(exist_ok=True)
+    found = {}
+    for path in ["/1-mannschaft/tabelle/", "/1-mannschaft/spielplan/"]:
+        page = fetch(BASE + path)
+        for u in data_src_urls(page)[:1]:
+            frag = fetch(u)
+            for tag in re.findall(r"<img\b[^>]*>", frag, re.S):
+                alt = first(r'alt="([^"]+)"', tag)
+                src = first(r'(\S+) 2x', tag) or first(r'src="([^"]+)"', tag)
+                if "/fileadmin/" in src and alt and alt not in found:
+                    found[alt] = src
+    mapping = {}
+    for team, src in found.items():
+        f = LOGO_DIR / f"{slug(team)}.png"
+        if not f.exists():
+            req = urllib.request.Request(abs_url(src), headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                f.write_bytes(r.read())
+        mapping[team] = f"logos/{f.name}"
+    old = {}
+    mfile = OUT / "logos.json"
+    if mfile.exists():
+        old = json.loads(mfile.read_text(encoding="utf-8"))
+    old.update(mapping)
+    return old
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     jobs = {
@@ -414,6 +454,7 @@ def main():
         "games": get_games,
         "players": get_player_stats,
         "news": get_news,
+        "logos": update_logos,
     }
     failed = []
     for name, fn in jobs.items():
