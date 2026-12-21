@@ -219,3 +219,24 @@ tr:last-child td { border-bottom: 0; }
   .nav a { flex: none; padding: 10px 12px; font-size: 0.9rem; }
   html { scroll-padding-top: 110px; }
 }
+
+/* Übergänge */
+::view-transition-old(root) { animation: vt-out 0.2s ease both; }
+::view-transition-new(root) { animation: vt-in 0.35s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.topbar { view-transition-name: topbar; }
+::view-transition-group(topbar) { animation: none; }
+@keyframes vt-out { to { opacity: 0; transform: translateY(-8px); } }
+@keyframes vt-in { from { opacity: 0; transform: translateY(14px); } }
+.view.is-entering { animation: vt-in 0.35s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.view.is-leaving { animation: vt-out 0.18s ease both; }
+.is-swapping { animation: vt-in 0.3s ease both; }
+.nav a, .tabs button, .tile__head a, .form__dot, .game, .mini-table li { transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease, border-color 0.2s ease; }
+.game:hover { transform: translateY(-2px); border-color: var(--blue); }
+.form__dot:hover { transform: scale(1.12); }
+.standings tbody tr, .players tbody tr { transition: background-color 0.15s ease; }
+.standings tbody tr:hover td, .players tbody tr:hover td { background: var(--alt); }
+.tile { transition: box-shadow 0.25s ease, transform 0.25s ease; }
+.tile:hover { box-shadow: 0 10px 30px rgba(7, 26, 68, 0.1); transform: translateY(-2px); }
+@media (prefers-reduced-motion: reduce) {
+  *, ::view-transition-old(root), ::view-transition-new(root) { animation: none !important; transition: none !important; }
+}

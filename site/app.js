@@ -114,7 +114,7 @@ function renderGames() {
   else if (state.gamesView === "upcoming") list = nl.filter((g) => !g.played).slice(0, 6);
   else list = nl;
 
-  $("#games-list").innerHTML = list.map(gameRow).join("") || `<li class="empty">Keine Spiele gefunden.</li>`;
+  swap($("#games-list"), list.map(gameRow).join("") || `<li class="empty">Keine Spiele gefunden.</li>`);
 }
 
 function gameRow(g) {
@@ -151,7 +151,7 @@ function renderStandings(rows) {
 function renderSkaters() {
   const key = state.sortKey;
   const rows = [...state.players.skaters].sort((a, b) => b[key] - a[key] || b.pts - a.pts);
-  $("#skaters tbody").innerHTML = rows.map((p, i) => `
+  swap($("#skaters tbody"), rows.map((p, i) => `
     <tr class="${i < 3 ? "top" : ""}">
       <td>${esc(p.nr)}</td>
       <td class="left">${esc(p.name)}</td>
@@ -162,7 +162,7 @@ function renderSkaters() {
       <td class="${key === "plusMinus" ? "strong" : ""}">${p.plusMinus > 0 ? "+" : ""}${p.plusMinus}</td>
       <td>${p.pim}</td>
       <td>${esc(p.toi)}</td>
-    </tr>`).join("");
+    </tr>`).join(""));
 }
 
 function renderGoalies(goalies) {
@@ -216,12 +216,40 @@ function renderOverview(standings, games, players, news) {
 
 const VIEWS = ["start", "spiele", "tabelle", "stats", "news", "community"];
 
+let firstView = true;
+
+function applyView(view) {
+  document.querySelectorAll(".view").forEach((v) => (v.hidden = v.dataset.view !== view));
+  document.querySelectorAll("[data-nav]").forEach((a) => a.setAttribute("aria-current", a.dataset.nav === view ? "page" : "false"));
+  window.scrollTo({ top: 0, behavior: "instant" });
+}
+
 function showView() {
   const id = location.hash.slice(1);
   const view = VIEWS.includes(id) ? id : "start";
-  document.querySelectorAll(".view").forEach((v) => (v.hidden = v.dataset.view !== view));
-  document.querySelectorAll("[data-nav]").forEach((a) => a.setAttribute("aria-current", a.dataset.nav === view ? "page" : "false"));
-  window.scrollTo(0, 0);
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (firstView || reduce) { firstView = false; applyView(view); return; }
+  if (document.startViewTransition) {
+    document.startViewTransition(() => applyView(view));
+  } else {
+    const current = document.querySelector(".view:not([hidden])");
+    current?.classList.add("is-leaving");
+    setTimeout(() => {
+      current?.classList.remove("is-leaving");
+      applyView(view);
+      const next = document.querySelector(`.view[data-view="${view}"]`);
+      next.classList.add("is-entering");
+      next.addEventListener("animationend", () => next.classList.remove("is-entering"), { once: true });
+    }, 180);
+  }
+}
+
+// Sanftes Einblenden beim Umschalten von Listen (Tabs)
+function swap(el, html) {
+  el.classList.remove("is-swapping");
+  void el.offsetWidth;
+  el.innerHTML = html;
+  el.classList.add("is-swapping");
 }
 
 // ---------- Tabs ----------
