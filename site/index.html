@@ -7,15 +7,15 @@
   <meta name="description" content="Tabelle, Resultate, Spielerstatistiken und News der ZSC Lions auf einen Blick. Inoffizielle Fanseite.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="topbar">
     <div class="wrap topbar__inner">
-      <a class="brand" href="#start" aria-label="Zur Startseite">
-        <span class="brand__mark" aria-hidden="true">Z</span>
-        <span class="brand__name">Züri 1930</span>
+      <a class="brand" href="#start" aria-label="Züri 1930, zur Übersicht">
+        <img class="brand__logo" src="logo-dark.svg" alt="Züri 1930" width="66" height="50">
       </a>
       <nav class="nav" aria-label="Hauptnavigation">
         <a href="#start" data-nav="start">Übersicht</a>
@@ -33,18 +33,18 @@
     <section class="hero">
       <svg class="hero__rink" viewBox="0 0 600 300" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
         <rect x="6" y="6" width="588" height="288" rx="90" fill="none" stroke="currentColor" stroke-width="3"/>
-        <line x1="300" y1="6" x2="300" y2="294" stroke="#e30613" stroke-width="6"/>
+        <line x1="300" y1="6" x2="300" y2="294" stroke="#e3242b" stroke-width="6"/>
         <line x1="200" y1="6" x2="200" y2="294" stroke="currentColor" stroke-width="7" opacity=".55"/>
         <line x1="400" y1="6" x2="400" y2="294" stroke="currentColor" stroke-width="7" opacity=".55"/>
-        <line x1="50" y1="14" x2="50" y2="286" stroke="#e30613" stroke-width="2"/>
-        <line x1="550" y1="14" x2="550" y2="286" stroke="#e30613" stroke-width="2"/>
+        <line x1="50" y1="14" x2="50" y2="286" stroke="#e3242b" stroke-width="2"/>
+        <line x1="550" y1="14" x2="550" y2="286" stroke="#e3242b" stroke-width="2"/>
         <circle cx="300" cy="150" r="45" fill="none" stroke="currentColor" stroke-width="2.5"/>
         <circle cx="300" cy="150" r="4" fill="currentColor"/>
-        <g fill="none" stroke="#e30613" stroke-width="2.5">
+        <g fill="none" stroke="#e3242b" stroke-width="2.5">
           <circle cx="120" cy="80" r="40"/><circle cx="120" cy="220" r="40"/>
           <circle cx="480" cy="80" r="40"/><circle cx="480" cy="220" r="40"/>
         </g>
-        <g fill="#e30613"><circle cx="120" cy="80" r="4"/><circle cx="120" cy="220" r="4"/><circle cx="480" cy="80" r="4"/><circle cx="480" cy="220" r="4"/>
+        <g fill="#e3242b"><circle cx="120" cy="80" r="4"/><circle cx="120" cy="220" r="4"/><circle cx="480" cy="80" r="4"/><circle cx="480" cy="220" r="4"/>
           <circle cx="240" cy="80" r="4"/><circle cx="240" cy="220" r="4"/><circle cx="360" cy="80" r="4"/><circle cx="360" cy="220" r="4"/></g>
         <path d="M50 130 a22 22 0 0 1 0 40" fill="none" stroke="currentColor" stroke-width="2.5"/>
         <path d="M550 130 a22 22 0 0 0 0 40" fill="none" stroke="currentColor" stroke-width="2.5"/>
@@ -184,7 +184,8 @@
 
   <footer class="footer">
     <div class="wrap">
-      <p><strong>Inoffizielle Fanseite.</strong> Kein Angebot der ZSC Lions. Daten und Schlagzeilen stammen von
+      <img class="footer__logo" src="logo-dark.svg" alt="Züri 1930" width="92" height="70">
+      <p><strong>Inoffizielle Fanseite, nicht mit den ZSC Lions verbunden.</strong> Daten und Schlagzeilen stammen von
         <a href="https://www.zsclions.ch" rel="noopener">zsclions.ch</a>.</p>
       <p class="muted">Zuletzt aktualisiert: <span id="updated">–</span></p>
     </div>
