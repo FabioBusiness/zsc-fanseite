@@ -1,0 +1,239 @@
+{
+ "events": [
+  {
+   "time": "03:13",
+   "period": "1",
+   "team": "guest",
+   "player": "Feist",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "06:06",
+   "period": "1",
+   "team": "home",
+   "player": "Weber",
+   "type": "goal",
+   "score": "1:0",
+   "assists": [
+    "Schwendeler",
+    "Baltisberger"
+   ]
+  },
+  {
+   "time": "09:03",
+   "period": "1",
+   "team": "guest",
+   "player": "Schemitsch",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "12:17",
+   "period": "1",
+   "team": "guest",
+   "player": "Ortega",
+   "type": "goal",
+   "score": "1:1",
+   "assists": [
+    "Valk"
+   ]
+  },
+  {
+   "time": "18:40",
+   "period": "1",
+   "team": "guest",
+   "player": "Höfflin",
+   "type": "goal",
+   "score": "1:2",
+   "assists": [
+    "Hänelt",
+    "Feist"
+   ]
+  },
+  {
+   "time": "19:54",
+   "period": "1",
+   "team": "home",
+   "player": "Weber",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "21:16",
+   "period": "2",
+   "team": "home",
+   "player": "Knak",
+   "type": "goal",
+   "score": "2:2",
+   "assists": []
+  },
+  {
+   "time": "25:05",
+   "period": "2",
+   "team": "guest",
+   "player": "Martinsson",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "32:01",
+   "period": "2",
+   "team": "home",
+   "player": "Meier",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "40:21",
+   "period": "3",
+   "team": "home",
+   "player": "Malgin",
+   "type": "goal",
+   "score": "3:2",
+   "assists": []
+  },
+  {
+   "time": "40:57",
+   "period": "3",
+   "team": "home",
+   "player": "Berni",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Behinderung"
+  },
+  {
+   "time": "44:58",
+   "period": "3",
+   "team": "home",
+   "player": "Andrighetto",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Stockschlag"
+  },
+  {
+   "time": "47:33",
+   "period": "3",
+   "team": "home",
+   "player": "Lehtonen",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "48:28",
+   "period": "3",
+   "team": "home",
+   "player": "Kukan",
+   "type": "goal",
+   "score": "4:2",
+   "assists": [
+    "Berni",
+    "Andrighetto"
+   ]
+  },
+  {
+   "time": "57:36",
+   "period": "3",
+   "team": "guest",
+   "player": "Bassen",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Behinderung"
+  },
+  {
+   "time": "57:43",
+   "period": "3",
+   "team": "home",
+   "player": "Knak",
+   "type": "goal",
+   "score": "5:2",
+   "assists": [
+    "Malgin",
+    "Kukan"
+   ]
+  },
+  {
+   "time": "58:27",
+   "period": "3",
+   "team": "guest",
+   "player": "Weber",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "59:56",
+   "period": "3",
+   "team": "home",
+   "player": "Baechler",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Stockschlag"
+  },
+  {
+   "time": "59:59",
+   "period": "3",
+   "team": "guest",
+   "player": "Lebster",
+   "type": "goal",
+   "score": "5:3",
+   "assists": [
+    "Peters"
+   ]
+  }
+ ],
+ "bestPlayers": [],
+ "spectators": "1’086",
+ "arena": "Bodensee-Arena AG",
+ "referees": "Marc Wiegand Lars Arpagaus",
+ "linesmen": "Sandro Gurtner Baptiste Humair",
+ "stats": {
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    0,
+    0,
+    0
+   ],
+   "guest": [
+    0,
+    0,
+    0
+   ]
+  },
+  "foPct": [
+   0.0,
+   0.0
+  ],
+  "ppTime": [
+   "07:36",
+   "10:00"
+  ],
+  "ppOpp": [
+   5,
+   5
+  ],
+  "ppPct": [
+   20.0,
+   0.0
+  ],
+  "pkPct": [
+   100.0,
+   80.0
+  ],
+  "abbr": [
+   "ZSC",
+   "SW"
+  ]
+ }
+}

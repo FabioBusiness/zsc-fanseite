@@ -1,0 +1,298 @@
+{
+ "events": [
+  {
+   "time": "04:47",
+   "period": "1",
+   "team": "guest",
+   "player": "Marti",
+   "type": "goal",
+   "score": "0:1",
+   "assists": [
+    "Andrighetto",
+    "Malgin"
+   ]
+  },
+  {
+   "time": "09:32",
+   "period": "1",
+   "team": "home",
+   "player": "Dufner",
+   "type": "goal",
+   "score": "1:1",
+   "assists": [
+    "Graf",
+    "Segafredo"
+   ]
+  },
+  {
+   "time": "09:58",
+   "period": "1",
+   "team": "home",
+   "player": "Larsson",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Spielverzögerung"
+  },
+  {
+   "time": "10:57",
+   "period": "1",
+   "team": "guest",
+   "player": "Knak",
+   "type": "goal",
+   "score": "1:2",
+   "assists": [
+    "Frödén",
+    "Andrighetto"
+   ]
+  },
+  {
+   "time": "22:57",
+   "period": "2",
+   "team": "guest",
+   "player": "Frödén",
+   "type": "goal",
+   "score": "1:3",
+   "assists": [
+    "Balcers",
+    "Schwendeler"
+   ]
+  },
+  {
+   "time": "28:03",
+   "period": "2",
+   "team": "guest",
+   "player": "Weber",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Spielverzögerung"
+  },
+  {
+   "time": "32:25",
+   "period": "2",
+   "team": "home",
+   "player": "Wetter",
+   "type": "goal",
+   "score": "2:3",
+   "assists": [
+    "Larsson",
+    "Jensen"
+   ]
+  },
+  {
+   "time": "35:21",
+   "period": "2",
+   "team": "home",
+   "player": "Albrecht",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "41:19",
+   "period": "3",
+   "team": "home",
+   "player": "Wetter",
+   "type": "goal",
+   "score": "3:3",
+   "assists": [
+    "Hofer"
+   ]
+  },
+  {
+   "time": "48:10",
+   "period": "3",
+   "team": "guest",
+   "player": "Strömwall",
+   "type": "goal",
+   "score": "3:4",
+   "assists": [
+    "Kukan"
+   ]
+  },
+  {
+   "time": "53:32",
+   "period": "3",
+   "team": "home",
+   "player": "Graf",
+   "type": "goal",
+   "score": "4:4",
+   "assists": [
+    "Herzog",
+    "Labanc"
+   ]
+  },
+  {
+   "time": "62:51",
+   "period": "OT",
+   "team": "home",
+   "player": "Larsson",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "62:51",
+   "period": "OT",
+   "team": "home",
+   "player": "Larsson",
+   "type": "penalty",
+   "minutes": 10,
+   "reason": "Unsportliches Verhalten gegenüber Offiziellen"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "guest",
+   "player": "Frödén",
+   "type": "goalie",
+   "note": "Torhüter: Punnenovs"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "home",
+   "player": "Wetter",
+   "type": "goalie",
+   "note": "Torhüter: Hrubec"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "guest",
+   "player": "Balcers",
+   "type": "goalie",
+   "note": "Torhüter: Punnenovs"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "home",
+   "player": "Labanc",
+   "type": "goalie",
+   "note": "Torhüter: Hrubec"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "guest",
+   "player": "Schwendeler",
+   "type": "goalie",
+   "note": "Torhüter: Punnenovs"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "home",
+   "player": "Lammer",
+   "type": "goalie",
+   "note": "Torhüter: Hrubec"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "guest",
+   "player": "Andrighetto",
+   "type": "goalie",
+   "note": "Torhüter: Punnenovs"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "home",
+   "player": "Graf",
+   "type": "goalie",
+   "note": "Torhüter: Hrubec"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "guest",
+   "player": "Malgin",
+   "type": "goalie",
+   "note": "Torhüter: Punnenovs"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "home",
+   "player": "Pilut",
+   "type": "goalie",
+   "note": "Torhüter: Hrubec"
+  }
+ ],
+ "bestPlayers": [],
+ "spectators": "5’744",
+ "arena": "St.Galler Kantonalbank Arena",
+ "referees": "Roland Gerber Michael Fritschi",
+ "linesmen": "Eric Cattaneo David Obwegeser",
+ "stats": {
+  "sog": [
+   25,
+   37
+  ],
+  "missed": [
+   9,
+   21
+  ],
+  "blocked": [
+   17,
+   21
+  ],
+  "faceoffs": [
+   24,
+   36
+  ],
+  "pim": [
+   16,
+   2
+  ],
+  "ppg": [
+   0,
+   1
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P",
+    "OT"
+   ],
+   "home": [
+    8,
+    8,
+    9,
+    0
+   ],
+   "guest": [
+    8,
+    13,
+    10,
+    6
+   ]
+  },
+  "foPct": [
+   39.34,
+   62.07
+  ],
+  "ppTime": [
+   "02:00",
+   "04:59"
+  ],
+  "ppOpp": [
+   1,
+   3
+  ],
+  "ppPct": [
+   0.0,
+   33.33
+  ],
+  "pkPct": [
+   66.67,
+   100.0
+  ],
+  "abbr": [
+   "SCRJ",
+   "ZSC"
+  ]
+ }
+}

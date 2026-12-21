@@ -15,7 +15,8 @@
   <header class="topbar">
     <div class="wrap topbar__inner">
       <a class="brand" href="#start" aria-label="Züri 1930, zur Übersicht">
-        <img class="brand__logo" src="logo-dark.svg" alt="Züri 1930" width="66" height="50">
+        <img class="brand__logo" src="logo-dark.svg" alt="Züri 1930" width="86" height="66">
+        <span class="brand__tag">Fanseite</span>
       </a>
       <nav class="nav" aria-label="Hauptnavigation">
         <a href="#start" data-nav="start">Übersicht</a>
@@ -99,6 +100,21 @@
           </div>
         </div>
         <ol class="games" id="games-list"></ol>
+      </div>
+    </section>
+
+    <section class="view game-view" data-view="spiel">
+      <div class="gd-hero" id="gd-hero"></div>
+      <div class="wrap gd-body">
+        <div class="gd-bar">
+          <a class="gd-back" href="#spiele">Alle Spiele</a>
+          <div class="tabs" role="tablist">
+            <button role="tab" aria-selected="true" data-gd="verlauf">Spielverlauf</button>
+            <button role="tab" aria-selected="false" data-gd="statistik">Statistik</button>
+          </div>
+        </div>
+        <div id="gd-verlauf" class="gd-panel"></div>
+        <div id="gd-statistik" class="gd-panel" hidden></div>
       </div>
     </section>
 

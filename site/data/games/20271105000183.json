@@ -1,0 +1,269 @@
+{
+ "events": [
+  {
+   "time": "03:30",
+   "period": "1",
+   "team": "guest",
+   "player": "Malgin",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Hoher Stock"
+  },
+  {
+   "time": "08:30",
+   "period": "1",
+   "team": "guest",
+   "player": "Niedermann",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "12:34",
+   "period": "1",
+   "team": "guest",
+   "player": "Baechler",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "20:39",
+   "period": "2",
+   "team": "home",
+   "player": "Frehner",
+   "type": "goal",
+   "score": "1:0",
+   "assists": [
+    "Gernat",
+    "Corvi"
+   ]
+  },
+  {
+   "time": "21:52",
+   "period": "2",
+   "team": "home",
+   "player": "Blandisi",
+   "type": "goal",
+   "score": "2:0",
+   "assists": [
+    "Tambellini",
+    "Gernat"
+   ]
+  },
+  {
+   "time": "28:25",
+   "period": "2",
+   "team": "guest",
+   "player": "Balcers",
+   "type": "goal",
+   "score": "2:1",
+   "assists": [
+    "Grant"
+   ]
+  },
+  {
+   "time": "28:35",
+   "period": "2",
+   "team": "guest",
+   "player": "Balcers",
+   "type": "goal",
+   "score": "2:2",
+   "assists": [
+    "Grant",
+    "Frödén"
+   ]
+  },
+  {
+   "time": "32:40",
+   "period": "2",
+   "team": "home",
+   "player": "Lemieux",
+   "type": "goal",
+   "score": "3:2",
+   "assists": [
+    "Allard",
+    "Asplund"
+   ]
+  },
+  {
+   "time": "34:43",
+   "period": "2",
+   "team": "home",
+   "player": "Waidacher",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Hoher Stock"
+  },
+  {
+   "time": "36:05",
+   "period": "2",
+   "team": "guest",
+   "player": "Frödén",
+   "type": "goal",
+   "score": "3:3",
+   "assists": [
+    "Kukan",
+    "Malgin"
+   ]
+  },
+  {
+   "time": "37:05",
+   "period": "2",
+   "team": "home",
+   "player": "Tambellini",
+   "type": "goal",
+   "score": "4:3",
+   "assists": [
+    "Asplund",
+    "Andersson"
+   ]
+  },
+  {
+   "time": "38:07",
+   "period": "2",
+   "team": "guest",
+   "player": "Schwendeler",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Spielverzögerung"
+  },
+  {
+   "time": "39:43",
+   "period": "2",
+   "team": "home",
+   "player": "Lemieux",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "43:25",
+   "period": "3",
+   "team": "home",
+   "player": "Lemieux",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Schwalbe / Beschönigen"
+  },
+  {
+   "time": "43:25",
+   "period": "3",
+   "team": "guest",
+   "player": "Greuter",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "45:05",
+   "period": "3",
+   "team": "home",
+   "player": "Jäger",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "57:24",
+   "period": "3",
+   "team": "guest",
+   "player": "Hrubec",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "58:59",
+   "period": "3",
+   "team": "guest",
+   "player": "Hrubec",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "59:05",
+   "period": "3",
+   "team": "guest",
+   "player": "Hrubec",
+   "type": "goalie",
+   "note": "OUT"
+  }
+ ],
+ "bestPlayers": [
+  {
+   "nr": "38",
+   "name": "Rudolfs Balcers"
+  }
+ ],
+ "spectators": "6’547",
+ "arena": "VAT Arena",
+ "referees": "Daniel Stricker Mark Lemelin",
+ "linesmen": "Marcel Allenspach Lars Nater",
+ "stats": {
+  "sog": [
+   36,
+   28
+  ],
+  "missed": [
+   19,
+   18
+  ],
+  "blocked": [
+   14,
+   15
+  ],
+  "faceoffs": [
+   37,
+   22
+  ],
+  "pim": [
+   8,
+   10
+  ],
+  "ppg": [
+   0,
+   1
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    10,
+    20,
+    6
+   ],
+   "guest": [
+    10,
+    11,
+    7
+   ]
+  },
+  "foPct": [
+   61.67,
+   37.29
+  ],
+  "ppTime": [
+   "07:36",
+   "04:58"
+  ],
+  "ppOpp": [
+   4,
+   3
+  ],
+  "ppPct": [
+   0.0,
+   33.33
+  ],
+  "pkPct": [
+   66.67,
+   100.0
+  ],
+  "abbr": [
+   "HCD",
+   "ZSC"
+  ]
+ }
+}

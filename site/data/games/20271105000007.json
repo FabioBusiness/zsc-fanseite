@@ -1,0 +1,244 @@
+{
+ "events": [
+  {
+   "time": "04:01",
+   "period": "1",
+   "team": "home",
+   "player": "Malgin",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Stockschlag"
+  },
+  {
+   "time": "05:20",
+   "period": "1",
+   "team": "guest",
+   "player": "Rohrbach",
+   "type": "goal",
+   "score": "0:1",
+   "assists": [
+    "Dionicio",
+    "Lehmann"
+   ]
+  },
+  {
+   "time": "05:54",
+   "period": "1",
+   "team": "home",
+   "player": "Knak",
+   "type": "goal",
+   "score": "1:1",
+   "assists": [
+    "Kukan"
+   ]
+  },
+  {
+   "time": "17:43",
+   "period": "1",
+   "team": "guest",
+   "player": "Barandun",
+   "type": "goal",
+   "score": "1:2",
+   "assists": [
+    "Milano",
+    "Alge"
+   ]
+  },
+  {
+   "time": "25:34",
+   "period": "2",
+   "team": "home",
+   "player": "Balcers",
+   "type": "goal",
+   "score": "2:2",
+   "assists": [
+    "Frödén",
+    "Lammikko"
+   ]
+  },
+  {
+   "time": "26:15",
+   "period": "2",
+   "team": "home",
+   "player": "Lehtonen",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "26:15",
+   "period": "2",
+   "team": "guest",
+   "player": "Scherwey",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "26:15",
+   "period": "2",
+   "team": "guest",
+   "player": "Lindholm",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "29:37",
+   "period": "2",
+   "team": "guest",
+   "player": "Barandun",
+   "type": "goal",
+   "score": "2:3",
+   "assists": [
+    "Mitchell",
+    "Abols"
+   ]
+  },
+  {
+   "time": "31:42",
+   "period": "2",
+   "team": "home",
+   "player": "Knak",
+   "type": "goal",
+   "score": "3:3",
+   "assists": [
+    "Malgin",
+    "Andrighetto"
+   ]
+  },
+  {
+   "time": "43:53",
+   "period": "3",
+   "team": "home",
+   "player": "Riedi",
+   "type": "goal",
+   "score": "4:3",
+   "assists": [
+    "Strömwall",
+    "Sigrist"
+   ]
+  },
+  {
+   "time": "57:45",
+   "period": "3",
+   "team": "guest",
+   "player": "Hughes",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "57:46",
+   "period": "3",
+   "team": "guest",
+   "player": "Hughes",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "58:17",
+   "period": "3",
+   "team": "guest",
+   "player": "Hughes",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "59:26",
+   "period": "3",
+   "team": "home",
+   "player": "Andrighetto",
+   "type": "goal",
+   "score": "5:3",
+   "assists": [
+    "Lammikko",
+    "Malgin"
+   ]
+  },
+  {
+   "time": "59:26",
+   "period": "3",
+   "team": "guest",
+   "player": "Hughes",
+   "type": "goalie",
+   "note": "IN"
+  }
+ ],
+ "bestPlayers": [
+  {
+   "nr": "36",
+   "name": "Simon Knak"
+  }
+ ],
+ "spectators": "10’618",
+ "arena": "Swiss Life Arena",
+ "referees": "Sean MacFarlane Marc Wiegand",
+ "linesmen": "Fabrizio Bachelut Benjamin Francey",
+ "stats": {
+  "sog": [
+   36,
+   32
+  ],
+  "missed": [
+   13,
+   7
+  ],
+  "blocked": [
+   13,
+   16
+  ],
+  "faceoffs": [
+   25,
+   24
+  ],
+  "pim": [
+   4,
+   4
+  ],
+  "ppg": [
+   0,
+   1
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    11,
+    15,
+    10
+   ],
+   "guest": [
+    7,
+    9,
+    16
+   ]
+  },
+  "foPct": [
+   51.02,
+   50.0
+  ],
+  "ppTime": [
+   "02:00",
+   "01:19"
+  ],
+  "ppOpp": [
+   1,
+   1
+  ],
+  "ppPct": [
+   0.0,
+   100.0
+  ],
+  "pkPct": [
+   0.0,
+   100.0
+  ],
+  "abbr": [
+   "ZSC",
+   "SCB"
+  ]
+ }
+}

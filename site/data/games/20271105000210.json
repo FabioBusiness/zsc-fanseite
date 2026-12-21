@@ -1,0 +1,249 @@
+{
+ "events": [
+  {
+   "time": "01:23",
+   "period": "1",
+   "team": "home",
+   "player": "Balcers",
+   "type": "goal",
+   "score": "1:0",
+   "assists": []
+  },
+  {
+   "time": "13:40",
+   "period": "1",
+   "team": "guest",
+   "player": "Grossniklaus",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Hoher Stock"
+  },
+  {
+   "time": "15:45",
+   "period": "1",
+   "team": "home",
+   "player": "Grant",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "15:45",
+   "period": "1",
+   "team": "guest",
+   "player": "Scherwey",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Behinderung"
+  },
+  {
+   "time": "21:13",
+   "period": "2",
+   "team": "home",
+   "player": "Riedi",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "24:01",
+   "period": "2",
+   "team": "guest",
+   "player": "Scherwey",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Hoher Stock"
+  },
+  {
+   "time": "25:40",
+   "period": "2",
+   "team": "home",
+   "player": "Frödén",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "26:43",
+   "period": "2",
+   "team": "guest",
+   "player": "Baumgartner",
+   "type": "goal",
+   "score": "1:1",
+   "assists": [
+    "Müller",
+    "Rohrbach"
+   ]
+  },
+  {
+   "time": "32:54",
+   "period": "2",
+   "team": "guest",
+   "player": "Rohrbach",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "37:35",
+   "period": "2",
+   "team": "home",
+   "player": "Geering",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "50:14",
+   "period": "3",
+   "team": "home",
+   "player": "Balcers",
+   "type": "goal",
+   "score": "2:1",
+   "assists": [
+    "Frödén",
+    "Geering"
+   ]
+  },
+  {
+   "time": "56:37",
+   "period": "3",
+   "team": "home",
+   "player": "Frödén",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "57:55",
+   "period": "3",
+   "team": "guest",
+   "player": "Von Burg",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "58:21",
+   "period": "3",
+   "team": "guest",
+   "player": "Von Burg",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "58:35",
+   "period": "3",
+   "team": "guest",
+   "player": "Von Burg",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "59:37",
+   "period": "3",
+   "team": "guest",
+   "player": "Abols",
+   "type": "goal",
+   "score": "2:2",
+   "assists": [
+    "Mitchell",
+    "Baumgartner"
+   ]
+  },
+  {
+   "time": "59:37",
+   "period": "3",
+   "team": "guest",
+   "player": "Von Burg",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "62:16",
+   "period": "OT",
+   "team": "guest",
+   "player": "Müller",
+   "type": "goal",
+   "score": "2:3",
+   "assists": [
+    "Lehmann",
+    "Dionicio"
+   ]
+  }
+ ],
+ "bestPlayers": [],
+ "spectators": "12’000",
+ "arena": "Swiss Life Arena",
+ "referees": "Mark Lemelin Marc Wiegand",
+ "linesmen": "Sébastien Duc Michael Stalder",
+ "stats": {
+  "sog": [
+   34,
+   25
+  ],
+  "missed": [
+   15,
+   12
+  ],
+  "blocked": [
+   11,
+   26
+  ],
+  "faceoffs": [
+   37,
+   30
+  ],
+  "pim": [
+   10,
+   8
+  ],
+  "ppg": [
+   0,
+   1
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P",
+    "OT"
+   ],
+   "home": [
+    10,
+    15,
+    8,
+    1
+   ],
+   "guest": [
+    4,
+    10,
+    10,
+    1
+   ]
+  },
+  "foPct": [
+   55.22,
+   44.78
+  ],
+  "ppTime": [
+   "05:39",
+   "06:42"
+  ],
+  "ppOpp": [
+   3,
+   4
+  ],
+  "ppPct": [
+   0.0,
+   25.0
+  ],
+  "pkPct": [
+   75.0,
+   100.0
+  ],
+  "abbr": [
+   "ZSC",
+   "SCB"
+  ]
+ }
+}

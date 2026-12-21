@@ -1,0 +1,326 @@
+{
+ "events": [
+  {
+   "time": "01:09",
+   "period": "1",
+   "team": "guest",
+   "player": "Iakovenko",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "02:21",
+   "period": "1",
+   "team": "guest",
+   "player": "Zryd",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Spielverzögerung"
+  },
+  {
+   "time": "02:41",
+   "period": "1",
+   "team": "home",
+   "player": "Baltisberger",
+   "type": "goal",
+   "score": "1:0",
+   "assists": [
+    "Lehtonen",
+    "Strömwall"
+   ]
+  },
+  {
+   "time": "04:14",
+   "period": "1",
+   "team": "home",
+   "player": "Lammikko",
+   "type": "goal",
+   "score": "2:0",
+   "assists": [
+    "Lehtonen"
+   ]
+  },
+  {
+   "time": "06:39",
+   "period": "1",
+   "team": "home",
+   "player": "Balcers",
+   "type": "goal",
+   "score": "3:0",
+   "assists": [
+    "Grant",
+    "Lehtonen"
+   ]
+  },
+  {
+   "time": "06:39",
+   "period": "1",
+   "team": "guest",
+   "player": "Östlund",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "06:39",
+   "period": "1",
+   "team": "guest",
+   "player": "Säteri",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "10:53",
+   "period": "1",
+   "team": "home",
+   "player": "Marti",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "12:27",
+   "period": "1",
+   "team": "guest",
+   "player": "Hofer",
+   "type": "goal",
+   "score": "3:1",
+   "assists": [
+    "Iakovenko",
+    "Zwerger"
+   ]
+  },
+  {
+   "time": "14:06",
+   "period": "1",
+   "team": "home",
+   "player": "Strömwall",
+   "type": "goal",
+   "score": "4:1",
+   "assists": [
+    "Weber",
+    "Grant"
+   ]
+  },
+  {
+   "time": "20:00",
+   "period": "2",
+   "team": "guest",
+   "player": "Söderström",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "24:16",
+   "period": "2",
+   "team": "guest",
+   "player": "Sablatnig",
+   "type": "goal",
+   "score": "4:2",
+   "assists": [
+    "Christen",
+    "Skinner"
+   ]
+  },
+  {
+   "time": "24:54",
+   "period": "2",
+   "team": "guest",
+   "player": "Hofer",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Hoher Stock"
+  },
+  {
+   "time": "30:17",
+   "period": "2",
+   "team": "guest",
+   "player": "Sablatnig",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Behinderung"
+  },
+  {
+   "time": "31:15",
+   "period": "2",
+   "team": "home",
+   "player": "Baltisberger",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "34:32",
+   "period": "2",
+   "team": "guest",
+   "player": "Aeschbach",
+   "type": "goal",
+   "score": "4:3",
+   "assists": [
+    "Sever",
+    "Vermin"
+   ]
+  },
+  {
+   "time": "43:58",
+   "period": "3",
+   "team": "guest",
+   "player": "Zryd",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "45:07",
+   "period": "3",
+   "team": "home",
+   "player": "Knak",
+   "type": "goal",
+   "score": "5:3",
+   "assists": [
+    "Malgin",
+    "Andrighetto"
+   ]
+  },
+  {
+   "time": "54:13",
+   "period": "3",
+   "team": "home",
+   "player": "Bader",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "56:12",
+   "period": "3",
+   "team": "guest",
+   "player": "Östlund",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "56:44",
+   "period": "3",
+   "team": "guest",
+   "player": "Östlund",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "56:58",
+   "period": "3",
+   "team": "guest",
+   "player": "Östlund",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "57:02",
+   "period": "3",
+   "team": "home",
+   "player": "Malgin",
+   "type": "goal",
+   "score": "6:3",
+   "assists": [
+    "Weber",
+    "Knak"
+   ]
+  },
+  {
+   "time": "57:02",
+   "period": "3",
+   "team": "guest",
+   "player": "Östlund",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "57:34",
+   "period": "3",
+   "team": "guest",
+   "player": "Bärtschi",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Hoher Stock"
+  }
+ ],
+ "bestPlayers": [
+  {
+   "nr": "14",
+   "name": "Chris Baltisberger"
+  }
+ ],
+ "spectators": "9’938",
+ "arena": "Swiss Life Arena",
+ "referees": "Miroslav Stolc Lars Arpagaus",
+ "linesmen": "Fabrizio Bachelut Lars Nater",
+ "stats": {
+  "sog": [
+   38,
+   28
+  ],
+  "missed": [
+   18,
+   8
+  ],
+  "blocked": [
+   12,
+   9
+  ],
+  "faceoffs": [
+   35,
+   31
+  ],
+  "pim": [
+   6,
+   14
+  ],
+  "ppg": [
+   3,
+   1
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    15,
+    14,
+    9
+   ],
+   "guest": [
+    7,
+    8,
+    13
+   ]
+  },
+  "foPct": [
+   53.85,
+   50.82
+  ],
+  "ppTime": [
+   "11:12",
+   "04:32"
+  ],
+  "ppOpp": [
+   8,
+   3
+  ],
+  "ppPct": [
+   37.5,
+   33.33
+  ],
+  "pkPct": [
+   66.67,
+   62.5
+  ],
+  "abbr": [
+   "ZSC",
+   "EHCB"
+  ]
+ }
+}

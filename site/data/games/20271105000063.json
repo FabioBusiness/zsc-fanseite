@@ -1,0 +1,206 @@
+{
+ "events": [
+  {
+   "time": "21:46",
+   "period": "2",
+   "team": "home",
+   "player": "Marti",
+   "type": "goal",
+   "score": "1:0",
+   "assists": [
+    "Andrighetto",
+    "Malgin"
+   ]
+  },
+  {
+   "time": "27:31",
+   "period": "2",
+   "team": "home",
+   "player": "Geering",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "27:36",
+   "period": "2",
+   "team": "guest",
+   "player": "Baragano",
+   "type": "goal",
+   "score": "1:1",
+   "assists": [
+    "Lazar",
+    "Fuchs"
+   ]
+  },
+  {
+   "time": "29:27",
+   "period": "2",
+   "team": "guest",
+   "player": "Marti",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Stockschlag"
+  },
+  {
+   "time": "29:59",
+   "period": "2",
+   "team": "home",
+   "player": "Knak",
+   "type": "goal",
+   "score": "2:1",
+   "assists": [
+    "Malgin",
+    "Andrighetto"
+   ]
+  },
+  {
+   "time": "30:56",
+   "period": "2",
+   "team": "home",
+   "player": "Sigrist",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "30:56",
+   "period": "2",
+   "team": "home",
+   "player": "Gruber",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "30:56",
+   "period": "2",
+   "team": "guest",
+   "player": "Vouardoux",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "30:56",
+   "period": "2",
+   "team": "guest",
+   "player": "Fust",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "44:00",
+   "period": "3",
+   "team": "guest",
+   "player": "Rüegsegger",
+   "type": "goal",
+   "score": "2:2",
+   "assists": [
+    "Lazar"
+   ]
+  },
+  {
+   "time": "44:52",
+   "period": "3",
+   "team": "guest",
+   "player": "Loeffel",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "64:20",
+   "period": "OT",
+   "team": "home",
+   "player": "Kukan",
+   "type": "goal",
+   "score": "3:2",
+   "assists": [
+    "Strömwall",
+    "Malgin"
+   ]
+  }
+ ],
+ "bestPlayers": [
+  {
+   "nr": "62",
+   "name": "Denis Malgin"
+  }
+ ],
+ "spectators": "10’556",
+ "arena": "Swiss Life Arena",
+ "referees": "Michaël Tscherrig Loïc Ruprecht",
+ "linesmen": "Nathy Bürgy Dominik Bichsel",
+ "stats": {
+  "sog": [
+   37,
+   28
+  ],
+  "missed": [
+   14,
+   6
+  ],
+  "blocked": [
+   15,
+   18
+  ],
+  "faceoffs": [
+   25,
+   22
+  ],
+  "pim": [
+   6,
+   8
+  ],
+  "ppg": [
+   1,
+   1
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P",
+    "OT"
+   ],
+   "home": [
+    10,
+    15,
+    6,
+    6
+   ],
+   "guest": [
+    3,
+    12,
+    10,
+    3
+   ]
+  },
+  "foPct": [
+   54.35,
+   45.83
+  ],
+  "ppTime": [
+   "02:32",
+   "00:05"
+  ],
+  "ppOpp": [
+   2,
+   1
+  ],
+  "ppPct": [
+   50.0,
+   100.0
+  ],
+  "pkPct": [
+   0.0,
+   50.0
+  ],
+  "abbr": [
+   "ZSC",
+   "LHC"
+  ]
+ }
+}

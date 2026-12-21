@@ -1,0 +1,268 @@
+{
+ "events": [
+  {
+   "time": "02:41",
+   "period": "1",
+   "team": "guest",
+   "player": "Lammikko",
+   "type": "goal",
+   "score": "0:1",
+   "assists": [
+    "Gruber",
+    "Lehtonen"
+   ]
+  },
+  {
+   "time": "10:36",
+   "period": "1",
+   "team": "home",
+   "player": "Karrer",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Cross-Check"
+  },
+  {
+   "time": "10:36",
+   "period": "1",
+   "team": "home",
+   "player": "Henauer",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "12:01",
+   "period": "1",
+   "team": "guest",
+   "player": "Grant",
+   "type": "goal",
+   "score": "0:2",
+   "assists": [
+    "Lehtonen",
+    "Strömwall"
+   ]
+  },
+  {
+   "time": "12:49",
+   "period": "1",
+   "team": "home",
+   "player": "Puljujärvi",
+   "type": "penalty",
+   "minutes": 5,
+   "reason": "Bandencheck"
+  },
+  {
+   "time": "15:06",
+   "period": "1",
+   "team": "guest",
+   "player": "Frödén",
+   "type": "goal",
+   "score": "0:3",
+   "assists": [
+    "Malgin",
+    "Kukan"
+   ]
+  },
+  {
+   "time": "15:35",
+   "period": "1",
+   "team": "guest",
+   "player": "Andrighetto",
+   "type": "goal",
+   "score": "0:4",
+   "assists": [
+    "Frödén",
+    "Malgin"
+   ]
+  },
+  {
+   "time": "17:09",
+   "period": "1",
+   "team": "guest",
+   "player": "Kukan",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Unkorrekte Ausrüstung"
+  },
+  {
+   "time": "17:17",
+   "period": "1",
+   "team": "home",
+   "player": "Miranda",
+   "type": "goal",
+   "score": "1:4",
+   "assists": [
+    "Henauer",
+    "Chanton"
+   ]
+  },
+  {
+   "time": "33:35",
+   "period": "2",
+   "team": "guest",
+   "player": "Weber",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Bandencheck"
+  },
+  {
+   "time": "37:48",
+   "period": "2",
+   "team": "guest",
+   "player": "Gruber",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "54:20",
+   "period": "3",
+   "team": "home",
+   "player": "Chanton",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "55:39",
+   "period": "3",
+   "team": "home",
+   "player": "Miranda",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "57:52",
+   "period": "3",
+   "team": "home",
+   "player": "van Pottelberghe",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "57:52",
+   "period": "3",
+   "team": "home",
+   "player": "Charlin",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "58:29",
+   "period": "3",
+   "team": "home",
+   "player": "Puljujärvi",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Behinderung"
+  },
+  {
+   "time": "58:29",
+   "period": "3",
+   "team": "guest",
+   "player": "Weber",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Cross-Check"
+  },
+  {
+   "time": "59:12",
+   "period": "3",
+   "team": "guest",
+   "player": "Baechler",
+   "type": "goal",
+   "score": "1:5",
+   "assists": [
+    "Hrubec",
+    "Sigrist"
+   ]
+  },
+  {
+   "time": "60:00",
+   "period": "OT",
+   "team": "guest",
+   "player": "Schwendeler",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  }
+ ],
+ "bestPlayers": [
+  {
+   "nr": "28",
+   "name": "Jesper Fröden"
+  }
+ ],
+ "spectators": "6’429",
+ "arena": "Les Vernets",
+ "referees": "Roland Gerber Mikko Kaukokari",
+ "linesmen": "Dominik Bichsel Georges Huguet",
+ "stats": {
+  "sog": [
+   23,
+   32
+  ],
+  "missed": [
+   8,
+   11
+  ],
+  "blocked": [
+   15,
+   18
+  ],
+  "faceoffs": [
+   32,
+   21
+  ],
+  "pim": [
+   15,
+   10
+  ],
+  "ppg": [
+   0,
+   3
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    8,
+    6,
+    9
+   ],
+   "guest": [
+    13,
+    11,
+    8
+   ]
+  },
+  "foPct": [
+   59.26,
+   39.62
+  ],
+  "ppTime": [
+   "05:20",
+   "09:39"
+  ],
+  "ppOpp": [
+   3,
+   5
+  ],
+  "ppPct": [
+   0.0,
+   60.0
+  ],
+  "pkPct": [
+   40.0,
+   100.0
+  ],
+  "abbr": [
+   "GSHC",
+   "ZSC"
+  ]
+ }
+}

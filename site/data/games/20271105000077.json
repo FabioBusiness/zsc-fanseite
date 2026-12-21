@@ -1,0 +1,269 @@
+{
+ "events": [
+  {
+   "time": "02:31",
+   "period": "1",
+   "team": "guest",
+   "player": "Marchon",
+   "type": "goal",
+   "score": "0:1",
+   "assists": [
+    "Taibel",
+    "Rathgeb"
+   ]
+  },
+  {
+   "time": "03:32",
+   "period": "1",
+   "team": "home",
+   "player": "Frödén",
+   "type": "goal",
+   "score": "1:1",
+   "assists": [
+    "Berni",
+    "Balcers"
+   ]
+  },
+  {
+   "time": "10:40",
+   "period": "1",
+   "team": "guest",
+   "player": "Kapla",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "13:27",
+   "period": "1",
+   "team": "home",
+   "player": "Bader",
+   "type": "goal",
+   "score": "2:1",
+   "assists": [
+    "Gruber"
+   ]
+  },
+  {
+   "time": "20:00",
+   "period": "2",
+   "team": "home",
+   "player": "Weber",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Cross-Check"
+  },
+  {
+   "time": "21:55",
+   "period": "2",
+   "team": "guest",
+   "player": "Richard",
+   "type": "goal",
+   "score": "2:2",
+   "assists": [
+    "Kapla",
+    "Borgström"
+   ]
+  },
+  {
+   "time": "23:36",
+   "period": "2",
+   "team": "home",
+   "player": "Frödén",
+   "type": "goal",
+   "score": "3:2",
+   "assists": [
+    "Kukan",
+    "Balcers"
+   ]
+  },
+  {
+   "time": "28:51",
+   "period": "2",
+   "team": "guest",
+   "player": "Seiler",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "29:36",
+   "period": "2",
+   "team": "guest",
+   "player": "Bertschy",
+   "type": "goal",
+   "score": "3:3",
+   "assists": [
+    "Taibel",
+    "Waeber"
+   ]
+  },
+  {
+   "time": "30:35",
+   "period": "2",
+   "team": "home",
+   "player": "Baltisberger",
+   "type": "goal",
+   "score": "4:3",
+   "assists": [
+    "Lehtonen",
+    "Lammikko"
+   ]
+  },
+  {
+   "time": "31:49",
+   "period": "2",
+   "team": "home",
+   "player": "Riedi",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Stockschlag"
+  },
+  {
+   "time": "34:41",
+   "period": "2",
+   "team": "home",
+   "player": "Malgin",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "48:03",
+   "period": "3",
+   "team": "home",
+   "player": "Balcers",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "49:36",
+   "period": "3",
+   "team": "guest",
+   "player": "Borgström",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "57:38",
+   "period": "3",
+   "team": "guest",
+   "player": "Waeber",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "59:18",
+   "period": "3",
+   "team": "guest",
+   "player": "Hedlund",
+   "type": "goal",
+   "score": "4:4",
+   "assists": [
+    "Rathgeb",
+    "Borgström"
+   ]
+  },
+  {
+   "time": "59:18",
+   "period": "3",
+   "team": "guest",
+   "player": "Waeber",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "64:28",
+   "period": "OT",
+   "team": "home",
+   "player": "Lammikko",
+   "type": "goal",
+   "score": "5:4",
+   "assists": [
+    "Andrighetto"
+   ]
+  }
+ ],
+ "bestPlayers": [
+  {
+   "nr": "28",
+   "name": "Jesper Fröden"
+  }
+ ],
+ "spectators": "11’644",
+ "arena": "Swiss Life Arena",
+ "referees": "Miroslav Stolc Daniel Stricker",
+ "linesmen": "Lars Nater Benjamin Francey",
+ "stats": {
+  "sog": [
+   26,
+   25
+  ],
+  "missed": [
+   14,
+   7
+  ],
+  "blocked": [
+   16,
+   14
+  ],
+  "faceoffs": [
+   35,
+   22
+  ],
+  "pim": [
+   8,
+   6
+  ],
+  "ppg": [
+   1,
+   1
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P",
+    "OT"
+   ],
+   "home": [
+    10,
+    8,
+    5,
+    3
+   ],
+   "guest": [
+    8,
+    9,
+    8,
+    0
+   ]
+  },
+  "foPct": [
+   62.5,
+   39.29
+  ],
+  "ppTime": [
+   "05:17",
+   "07:28"
+  ],
+  "ppOpp": [
+   3,
+   4
+  ],
+  "ppPct": [
+   33.33,
+   25.0
+  ],
+  "pkPct": [
+   75.0,
+   66.67
+  ],
+  "abbr": [
+   "ZSC",
+   "FRI"
+  ]
+ }
+}

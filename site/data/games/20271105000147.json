@@ -1,0 +1,211 @@
+{
+ "events": [
+  {
+   "time": "02:36",
+   "period": "1",
+   "team": "guest",
+   "player": "Gredig",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "24:46",
+   "period": "2",
+   "team": "home",
+   "player": "Baechler",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Stockschlag"
+  },
+  {
+   "time": "35:49",
+   "period": "2",
+   "team": "home",
+   "player": "Weber",
+   "type": "goal",
+   "score": "1:0",
+   "assists": [
+    "Berni",
+    "Sigrist"
+   ]
+  },
+  {
+   "time": "39:13",
+   "period": "2",
+   "team": "home",
+   "player": "Grant",
+   "type": "goal",
+   "score": "2:0",
+   "assists": [
+    "Geering",
+    "Frödén"
+   ]
+  },
+  {
+   "time": "44:03",
+   "period": "3",
+   "team": "home",
+   "player": "",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Zu viele Spieler auf dem Eis"
+  },
+  {
+   "time": "44:35",
+   "period": "3",
+   "team": "guest",
+   "player": "Kubalik",
+   "type": "goal",
+   "score": "2:1",
+   "assists": [
+    "Rohrer",
+    "Wingerli"
+   ]
+  },
+  {
+   "time": "45:49",
+   "period": "3",
+   "team": "guest",
+   "player": "Wingerli",
+   "type": "goal",
+   "score": "2:2",
+   "assists": [
+    "Kovar",
+    "Tatar"
+   ]
+  },
+  {
+   "time": "46:48",
+   "period": "3",
+   "team": "guest",
+   "player": "Sklenicka",
+   "type": "goal",
+   "score": "2:3",
+   "assists": [
+    "Lindemann",
+    "Diaz"
+   ]
+  },
+  {
+   "time": "58:02",
+   "period": "3",
+   "team": "home",
+   "player": "Hrubec",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "59:01",
+   "period": "3",
+   "team": "guest",
+   "player": "Rohrer",
+   "type": "goal",
+   "score": "2:4",
+   "assists": [
+    "Hofmann"
+   ]
+  },
+  {
+   "time": "59:01",
+   "period": "3",
+   "team": "home",
+   "player": "Hrubec",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "59:16",
+   "period": "3",
+   "team": "home",
+   "player": "Hrubec",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "59:46",
+   "period": "3",
+   "team": "home",
+   "player": "Hrubec",
+   "type": "goalie",
+   "note": "IN"
+  }
+ ],
+ "bestPlayers": [
+  {
+   "nr": "8",
+   "name": "Willy Riedi"
+  }
+ ],
+ "spectators": "12’000",
+ "arena": "Swiss Life Arena",
+ "referees": "Daniel Piechaczek Daniel Stricker",
+ "linesmen": "David Obwegeser Dominik Altmann",
+ "stats": {
+  "sog": [
+   21,
+   24
+  ],
+  "missed": [
+   8,
+   8
+  ],
+  "blocked": [
+   14,
+   23
+  ],
+  "faceoffs": [
+   22,
+   28
+  ],
+  "pim": [
+   4,
+   2
+  ],
+  "ppg": [
+   0,
+   1
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    7,
+    10,
+    4
+   ],
+   "guest": [
+    7,
+    7,
+    10
+   ]
+  },
+  "foPct": [
+   44.0,
+   56.0
+  ],
+  "ppTime": [
+   "02:00",
+   "02:32"
+  ],
+  "ppOpp": [
+   1,
+   2
+  ],
+  "ppPct": [
+   0.0,
+   50.0
+  ],
+  "pkPct": [
+   50.0,
+   100.0
+  ],
+  "abbr": [
+   "ZSC",
+   "EVZ"
+  ]
+ }
+}

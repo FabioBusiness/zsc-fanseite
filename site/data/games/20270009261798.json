@@ -1,0 +1,137 @@
+{
+ "events": [
+  {
+   "time": "10:25",
+   "period": "1",
+   "team": "guest",
+   "player": "Fazzini",
+   "type": "goal",
+   "score": "0:1",
+   "assists": [
+    "Dahlström"
+   ]
+  },
+  {
+   "time": "16:04",
+   "period": "1",
+   "team": "home",
+   "player": "Knak",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "25:39",
+   "period": "2",
+   "team": "guest",
+   "player": "Tanner",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "35:26",
+   "period": "2",
+   "team": "guest",
+   "player": "Lycksell",
+   "type": "goal",
+   "score": "0:2",
+   "assists": [
+    "Canonica",
+    "Dahlström"
+   ]
+  },
+  {
+   "time": "39:32",
+   "period": "2",
+   "team": "home",
+   "player": "Marti",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Behinderung"
+  },
+  {
+   "time": "40:57",
+   "period": "3",
+   "team": "home",
+   "player": "Grant",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "52:06",
+   "period": "3",
+   "team": "guest",
+   "player": "Alatalo",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "58:02",
+   "period": "3",
+   "team": "home",
+   "player": "Hrubec",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "58:48",
+   "period": "3",
+   "team": "guest",
+   "player": "Alatalo",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Spielverzögerung"
+  }
+ ],
+ "bestPlayers": [],
+ "spectators": "528",
+ "arena": "Bodensee-Arena AG",
+ "referees": "Loïc Ruprecht Roland Gerber",
+ "linesmen": "Dominik Bichsel Lars Nater",
+ "stats": {
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    4,
+    0,
+    0
+   ],
+   "guest": [
+    6,
+    0,
+    0
+   ]
+  },
+  "foPct": [
+   62.5,
+   37.5
+  ],
+  "ppTime": [
+   "05:12",
+   "05:25"
+  ],
+  "ppOpp": [
+   3,
+   3
+  ],
+  "ppPct": [
+   0.0,
+   0.0
+  ],
+  "pkPct": [
+   100.0,
+   100.0
+  ],
+  "abbr": [
+   "ZSC",
+   "HCL"
+  ]
+ }
+}

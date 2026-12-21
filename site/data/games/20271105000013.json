@@ -1,0 +1,289 @@
+{
+ "events": [
+  {
+   "time": "02:20",
+   "period": "1",
+   "team": "guest",
+   "player": "Lehtonen",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Behinderung"
+  },
+  {
+   "time": "07:24",
+   "period": "1",
+   "team": "home",
+   "player": "Dahlen",
+   "type": "goal",
+   "score": "1:0",
+   "assists": [
+    "Baltisberger",
+    "Pettersson"
+   ]
+  },
+  {
+   "time": "08:58",
+   "period": "1",
+   "team": "guest",
+   "player": "Bader",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "23:46",
+   "period": "2",
+   "team": "home",
+   "player": "Meier",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Behinderung"
+  },
+  {
+   "time": "25:06",
+   "period": "2",
+   "team": "home",
+   "player": "Baltisberger",
+   "type": "penalty",
+   "minutes": 5,
+   "reason": "Stockstich"
+  },
+  {
+   "time": "25:06",
+   "period": "2",
+   "team": "home",
+   "player": "Baltisberger",
+   "type": "penalty",
+   "minutes": 20,
+   "reason": "Stockstich"
+  },
+  {
+   "time": "30:48",
+   "period": "2",
+   "team": "home",
+   "player": "Lehmann",
+   "type": "goal",
+   "score": "2:0",
+   "assists": [
+    "Björninen"
+   ]
+  },
+  {
+   "time": "35:59",
+   "period": "2",
+   "team": "home",
+   "player": "Salzgeber",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "37:29",
+   "period": "2",
+   "team": "guest",
+   "player": "Knak",
+   "type": "goal",
+   "score": "2:1",
+   "assists": [
+    "Frödén",
+    "Andrighetto"
+   ]
+  },
+  {
+   "time": "42:14",
+   "period": "3",
+   "team": "guest",
+   "player": "Berni",
+   "type": "goal",
+   "score": "2:2",
+   "assists": [
+    "Weber",
+    "Baechler"
+   ]
+  },
+  {
+   "time": "44:57",
+   "period": "3",
+   "team": "guest",
+   "player": "Riedi",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "45:52",
+   "period": "3",
+   "team": "home",
+   "player": "Mäenalanen",
+   "type": "goal",
+   "score": "3:2",
+   "assists": [
+    "Bachofner",
+    "Björninen"
+   ]
+  },
+  {
+   "time": "49:20",
+   "period": "3",
+   "team": "home",
+   "player": "Mäenalanen",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "49:20",
+   "period": "3",
+   "team": "guest",
+   "player": "Lammikko",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "50:34",
+   "period": "3",
+   "team": "guest",
+   "player": "Baechler",
+   "type": "goal",
+   "score": "3:3",
+   "assists": [
+    "Lehtonen",
+    "Riedi"
+   ]
+  },
+  {
+   "time": "57:20",
+   "period": "3",
+   "team": "guest",
+   "player": "Baechler",
+   "type": "goal",
+   "score": "3:4",
+   "assists": [
+    "Riedi",
+    "Strömwall"
+   ]
+  },
+  {
+   "time": "58:06",
+   "period": "3",
+   "team": "home",
+   "player": "Boltshauser",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "59:45",
+   "period": "3",
+   "team": "guest",
+   "player": "Marti",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Unsportliches Verhalten"
+  },
+  {
+   "time": "59:45",
+   "period": "3",
+   "team": "home",
+   "player": "Mäenalanen",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Unsportliches Verhalten"
+  },
+  {
+   "time": "59:45",
+   "period": "3",
+   "team": "home",
+   "player": "Mäenalanen",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Stockschlag"
+  },
+  {
+   "time": "59:45",
+   "period": "3",
+   "team": "guest",
+   "player": "Marti",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Stockschlag"
+  }
+ ],
+ "bestPlayers": [
+  {
+   "nr": "18",
+   "name": "Nicolas Baechler"
+  }
+ ],
+ "spectators": "5’608",
+ "arena": "emmental versicherung arena",
+ "referees": "Mark Lemelin Julien Staudenmann",
+ "linesmen": "Zach Steenstra Dominik Bichsel",
+ "stats": {
+  "sog": [
+   28,
+   39
+  ],
+  "missed": [
+   7,
+   13
+  ],
+  "blocked": [
+   22,
+   10
+  ],
+  "faceoffs": [
+   36,
+   29
+  ],
+  "pim": [
+   35,
+   12
+  ],
+  "ppg": [
+   1,
+   1
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    12,
+    5,
+    11
+   ],
+   "guest": [
+    5,
+    22,
+    12
+   ]
+  },
+  "foPct": [
+   54.55,
+   42.65
+  ],
+  "ppTime": [
+   "04:55",
+   "07:50"
+  ],
+  "ppOpp": [
+   3,
+   3
+  ],
+  "ppPct": [
+   33.33,
+   33.33
+  ],
+  "pkPct": [
+   66.67,
+   66.67
+  ],
+  "abbr": [
+   "SCL",
+   "ZSC"
+  ]
+ }
+}

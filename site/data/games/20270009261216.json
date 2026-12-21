@@ -1,0 +1,288 @@
+{
+ "events": [
+  {
+   "time": "05:34",
+   "period": "1",
+   "team": "guest",
+   "player": "Frödén",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Bandencheck"
+  },
+  {
+   "time": "05:54",
+   "period": "1",
+   "team": "home",
+   "player": "Aaltonen",
+   "type": "goal",
+   "score": "1:0",
+   "assists": []
+  },
+  {
+   "time": "06:17",
+   "period": "1",
+   "team": "home",
+   "player": "Kreis",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "11:12",
+   "period": "1",
+   "team": "home",
+   "player": "Baumgartner",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Spielverzögerung"
+  },
+  {
+   "time": "12:14",
+   "period": "1",
+   "team": "guest",
+   "player": "Balcers",
+   "type": "goal",
+   "score": "1:1",
+   "assists": [
+    "Lammikko",
+    "Frödén"
+   ]
+  },
+  {
+   "time": "12:37",
+   "period": "1",
+   "team": "guest",
+   "player": "Gruber",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "14:15",
+   "period": "1",
+   "team": "home",
+   "player": "Marchon",
+   "type": "goal",
+   "score": "2:1",
+   "assists": [
+    "Baumgartner"
+   ]
+  },
+  {
+   "time": "21:52",
+   "period": "2",
+   "team": "guest",
+   "player": "Marti",
+   "type": "penalty",
+   "minutes": null,
+   "reason": "Penaltyschuss"
+  },
+  {
+   "time": "22:15",
+   "period": "2",
+   "team": "home",
+   "player": "Aaltonen",
+   "type": "goal",
+   "score": "3:1",
+   "assists": [
+    "Alge",
+    "Milano"
+   ]
+  },
+  {
+   "time": "26:00",
+   "period": "2",
+   "team": "guest",
+   "player": "Lammikko",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Hoher Stock"
+  },
+  {
+   "time": "28:01",
+   "period": "2",
+   "team": "home",
+   "player": "Bemström",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Behinderung"
+  },
+  {
+   "time": "33:46",
+   "period": "2",
+   "team": "guest",
+   "player": "Lehtonen",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "34:49",
+   "period": "2",
+   "team": "home",
+   "player": "Abols",
+   "type": "goal",
+   "score": "4:1",
+   "assists": [
+    "Mitchell",
+    "Aaltonen"
+   ]
+  },
+  {
+   "time": "41:05",
+   "period": "3",
+   "team": "guest",
+   "player": "Lehtonen",
+   "type": "goal",
+   "score": "4:2",
+   "assists": [
+    "Balcers"
+   ]
+  },
+  {
+   "time": "48:53",
+   "period": "3",
+   "team": "guest",
+   "player": "Sigrist",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Behinderung"
+  },
+  {
+   "time": "54:01",
+   "period": "3",
+   "team": "guest",
+   "player": "Riedi",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "54:01",
+   "period": "3",
+   "team": "home",
+   "player": "Abols",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Cross-Check"
+  },
+  {
+   "time": "54:01",
+   "period": "3",
+   "team": "home",
+   "player": "Abols",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "55:12",
+   "period": "3",
+   "team": "guest",
+   "player": "Meier",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "58:37",
+   "period": "3",
+   "team": "guest",
+   "player": "Hrubec",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "58:53",
+   "period": "3",
+   "team": "home",
+   "player": "Müller",
+   "type": "goal",
+   "score": "5:2",
+   "assists": [
+    "Baumgartner",
+    "Rohrbach"
+   ]
+  },
+  {
+   "time": "58:53",
+   "period": "3",
+   "team": "guest",
+   "player": "Hrubec",
+   "type": "goalie",
+   "note": "IN"
+  }
+ ],
+ "bestPlayers": [],
+ "spectators": "1’427",
+ "arena": "Sportzentrum Sagibach",
+ "referees": "Daniel Piechaczek Alex Dipietro",
+ "linesmen": "Baptiste Humair Dominik Bichsel",
+ "stats": {
+  "sog": [
+   24,
+   26
+  ],
+  "missed": [
+   4,
+   4
+  ],
+  "blocked": [
+   13,
+   15
+  ],
+  "faceoffs": [
+   29,
+   31
+  ],
+  "pim": [
+   10,
+   14
+  ],
+  "ppg": [
+   3,
+   1
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    8,
+    10,
+    6
+   ],
+   "guest": [
+    7,
+    7,
+    12
+   ]
+  },
+  "foPct": [
+   48.33,
+   51.67
+  ],
+  "ppTime": [
+   "08:12",
+   "06:13"
+  ],
+  "ppOpp": [
+   6,
+   4
+  ],
+  "ppPct": [
+   50.0,
+   25.0
+  ],
+  "pkPct": [
+   75.0,
+   50.0
+  ],
+  "abbr": [
+   "SCB",
+   "ZSC"
+  ]
+ }
+}

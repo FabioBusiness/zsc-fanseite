@@ -1,0 +1,206 @@
+{
+ "events": [
+  {
+   "time": "25:20",
+   "period": "2",
+   "team": "home",
+   "player": "Kneubuehler",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "28:06",
+   "period": "2",
+   "team": "guest",
+   "player": "Riedi",
+   "type": "goal",
+   "score": "0:1",
+   "assists": [
+    "Andrighetto",
+    "Malgin"
+   ]
+  },
+  {
+   "time": "33:56",
+   "period": "2",
+   "team": "home",
+   "player": "Vesey",
+   "type": "goal",
+   "score": "1:1",
+   "assists": [
+    "Chanton",
+    "Kneubuehler"
+   ]
+  },
+  {
+   "time": "35:26",
+   "period": "2",
+   "team": "guest",
+   "player": "Baechler",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Stockschlag"
+  },
+  {
+   "time": "38:48",
+   "period": "2",
+   "team": "guest",
+   "player": "Malgin",
+   "type": "penalty",
+   "minutes": 5,
+   "reason": "Ellbogencheck"
+  },
+  {
+   "time": "38:48",
+   "period": "2",
+   "team": "guest",
+   "player": "Malgin",
+   "type": "penalty",
+   "minutes": 20,
+   "reason": "Ellbogencheck"
+  },
+  {
+   "time": "48:27",
+   "period": "3",
+   "team": "guest",
+   "player": "Weber",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "49:11",
+   "period": "3",
+   "team": "home",
+   "player": "Verboon",
+   "type": "goal",
+   "score": "2:1",
+   "assists": [
+    "Boqvist",
+    "Le Coultre"
+   ]
+  },
+  {
+   "time": "57:46",
+   "period": "3",
+   "team": "guest",
+   "player": "Hrubec",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "58:52",
+   "period": "3",
+   "team": "home",
+   "player": "Kneubuehler",
+   "type": "goal",
+   "score": "3:1",
+   "assists": [
+    "Boqvist"
+   ]
+  },
+  {
+   "time": "58:52",
+   "period": "3",
+   "team": "guest",
+   "player": "Hrubec",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "59:03",
+   "period": "3",
+   "team": "guest",
+   "player": "Hrubec",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "59:50",
+   "period": "3",
+   "team": "home",
+   "player": "Saarijärvi",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Cross-Check"
+  }
+ ],
+ "bestPlayers": [
+  {
+   "nr": "56",
+   "name": "Tim Berni"
+  }
+ ],
+ "spectators": "6’221",
+ "arena": "Les Vernets",
+ "referees": "Loïc Ruprecht Sean MacFarlane",
+ "linesmen": "Zach Steenstra Stany Gnemmi",
+ "stats": {
+  "sog": [
+   30,
+   38
+  ],
+  "missed": [
+   11,
+   14
+  ],
+  "blocked": [
+   18,
+   16
+  ],
+  "faceoffs": [
+   26,
+   28
+  ],
+  "pim": [
+   4,
+   29
+  ],
+  "ppg": [
+   1,
+   0
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    13,
+    6,
+    11
+   ],
+   "guest": [
+    17,
+    6,
+    15
+   ]
+  },
+  "foPct": [
+   48.15,
+   51.85
+  ],
+  "ppTime": [
+   "07:44",
+   "02:10"
+  ],
+  "ppOpp": [
+   3,
+   2
+  ],
+  "ppPct": [
+   33.33,
+   0.0
+  ],
+  "pkPct": [
+   100.0,
+   66.67
+  ],
+  "abbr": [
+   "GSHC",
+   "ZSC"
+  ]
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "events": [
+  {
+   "time": "01:26",
+   "period": "1",
+   "team": "guest",
+   "player": "Wolf",
+   "type": "goal",
+   "score": "0:1",
+   "assists": [
+    "Schlumpf",
+    "Körbler"
+   ]
+  },
+  {
+   "time": "26:54",
+   "period": "2",
+   "team": "home",
+   "player": "Baltisberger",
+   "type": "goal",
+   "score": "1:1",
+   "assists": [
+    "Lehtonen",
+    "Gruber"
+   ]
+  },
+  {
+   "time": "27:40",
+   "period": "2",
+   "team": "home",
+   "player": "Frödén",
+   "type": "goal",
+   "score": "2:1",
+   "assists": [
+    "Balcers",
+    "Grant"
+   ]
+  },
+  {
+   "time": "29:20",
+   "period": "2",
+   "team": "home",
+   "player": "Baechler",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Cross-Check"
+  },
+  {
+   "time": "37:11",
+   "period": "2",
+   "team": "home",
+   "player": "Andrighetto",
+   "type": "goal",
+   "score": "3:1",
+   "assists": [
+    "Malgin",
+    "Knak"
+   ]
+  },
+  {
+   "time": "45:57",
+   "period": "3",
+   "team": "home",
+   "player": "Marti",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Hoher Stock"
+  },
+  {
+   "time": "47:27",
+   "period": "3",
+   "team": "guest",
+   "player": "Puhakka",
+   "type": "goal",
+   "score": "3:2",
+   "assists": [
+    "Luoto",
+    "Johansson"
+   ]
+  },
+  {
+   "time": "57:27",
+   "period": "3",
+   "team": "guest",
+   "player": "Prassl",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "59:35",
+   "period": "3",
+   "team": "guest",
+   "player": "Berra",
+   "type": "goalie",
+   "note": "OUT"
+  }
+ ],
+ "bestPlayers": [
+  {
+   "nr": "62",
+   "name": "Denis Malgin"
+  }
+ ],
+ "spectators": "12’000",
+ "arena": "Swiss Life Arena",
+ "referees": "Daniel Piechaczek Alex Dipietro",
+ "linesmen": "Dominik Bichsel Benjamin Francey",
+ "stats": {
+  "sog": [
+   30,
+   20
+  ],
+  "missed": [
+   14,
+   6
+  ],
+  "blocked": [
+   12,
+   15
+  ],
+  "faceoffs": [
+   16,
+   23
+  ],
+  "pim": [
+   4,
+   2
+  ],
+  "ppg": [
+   0,
+   1
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    7,
+    12,
+    11
+   ],
+   "guest": [
+    10,
+    4,
+    6
+   ]
+  },
+  "foPct": [
+   41.03,
+   58.97
+  ],
+  "ppTime": [
+   "02:00",
+   "03:30"
+  ],
+  "ppOpp": [
+   1,
+   2
+  ],
+  "ppPct": [
+   0.0,
+   50.0
+  ],
+  "pkPct": [
+   50.0,
+   100.0
+  ],
+  "abbr": [
+   "ZSC",
+   "EHCK"
+  ]
+ }
+}

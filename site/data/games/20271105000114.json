@@ -1,0 +1,192 @@
+{
+ "events": [
+  {
+   "time": "05:39",
+   "period": "1",
+   "team": "guest",
+   "player": "Knak",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Stockschlag"
+  },
+  {
+   "time": "22:14",
+   "period": "2",
+   "team": "guest",
+   "player": "Geering",
+   "type": "goal",
+   "score": "0:1",
+   "assists": [
+    "Gruber",
+    "Lammikko"
+   ]
+  },
+  {
+   "time": "26:42",
+   "period": "2",
+   "team": "home",
+   "player": "Lindholm",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "28:21",
+   "period": "2",
+   "team": "home",
+   "player": "Graf",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Spielverzögerung"
+  },
+  {
+   "time": "28:30",
+   "period": "2",
+   "team": "guest",
+   "player": "Lehtonen",
+   "type": "goal",
+   "score": "0:2",
+   "assists": [
+    "Balcers",
+    "Lammikko"
+   ]
+  },
+  {
+   "time": "45:14",
+   "period": "3",
+   "team": "guest",
+   "player": "Frödén",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "47:32",
+   "period": "3",
+   "team": "home",
+   "player": "Bemström",
+   "type": "goal",
+   "score": "1:2",
+   "assists": [
+    "Scherwey",
+    "Barandun"
+   ]
+  },
+  {
+   "time": "49:20",
+   "period": "3",
+   "team": "guest",
+   "player": "Sigrist",
+   "type": "goal",
+   "score": "1:3",
+   "assists": [
+    "Riedi"
+   ]
+  },
+  {
+   "time": "56:06",
+   "period": "3",
+   "team": "home",
+   "player": "Von Burg",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "56:16",
+   "period": "3",
+   "team": "guest",
+   "player": "Weber",
+   "type": "goal",
+   "score": "1:4",
+   "assists": [
+    "Frödén",
+    "Balcers"
+   ]
+  },
+  {
+   "time": "56:16",
+   "period": "3",
+   "team": "home",
+   "player": "Von Burg",
+   "type": "goalie",
+   "note": "IN"
+  }
+ ],
+ "bestPlayers": [
+  {
+   "nr": "83",
+   "name": "Juho Lammikko"
+  }
+ ],
+ "spectators": "13’855",
+ "arena": "PostFinance Arena",
+ "referees": "Loïc Ruprecht Mikael Sjöqvist",
+ "linesmen": "Georges Huguet Sandro Gurtner",
+ "stats": {
+  "sog": [
+   33,
+   26
+  ],
+  "missed": [
+   15,
+   12
+  ],
+  "blocked": [
+   9,
+   15
+  ],
+  "faceoffs": [
+   35,
+   28
+  ],
+  "pim": [
+   4,
+   4
+  ],
+  "ppg": [
+   0,
+   1
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    9,
+    9,
+    15
+   ],
+   "guest": [
+    5,
+    11,
+    10
+   ]
+  },
+  "foPct": [
+   55.56,
+   44.44
+  ],
+  "ppTime": [
+   "04:00",
+   "03:39"
+  ],
+  "ppOpp": [
+   2,
+   3
+  ],
+  "ppPct": [
+   0.0,
+   33.33
+  ],
+  "pkPct": [
+   66.67,
+   100.0
+  ],
+  "abbr": [
+   "SCB",
+   "ZSC"
+  ]
+ }
+}

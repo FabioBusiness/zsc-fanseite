@@ -1,0 +1,174 @@
+{
+ "events": [
+  {
+   "time": "05:23",
+   "period": "1",
+   "team": "guest",
+   "player": "Allenspach",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "07:12",
+   "period": "1",
+   "team": "home",
+   "player": "Kukan",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "17:50",
+   "period": "1",
+   "team": "home",
+   "player": "Knak",
+   "type": "goal",
+   "score": "1:0",
+   "assists": [
+    "Berni",
+    "Malgin"
+   ]
+  },
+  {
+   "time": "18:11",
+   "period": "1",
+   "team": "guest",
+   "player": "Schmutz",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "34:26",
+   "period": "2",
+   "team": "home",
+   "player": "Lehtonen",
+   "type": "goal",
+   "score": "2:0",
+   "assists": []
+  },
+  {
+   "time": "44:27",
+   "period": "3",
+   "team": "home",
+   "player": "Malgin",
+   "type": "goal",
+   "score": "3:0",
+   "assists": [
+    "Andrighetto",
+    "Lehtonen"
+   ]
+  },
+  {
+   "time": "48:06",
+   "period": "3",
+   "team": "guest",
+   "player": "Salzgeber",
+   "type": "goal",
+   "score": "3:1",
+   "assists": [
+    "Petrini",
+    "Nussbaumer"
+   ]
+  },
+  {
+   "time": "51:54",
+   "period": "3",
+   "team": "home",
+   "player": "Schwendeler",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "56:20",
+   "period": "3",
+   "team": "guest",
+   "player": "Meyer",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "57:46",
+   "period": "3",
+   "team": "guest",
+   "player": "Bachofner",
+   "type": "goal",
+   "score": "3:2",
+   "assists": [
+    "Pettersson",
+    "Dahlen"
+   ]
+  },
+  {
+   "time": "57:46",
+   "period": "3",
+   "team": "guest",
+   "player": "Meyer",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "58:04",
+   "period": "3",
+   "team": "guest",
+   "player": "Meyer",
+   "type": "goalie",
+   "note": "OUT"
+  }
+ ],
+ "bestPlayers": [
+  {
+   "nr": "40",
+   "name": "Robin Zumbühl"
+  }
+ ],
+ "spectators": "10’814",
+ "arena": "Swiss Life Arena",
+ "referees": "Marc Wiegand Lars Arpagaus",
+ "linesmen": "Fabrizio Bachelut Dominik Altmann",
+ "stats": {
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    13,
+    18,
+    5
+   ],
+   "guest": [
+    5,
+    5,
+    14
+   ]
+  },
+  "foPct": [
+   47.17,
+   51.92
+  ],
+  "ppTime": [
+   "03:49",
+   "03:49"
+  ],
+  "ppOpp": [
+   2,
+   2
+  ],
+  "ppPct": [
+   0.0,
+   0.0
+  ],
+  "pkPct": [
+   100.0,
+   100.0
+  ],
+  "abbr": [
+   "ZSC",
+   "SCL"
+  ]
+ }
+}

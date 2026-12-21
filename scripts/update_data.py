@@ -9,6 +9,7 @@ import html
 import json
 import re
 import sys
+import time
 import urllib.request
 from datetime import datetime, timezone
 from html.parser import HTMLParser
@@ -121,7 +122,7 @@ def get_standings():
 
 # ---------- Spielplan / Resultate ----------
 
-GAME_RE = re.compile(r'<li class="c-gamecenter-list__item[^"]*"[^>]*>(.*?)</li>\s*(?=<li class="c-gamecenter-list__item|</ul>)', re.S)
+GAME_RE = re.compile(r'(<li class="c-gamecenter-list__item[^"]*"[^>]*>.*?</li>)\s*(?=<li class="c-gamecenter-list__item|</ul>)', re.S)
 
 
 def first(pattern, text, default=""):
@@ -130,6 +131,8 @@ def first(pattern, text, default=""):
 
 
 def parse_game(block: str):
+    game_id = first(r'data-ext-id="(\d+)"', block) or first(r'/spielplan/detail/(\d+)/', block)
+    detail_path = first(r'href="(/1-mannschaft/spielplan/detail/\d+/)"', block) or None
     date = strip_tags(first(r'c-gamecenter-list__date[^>]*>(.*?)</div>', block))
     time = strip_tags(first(r'c-gamecenter-list__time[^>]*>(.*?)</div>', block)).replace(" UHR", "")
     home = strip_tags(first(r'c-gamecenter-list__home-team.*?<h5[^>]*>(.*?)</h5>', block))
@@ -148,6 +151,8 @@ def parse_game(block: str):
     played = bool(re.match(r"^\d+:\d+$", score))
     hs, gs = (score.split(":") if played else (None, None))
     return {
+        "id": game_id,
+        "detail": detail_path,
         "date": iso,
         "dateLabel": date,
         "time": time,
@@ -254,6 +259,154 @@ def get_news(limit=12):
     return items
 
 
+# ---------- Spiel-Details (Tore, Strafen, Statistik) ----------
+
+EVENT_RE = re.compile(r'<div class="c-score c-score--(home|guest)">(.*?)</li>', re.S)
+
+
+def period_of(clock: str) -> str:
+    m = re.match(r"(\d+):(\d+)", clock)
+    if not m:
+        return ""
+    minute = int(m.group(1))
+    return "1" if minute < 20 else "2" if minute < 40 else "3" if minute < 60 else "OT"
+
+
+def parse_events(frag: str):
+    events = []
+    for side, body in EVENT_RE.findall(frag):
+        clock = strip_tags(first(r'c-score__time[^>]*>(.*?)</div>\s*</div>', body))
+        player = strip_tags(first(r'<b>(.*?)</b>', body))
+        text = strip_tags(first(r'c-score__text[^>]*>(.*?)</div>\s*</div>', body))
+        rest = text[len(player):].strip() if text.startswith(player) else text
+        state = re.sub(r"<svg.*?</svg>", "", first(r'c-score__state[^>]*>(.*?)</div>', body), flags=re.S)
+        label = strip_tags(first(r'class="u-sr-only">([^<]+)<', body))
+        score = strip_tags(state)
+        ev = {"time": clock, "period": period_of(clock), "team": side, "player": player}
+        if re.fullmatch(r"\d+:\d+", score):
+            ev["type"] = "goal"
+            ev["score"] = score
+            ev["assists"] = [a.strip() for a in rest.strip("() ").split(",") if a.strip()] if rest.startswith("(") else []
+        elif "Torhüter" in label or "Torhüter" in body:
+            ev["type"] = "goalie"
+            ev["note"] = rest.strip("() ")
+        else:
+            m = re.match(r"\((\d+)'?,?\s*(.*?)\)", rest)
+            ev["type"] = "penalty"
+            ev["minutes"] = int(m.group(1)) if m else None
+            ev["reason"] = m.group(2) if m else rest.strip("() ")
+        events.append(ev)
+    return events
+
+
+def nums_after(text: str, label: str, count: int):
+    i = text.find(label)
+    if i < 0:
+        return None
+    vals = re.findall(r"(\d+:\d+)|(\d+(?:\.\d+)?)\s*%?", text[i + len(label):])
+    out = [a or b for a, b in vals][:count]
+    return out if len(out) == count else None
+
+
+def parse_team_stats(frag: str):
+    text = strip_tags(frag)
+    st = {}
+    m = re.search(r"(\d+) Schüsse aufs Tor (\d+) (\d+) Schüsse neben das Tor (\d+) (\d+) Geblockte Schüsse (\d+) "
+                  r"(\d+) Gewonnene Bullys (\d+) (\d+) Strafminuten (\d+) (\d+) Powerplaytore (\d+)", text)
+    if m:
+        v = list(map(int, m.groups()))
+        st.update({"sog": v[0:2], "missed": v[2:4], "blocked": v[4:6], "faceoffs": v[6:8], "pim": v[8:10], "ppg": v[10:12]})
+    hdr = re.search(r"SOG Total((?: SOG (?:\dP|OT|SO))+)", text)
+    if hdr:
+        cols = ["Total"] + re.findall(r"SOG (\dP|OT|SO)", hdr.group(1))
+        vals = nums_after(text, hdr.group(0), 2 * len(cols))
+        if vals:
+            n = len(cols)
+            st["sogByPeriod"] = {"labels": cols[1:], "home": list(map(int, vals[1:n])), "guest": list(map(int, vals[n + 1:]))}
+    hdr = re.search(r"FO% Total((?: FO% (?:\dP|OT|SO))+)", text)
+    if hdr:
+        n = 1 + hdr.group(1).count("FO%")
+        vals = nums_after(text, hdr.group(0), 2 * n)
+        if vals:
+            st["foPct"] = [float(vals[0]), float(vals[n])]
+    vals = nums_after(text, "PPT PP OP", 4)
+    if vals:
+        st["ppTime"] = [vals[0], vals[2]]
+        st["ppOpp"] = [int(vals[1]), int(vals[3])]
+    vals = nums_after(text, "PPG PP % PP GA", 6)
+    if vals:
+        st["ppPct"] = [float(vals[1]), float(vals[4])]
+    vals = nums_after(text, "PK SI PK GA PK %", 6)
+    if vals:
+        st["pkPct"] = [float(vals[2]), float(vals[5])]
+    m = re.search(r"Statistiken (\S+) (\S+) SOG", text)
+    if m:
+        st["abbr"] = [m.group(1), m.group(2)]
+    return st
+
+
+def parse_extras(frag: str):
+    out = {}
+    best = []
+    for num, name in re.findall(r'c-box-game-player__number[^>]*>(\d+)</span>\s*<span class="c-box-game-player__name[^>]*>(.*?)</span>', frag, re.S):
+        best.append({"nr": num, "name": strip_tags(name.replace("<br>", " "))})
+    out["bestPlayers"] = best
+    text = strip_tags(frag)
+    m = re.search(r"ZUSCHAUER ([\d'’]+) (.*?) SCHIEDSRICHTER (.*?) LINIENRICHTER (.*?)$", text)
+    if m:
+        out["spectators"] = m.group(1).replace("'", "’")
+        out["arena"] = m.group(2)
+        out["referees"] = m.group(3)
+        out["linesmen"] = m.group(4).strip()
+    return out
+
+
+def get_game_detail(path: str):
+    page = fetch(abs_url(path))
+    urls = {}
+    for u in data_src_urls(page):
+        m = re.search(r"action%5D=(\w+)", u)
+        if m and "cloaderGameDetail" in u:
+            urls[m.group(1)] = abs_url(u)
+    if "cloaderTelegram" not in urls:
+        raise RuntimeError("keine Detaildaten")
+    tele = fetch(urls["cloaderTelegram"])
+    detail = {"events": parse_events(tele)}
+    detail.update(parse_extras(tele))
+    if "cloaderStatisticsTeam" in urls:
+        detail["stats"] = parse_team_stats(fetch(urls["cloaderStatisticsTeam"]))
+    return detail
+
+
+def update_game_details(games, max_new=40):
+    """Lädt Details für gespielte Spiele. Bereits gespeicherte Spiele (älter als 3 Tage) werden nicht neu geladen."""
+    folder = OUT / "games"
+    folder.mkdir(exist_ok=True)
+    now = datetime.now()
+    fetched = 0
+    for g in games:
+        if not g["played"] or not g.get("detail") or not g.get("id"):
+            continue
+        f = folder / f"{g['id']}.json"
+        age_days = (now - datetime.fromisoformat(g["date"])).days if g["date"] else 99
+        if f.exists() and age_days > 3:
+            g["hasDetail"] = True
+            continue
+        if fetched >= max_new:
+            g["hasDetail"] = f.exists()
+            continue
+        try:
+            d = get_game_detail(g["detail"])
+            f.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+            g["hasDetail"] = True
+            fetched += 1
+            time.sleep(0.5)  # Server schonen
+        except Exception as e:
+            g["hasDetail"] = f.exists()
+            print(f"Detail {g['id']} fehlgeschlagen: {e}", file=sys.stderr)
+    print(f"ok   details ({fetched} neu geladen)")
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     jobs = {
@@ -266,6 +419,8 @@ def main():
     for name, fn in jobs.items():
         try:
             data = fn()
+            if name == "games":
+                update_game_details(data)
             (OUT / f"{name}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
             print(f"ok   {name}")
         except Exception as e:  # alte Daten bleiben stehen, wenn eine Quelle ausfällt

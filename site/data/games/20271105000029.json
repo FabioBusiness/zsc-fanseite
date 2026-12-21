@@ -1,0 +1,296 @@
+{
+ "events": [
+  {
+   "time": "05:49",
+   "period": "1",
+   "team": "guest",
+   "player": "Riedi",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "11:35",
+   "period": "1",
+   "team": "guest",
+   "player": "Sigrist",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "11:35",
+   "period": "1",
+   "team": "home",
+   "player": "Dotti",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "11:35",
+   "period": "1",
+   "team": "guest",
+   "player": "Sigrist",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Bandencheck"
+  },
+  {
+   "time": "19:42",
+   "period": "1",
+   "team": "home",
+   "player": "Järventie",
+   "type": "goal",
+   "score": "1:0",
+   "assists": [
+    "Heim"
+   ]
+  },
+  {
+   "time": "21:14",
+   "period": "2",
+   "team": "guest",
+   "player": "Malgin",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "29:12",
+   "period": "2",
+   "team": "home",
+   "player": "Pezzullo",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "29:56",
+   "period": "2",
+   "team": "guest",
+   "player": "Malgin",
+   "type": "goal",
+   "score": "1:1",
+   "assists": [
+    "Andrighetto",
+    "Kukan"
+   ]
+  },
+  {
+   "time": "35:36",
+   "period": "2",
+   "team": "home",
+   "player": "Wüthrich",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Stockschlag"
+  },
+  {
+   "time": "36:49",
+   "period": "2",
+   "team": "home",
+   "player": "Dotti",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "37:12",
+   "period": "2",
+   "team": "guest",
+   "player": "Knak",
+   "type": "goal",
+   "score": "1:2",
+   "assists": [
+    "Kukan",
+    "Malgin"
+   ]
+  },
+  {
+   "time": "37:58",
+   "period": "2",
+   "team": "guest",
+   "player": "Grant",
+   "type": "goal",
+   "score": "1:3",
+   "assists": [
+    "Lammikko",
+    "Strömwall"
+   ]
+  },
+  {
+   "time": "38:35",
+   "period": "2",
+   "team": "guest",
+   "player": "Bader",
+   "type": "goal",
+   "score": "1:4",
+   "assists": [
+    "Sigrist"
+   ]
+  },
+  {
+   "time": "44:45",
+   "period": "3",
+   "team": "home",
+   "player": "Muggli",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "45:25",
+   "period": "3",
+   "team": "guest",
+   "player": "Balcers",
+   "type": "goal",
+   "score": "1:5",
+   "assists": [
+    "Grant",
+    "Lehtonen"
+   ]
+  },
+  {
+   "time": "45:54",
+   "period": "3",
+   "team": "home",
+   "player": "Järventie",
+   "type": "goal",
+   "score": "2:5",
+   "assists": [
+    "Schnarr",
+    "De Luca"
+   ]
+  },
+  {
+   "time": "47:52",
+   "period": "3",
+   "team": "home",
+   "player": "Järventie",
+   "type": "goal",
+   "score": "3:5",
+   "assists": [
+    "Muggli",
+    "Dotti"
+   ]
+  },
+  {
+   "time": "49:51",
+   "period": "3",
+   "team": "guest",
+   "player": "Bader",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Ellbogencheck"
+  },
+  {
+   "time": "51:48",
+   "period": "3",
+   "team": "home",
+   "player": "Heim",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Hoher Stock"
+  },
+  {
+   "time": "57:02",
+   "period": "3",
+   "team": "home",
+   "player": "Senn",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "57:19",
+   "period": "3",
+   "team": "guest",
+   "player": "Riedi",
+   "type": "goal",
+   "score": "3:6",
+   "assists": [
+    "Sigrist"
+   ]
+  },
+  {
+   "time": "57:19",
+   "period": "3",
+   "team": "home",
+   "player": "Senn",
+   "type": "goalie",
+   "note": "IN"
+  }
+ ],
+ "bestPlayers": [],
+ "spectators": "6’177",
+ "arena": "Gottardo Arena",
+ "referees": "Marc Wiegand Pascal Hungerbühler",
+ "linesmen": "Eric Cattaneo David Obwegeser",
+ "stats": {
+  "sog": [
+   26,
+   33
+  ],
+  "missed": [
+   12,
+   11
+  ],
+  "blocked": [
+   18,
+   23
+  ],
+  "faceoffs": [
+   25,
+   35
+  ],
+  "pim": [
+   12,
+   10
+  ],
+  "ppg": [
+   0,
+   4
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    8,
+    8,
+    10
+   ],
+   "guest": [
+    11,
+    15,
+    7
+   ]
+  },
+  "foPct": [
+   40.98,
+   59.32
+  ],
+  "ppTime": [
+   "07:57",
+   "05:43"
+  ],
+  "ppOpp": [
+   4,
+   6
+  ],
+  "ppPct": [
+   0.0,
+   66.67
+  ],
+  "pkPct": [
+   33.33,
+   100.0
+  ],
+  "abbr": [
+   "HCAP",
+   "ZSC"
+  ]
+ }
+}

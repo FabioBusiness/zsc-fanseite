@@ -1,0 +1,296 @@
+{
+ "events": [
+  {
+   "time": "05:42",
+   "period": "1",
+   "team": "home",
+   "player": "Knak",
+   "type": "goal",
+   "score": "1:0",
+   "assists": [
+    "Frödén",
+    "Geering"
+   ]
+  },
+  {
+   "time": "06:14",
+   "period": "1",
+   "team": "home",
+   "player": "Baechler",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Stockschlag"
+  },
+  {
+   "time": "07:15",
+   "period": "1",
+   "team": "guest",
+   "player": "Schnarr",
+   "type": "goal",
+   "score": "1:1",
+   "assists": [
+    "Kodytek",
+    "Järventie"
+   ]
+  },
+  {
+   "time": "27:45",
+   "period": "2",
+   "team": "guest",
+   "player": "Pezzullo",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "28:51",
+   "period": "2",
+   "team": "home",
+   "player": "Frödén",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "33:16",
+   "period": "2",
+   "team": "guest",
+   "player": "Schnarr",
+   "type": "goal",
+   "score": "1:2",
+   "assists": [
+    "De Luca",
+    "Worge Kreü"
+   ]
+  },
+  {
+   "time": "42:07",
+   "period": "3",
+   "team": "guest",
+   "player": "Dotti",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "42:28",
+   "period": "3",
+   "team": "home",
+   "player": "Lammikko",
+   "type": "goal",
+   "score": "2:2",
+   "assists": [
+    "Lehtonen",
+    "Strömwall"
+   ]
+  },
+  {
+   "time": "54:44",
+   "period": "3",
+   "team": "home",
+   "player": "Malgin",
+   "type": "goal",
+   "score": "3:2",
+   "assists": [
+    "Knak"
+   ]
+  },
+  {
+   "time": "57:33",
+   "period": "3",
+   "team": "home",
+   "player": "Gruber",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "57:33",
+   "period": "3",
+   "team": "guest",
+   "player": "Senn",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "57:51",
+   "period": "3",
+   "team": "guest",
+   "player": "De Luca",
+   "type": "goal",
+   "score": "3:3",
+   "assists": [
+    "Schnarr",
+    "Järventie"
+   ]
+  },
+  {
+   "time": "57:51",
+   "period": "3",
+   "team": "guest",
+   "player": "Senn",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "home",
+   "player": "Frödén",
+   "type": "goalie",
+   "note": "Torhüter: Senn"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "guest",
+   "player": "Järventie",
+   "type": "goalie",
+   "note": "Torhüter: Zumbühl"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "home",
+   "player": "Strömwall",
+   "type": "goalie",
+   "note": "Torhüter: Senn"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "guest",
+   "player": "Schnarr",
+   "type": "goalie",
+   "note": "Torhüter: Zumbühl"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "home",
+   "player": "Lammikko",
+   "type": "goalie",
+   "note": "Torhüter: Senn"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "guest",
+   "player": "Joly",
+   "type": "goalie",
+   "note": "Torhüter: Zumbühl"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "home",
+   "player": "Balcers",
+   "type": "goalie",
+   "note": "Torhüter: Senn"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "guest",
+   "player": "Müller",
+   "type": "goalie",
+   "note": "Torhüter: Zumbühl"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "home",
+   "player": "Malgin",
+   "type": "goalie",
+   "note": "Torhüter: Senn"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "guest",
+   "player": "Heed",
+   "type": "goalie",
+   "note": "Torhüter: Zumbühl"
+  }
+ ],
+ "bestPlayers": [
+  {
+   "nr": "40",
+   "name": "Robin Zumbühl"
+  }
+ ],
+ "spectators": "12’000",
+ "arena": "Swiss Life Arena",
+ "referees": "Mark Lemelin Michael Weber",
+ "linesmen": "Dominik Schlegel Dominik Altmann",
+ "stats": {
+  "sog": [
+   34,
+   29
+  ],
+  "missed": [
+   8,
+   7
+  ],
+  "blocked": [
+   16,
+   15
+  ],
+  "faceoffs": [
+   29,
+   27
+  ],
+  "pim": [
+   6,
+   4
+  ],
+  "ppg": [
+   1,
+   2
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P",
+    "OT"
+   ],
+   "home": [
+    5,
+    14,
+    14,
+    1
+   ],
+   "guest": [
+    13,
+    5,
+    10,
+    1
+   ]
+  },
+  "foPct": [
+   51.79,
+   46.55
+  ],
+  "ppTime": [
+   "01:27",
+   "02:25"
+  ],
+  "ppOpp": [
+   2,
+   3
+  ],
+  "ppPct": [
+   50.0,
+   66.67
+  ],
+  "pkPct": [
+   33.33,
+   50.0
+  ],
+  "abbr": [
+   "ZSC",
+   "HCAP"
+  ]
+ }
+}

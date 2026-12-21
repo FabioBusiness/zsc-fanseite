@@ -1,0 +1,306 @@
+{
+ "events": [
+  {
+   "time": "06:56",
+   "period": "1",
+   "team": "home",
+   "player": "Frödén",
+   "type": "goal",
+   "score": "1:0",
+   "assists": [
+    "Grant",
+    "Berni"
+   ]
+  },
+  {
+   "time": "08:48",
+   "period": "1",
+   "team": "home",
+   "player": "Knak",
+   "type": "goal",
+   "score": "2:0",
+   "assists": [
+    "Weber",
+    "Berni"
+   ]
+  },
+  {
+   "time": "09:31",
+   "period": "1",
+   "team": "home",
+   "player": "Sigrist",
+   "type": "goal",
+   "score": "3:0",
+   "assists": [
+    "Baechler",
+    "Baltisberger"
+   ]
+  },
+  {
+   "time": "17:21",
+   "period": "1",
+   "team": "guest",
+   "player": "Dünner",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "17:42",
+   "period": "1",
+   "team": "home",
+   "player": "Strömwall",
+   "type": "goal",
+   "score": "4:0",
+   "assists": [
+    "Balcers",
+    "Grant"
+   ]
+  },
+  {
+   "time": "19:12",
+   "period": "1",
+   "team": "guest",
+   "player": "Larsson",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "26:25",
+   "period": "2",
+   "team": "home",
+   "player": "Bader",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Stockschlag"
+  },
+  {
+   "time": "32:32",
+   "period": "2",
+   "team": "home",
+   "player": "Baltisberger",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "34:35",
+   "period": "2",
+   "team": "guest",
+   "player": "Quinn",
+   "type": "goal",
+   "score": "4:1",
+   "assists": [
+    "Pilut",
+    "Dünner"
+   ]
+  },
+  {
+   "time": "37:48",
+   "period": "2",
+   "team": "guest",
+   "player": "Lammer",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Cross-Check"
+  },
+  {
+   "time": "38:42",
+   "period": "2",
+   "team": "guest",
+   "player": "Rask",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Unsportliches Verhalten gegenüber Offiziellen"
+  },
+  {
+   "time": "38:42",
+   "period": "2",
+   "team": "guest",
+   "player": "Rask",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Cross-Check"
+  },
+  {
+   "time": "39:33",
+   "period": "2",
+   "team": "home",
+   "player": "Grant",
+   "type": "goal",
+   "score": "5:1",
+   "assists": [
+    "Lehtonen",
+    "Strömwall"
+   ]
+  },
+  {
+   "time": "41:50",
+   "period": "3",
+   "team": "guest",
+   "player": "Maier",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Spielverzögerung"
+  },
+  {
+   "time": "42:48",
+   "period": "3",
+   "team": "home",
+   "player": "Malgin",
+   "type": "goal",
+   "score": "6:1",
+   "assists": [
+    "Andrighetto",
+    "Knak"
+   ]
+  },
+  {
+   "time": "45:42",
+   "period": "3",
+   "team": "home",
+   "player": "Malgin",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "48:38",
+   "period": "3",
+   "team": "home",
+   "player": "",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Zu viele Spieler auf dem Eis"
+  },
+  {
+   "time": "49:06",
+   "period": "3",
+   "team": "guest",
+   "player": "Larsson",
+   "type": "goal",
+   "score": "6:2",
+   "assists": [
+    "Jensen",
+    "Fritz"
+   ]
+  },
+  {
+   "time": "51:12",
+   "period": "3",
+   "team": "home",
+   "player": "Weber",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Behinderung"
+  },
+  {
+   "time": "52:44",
+   "period": "3",
+   "team": "guest",
+   "player": "Wetter",
+   "type": "goal",
+   "score": "6:3",
+   "assists": [
+    "Larsson",
+    "Rask"
+   ]
+  },
+  {
+   "time": "53:53",
+   "period": "3",
+   "team": "guest",
+   "player": "Graf",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Ellbogencheck"
+  },
+  {
+   "time": "53:53",
+   "period": "3",
+   "team": "home",
+   "player": "Frödén",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Behinderung"
+  }
+ ],
+ "bestPlayers": [
+  {
+   "nr": "40",
+   "name": "Robin Zumbühl"
+  }
+ ],
+ "spectators": "11’335",
+ "arena": "Swiss Life Arena",
+ "referees": "Mark Lemelin Michael Fritschi",
+ "linesmen": "Stany Gnemmi Fabrizio Bachelut",
+ "stats": {
+  "sog": [
+   37,
+   36
+  ],
+  "missed": [
+   10,
+   12
+  ],
+  "blocked": [
+   15,
+   10
+  ],
+  "faceoffs": [
+   34,
+   23
+  ],
+  "pim": [
+   12,
+   14
+  ],
+  "ppg": [
+   3,
+   2
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    16,
+    11,
+    10
+   ],
+   "guest": [
+    12,
+    15,
+    9
+   ]
+  },
+  "foPct": [
+   58.62,
+   39.66
+  ],
+  "ppTime": [
+   "07:21",
+   "08:00"
+  ],
+  "ppOpp": [
+   7,
+   5
+  ],
+  "ppPct": [
+   42.86,
+   40.0
+  ],
+  "pkPct": [
+   60.0,
+   57.14
+  ],
+  "abbr": [
+   "ZSC",
+   "SCRJ"
+  ]
+ }
+}

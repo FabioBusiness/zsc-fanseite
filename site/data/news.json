@@ -1,6 +1,12 @@
 [
  {
   "date": "2026-12-21",
+  "category": "Vorberichte",
+  "title": "Letzte Chancen auf Punkte",
+  "url": "https://www.zsclions.ch/news/artikel/letzte-chancen-auf-punkte/"
+ },
+ {
+  "date": "2026-12-21",
   "category": "Fun",
   "title": "Your ultimate ZSC-Player: Rudolfs Balcers",
   "url": "https://www.zsclions.ch/news/artikel/your-ultimate-zsc-player-rudolfs-balcers/"
@@ -42,12 +48,6 @@
   "url": "https://www.zsclions.ch/news/artikel/highlights-vs-bern18122026/"
  },
  {
-  "date": "2026-12-17",
-  "category": "Vorberichte",
-  "title": "Zurück zum Siegen finden",
-  "url": "https://www.zsclions.ch/news/artikel/zurueck-zum-siegen-finden/"
- },
- {
   "date": "2026-12-21",
   "category": "2026/27",
   "title": "Zwei Löwinnen im WM-Aufgebot der U18",
@@ -64,11 +64,5 @@
   "category": "Matchberichte",
   "title": "ZSC Lions Frauen stehen im Cup-Halbfinal",
   "url": "https://www.zsclions.ch/news/artikel/zsc-lions-frauen-stehen-im-cup-halbfinal/"
- },
- {
-  "date": "2026-12-17",
-  "category": "Vorberichte",
-  "title": "ZSC Lions Frauen: Der Cup hat seine eigenen Gesetze",
-  "url": "https://www.zsclions.ch/news/artikel/zsc-lions-frauen-der-cup-hat-seine-eigenen-gesetze/"
  }
 ]

@@ -1,0 +1,231 @@
+{
+ "events": [
+  {
+   "time": "03:38",
+   "period": "1",
+   "team": "guest",
+   "player": "Bittner",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "04:53",
+   "period": "1",
+   "team": "home",
+   "player": "Strömwall",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "12:46",
+   "period": "1",
+   "team": "guest",
+   "player": "Hänelt",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "23:53",
+   "period": "2",
+   "team": "home",
+   "player": "Schwendeler",
+   "type": "goal",
+   "score": "1:0",
+   "assists": [
+    "Baechler",
+    "Bouvard"
+   ]
+  },
+  {
+   "time": "32:08",
+   "period": "2",
+   "team": "home",
+   "player": "Baechler",
+   "type": "goal",
+   "score": "2:0",
+   "assists": []
+  },
+  {
+   "time": "32:56",
+   "period": "2",
+   "team": "guest",
+   "player": "Platzer",
+   "type": "goal",
+   "score": "2:1",
+   "assists": [
+    "Höfflin"
+   ]
+  },
+  {
+   "time": "33:31",
+   "period": "2",
+   "team": "home",
+   "player": "Baechler",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Behinderung"
+  },
+  {
+   "time": "33:55",
+   "period": "2",
+   "team": "home",
+   "player": "Marti",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "35:21",
+   "period": "2",
+   "team": "guest",
+   "player": "Leebster",
+   "type": "goal",
+   "score": "2:2",
+   "assists": [
+    "Valk",
+    "Martinsson"
+   ]
+  },
+  {
+   "time": "36:12",
+   "period": "2",
+   "team": "home",
+   "player": "Geering",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "36:47",
+   "period": "2",
+   "team": "guest",
+   "player": "Leebster",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "38:28",
+   "period": "2",
+   "team": "home",
+   "player": "Baechler",
+   "type": "goal",
+   "score": "3:2",
+   "assists": [
+    "Balcers",
+    "Frödén"
+   ]
+  },
+  {
+   "time": "43:43",
+   "period": "3",
+   "team": "guest",
+   "player": "Leebster",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "45:25",
+   "period": "3",
+   "team": "home",
+   "player": "Baltisberger",
+   "type": "goal",
+   "score": "4:2",
+   "assists": [
+    "Meier",
+    "Schwendeler"
+   ]
+  },
+  {
+   "time": "48:04",
+   "period": "3",
+   "team": "guest",
+   "player": "Uvira",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "52:05",
+   "period": "3",
+   "team": "home",
+   "player": "Baechler",
+   "type": "goal",
+   "score": "5:2",
+   "assists": [
+    "Niedermann",
+    "Riedi"
+   ]
+  },
+  {
+   "time": "55:59",
+   "period": "3",
+   "team": "guest",
+   "player": "Valk",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Behinderung"
+  },
+  {
+   "time": "60:00",
+   "period": "OT",
+   "team": "home",
+   "player": "Greuter",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Hoher Stock"
+  }
+ ],
+ "bestPlayers": [],
+ "spectators": "1’174",
+ "arena": "Swiss Life Arena",
+ "referees": "Marc Wiegand Julien Staudenmann",
+ "linesmen": "Baptiste Humair Nicola De Paris",
+ "stats": {
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    0,
+    0,
+    0
+   ],
+   "guest": [
+    0,
+    0,
+    0
+   ]
+  },
+  "foPct": [
+   0.0,
+   0.0
+  ],
+  "ppTime": [
+   "09:13",
+   "04:14"
+  ],
+  "ppOpp": [
+   6,
+   5
+  ],
+  "ppPct": [
+   33.33,
+   20.0
+  ],
+  "pkPct": [
+   80.0,
+   66.67
+  ],
+  "abbr": [
+   "ZSC",
+   "SW"
+  ]
+ }
+}

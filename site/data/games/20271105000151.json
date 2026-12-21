@@ -1,0 +1,234 @@
+{
+ "events": [
+  {
+   "time": "06:30",
+   "period": "1",
+   "team": "home",
+   "player": "Suomela",
+   "type": "goal",
+   "score": "1:0",
+   "assists": [
+    "Rüegsegger",
+    "Oksanen"
+   ]
+  },
+  {
+   "time": "11:37",
+   "period": "1",
+   "team": "home",
+   "player": "Czarnik",
+   "type": "penalty",
+   "minutes": 20,
+   "reason": "Cross-Check"
+  },
+  {
+   "time": "11:37",
+   "period": "1",
+   "team": "home",
+   "player": "Czarnik",
+   "type": "penalty",
+   "minutes": 5,
+   "reason": "Cross-Check"
+  },
+  {
+   "time": "17:15",
+   "period": "1",
+   "team": "guest",
+   "player": "Berni",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Cross-Check"
+  },
+  {
+   "time": "19:15",
+   "period": "1",
+   "team": "home",
+   "player": "Zehnder",
+   "type": "goal",
+   "score": "2:0",
+   "assists": [
+    "Vouardoux",
+    "Kurashev"
+   ]
+  },
+  {
+   "time": "23:14",
+   "period": "2",
+   "team": "guest",
+   "player": "Balcers",
+   "type": "goal",
+   "score": "2:1",
+   "assists": [
+    "Schwendeler",
+    "Weber"
+   ]
+  },
+  {
+   "time": "23:39",
+   "period": "2",
+   "team": "guest",
+   "player": "Riedi",
+   "type": "goal",
+   "score": "2:2",
+   "assists": [
+    "Grant",
+    "Balcers"
+   ]
+  },
+  {
+   "time": "26:26",
+   "period": "2",
+   "team": "guest",
+   "player": "Riedi",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Hoher Stock"
+  },
+  {
+   "time": "36:36",
+   "period": "2",
+   "team": "guest",
+   "player": "Baechler",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Hoher Stock"
+  },
+  {
+   "time": "45:19",
+   "period": "3",
+   "team": "home",
+   "player": "Heldner",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "47:00",
+   "period": "3",
+   "team": "home",
+   "player": "Carrick",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "47:05",
+   "period": "3",
+   "team": "guest",
+   "player": "Lehtonen",
+   "type": "goal",
+   "score": "2:3",
+   "assists": [
+    "Baltisberger",
+    "Lammikko"
+   ]
+  },
+  {
+   "time": "48:42",
+   "period": "3",
+   "team": "guest",
+   "player": "Knak",
+   "type": "goal",
+   "score": "2:4",
+   "assists": [
+    "Malgin",
+    "Andrighetto"
+   ]
+  },
+  {
+   "time": "56:42",
+   "period": "3",
+   "team": "guest",
+   "player": "Balcers",
+   "type": "goal",
+   "score": "2:5",
+   "assists": []
+  },
+  {
+   "time": "58:49",
+   "period": "3",
+   "team": "guest",
+   "player": "Andrighetto",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Stockschlag"
+  }
+ ],
+ "bestPlayers": [
+  {
+   "nr": "38",
+   "name": "Rudolfs Balcers"
+  }
+ ],
+ "spectators": "9’771",
+ "arena": "Vaudoise Aréna",
+ "referees": "Cedric Borga Loïc Ruprecht",
+ "linesmen": "Nathy Bürgy Michael Stalder",
+ "stats": {
+  "sog": [
+   30,
+   31
+  ],
+  "missed": [
+   9,
+   9
+  ],
+  "blocked": [
+   15,
+   19
+  ],
+  "faceoffs": [
+   31,
+   28
+  ],
+  "pim": [
+   29,
+   8
+  ],
+  "ppg": [
+   1,
+   2
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    15,
+    9,
+    6
+   ],
+   "guest": [
+    7,
+    11,
+    13
+   ]
+  },
+  "foPct": [
+   51.67,
+   47.46
+  ],
+  "ppTime": [
+   "07:11",
+   "08:23"
+  ],
+  "ppOpp": [
+   4,
+   4
+  ],
+  "ppPct": [
+   25.0,
+   50.0
+  ],
+  "pkPct": [
+   50.0,
+   75.0
+  ],
+  "abbr": [
+   "LHC",
+   "ZSC"
+  ]
+ }
+}

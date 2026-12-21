@@ -1,0 +1,246 @@
+{
+ "events": [
+  {
+   "time": "04:08",
+   "period": "1",
+   "team": "guest",
+   "player": "Frödén",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "07:07",
+   "period": "1",
+   "team": "guest",
+   "player": "Berni",
+   "type": "goal",
+   "score": "0:1",
+   "assists": [
+    "Andrighetto",
+    "Knak"
+   ]
+  },
+  {
+   "time": "27:31",
+   "period": "2",
+   "team": "guest",
+   "player": "Riedi",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "28:24",
+   "period": "2",
+   "team": "home",
+   "player": "Thürkauf",
+   "type": "goal",
+   "score": "1:1",
+   "assists": [
+    "Shore",
+    "Innala"
+   ]
+  },
+  {
+   "time": "30:26",
+   "period": "2",
+   "team": "guest",
+   "player": "Grant",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "37:40",
+   "period": "2",
+   "team": "home",
+   "player": "Bertaggia",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "44:19",
+   "period": "3",
+   "team": "home",
+   "player": "Sanford",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Hoher Stock"
+  },
+  {
+   "time": "45:11",
+   "period": "3",
+   "team": "home",
+   "player": "Tanner",
+   "type": "goal",
+   "score": "2:1",
+   "assists": [
+    "Shore"
+   ]
+  },
+  {
+   "time": "49:06",
+   "period": "3",
+   "team": "guest",
+   "player": "Kukan",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Unsportliches Verhalten"
+  },
+  {
+   "time": "49:06",
+   "period": "3",
+   "team": "home",
+   "player": "Shore",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Unsportliches Verhalten"
+  },
+  {
+   "time": "50:11",
+   "period": "3",
+   "team": "home",
+   "player": "Dahlström",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Behinderung"
+  },
+  {
+   "time": "51:55",
+   "period": "3",
+   "team": "home",
+   "player": "Aebischer",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "51:55",
+   "period": "3",
+   "team": "guest",
+   "player": "Frödén",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "57:44",
+   "period": "3",
+   "team": "guest",
+   "player": "Zumbühl",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "58:13",
+   "period": "3",
+   "team": "guest",
+   "player": "Lehtonen",
+   "type": "goal",
+   "score": "2:2",
+   "assists": [
+    "Malgin",
+    "Andrighetto"
+   ]
+  },
+  {
+   "time": "58:13",
+   "period": "3",
+   "team": "guest",
+   "player": "Zumbühl",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "61:35",
+   "period": "OT",
+   "team": "guest",
+   "player": "Kukan",
+   "type": "goal",
+   "score": "2:3",
+   "assists": []
+  }
+ ],
+ "bestPlayers": [
+  {
+   "nr": "56",
+   "name": "Tim Berni"
+  }
+ ],
+ "spectators": "6’161",
+ "arena": "Cornèr Arena",
+ "referees": "Sean MacFarlane Phillip Ströbel",
+ "linesmen": "Fabrizio Bachelut Dominik Schlegel",
+ "stats": {
+  "sog": [
+   25,
+   36
+  ],
+  "missed": [
+   21,
+   0
+  ],
+  "blocked": [
+   19,
+   12
+  ],
+  "faceoffs": [
+   33,
+   23
+  ],
+  "pim": [
+   10,
+   10
+  ],
+  "ppg": [
+   1,
+   0
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P",
+    "OT"
+   ],
+   "home": [
+    6,
+    11,
+    7,
+    1
+   ],
+   "guest": [
+    14,
+    11,
+    10,
+    1
+   ]
+  },
+  "foPct": [
+   58.93,
+   41.07
+  ],
+  "ppTime": [
+   "04:53",
+   "06:00"
+  ],
+  "ppOpp": [
+   3,
+   3
+  ],
+  "ppPct": [
+   33.33,
+   0.0
+  ],
+  "pkPct": [
+   100.0,
+   66.67
+  ],
+  "abbr": [
+   "HCL",
+   "ZSC"
+  ]
+ }
+}

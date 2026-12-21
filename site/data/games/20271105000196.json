@@ -1,0 +1,233 @@
+{
+ "events": [
+  {
+   "time": "06:56",
+   "period": "1",
+   "team": "guest",
+   "player": "Schmutz",
+   "type": "goal",
+   "score": "0:1",
+   "assists": [
+    "Mäenalanen",
+    "Pettersson"
+   ]
+  },
+  {
+   "time": "11:07",
+   "period": "1",
+   "team": "guest",
+   "player": "Nussbaumer",
+   "type": "penalty",
+   "minutes": null,
+   "reason": "Penaltyschuss"
+  },
+  {
+   "time": "15:48",
+   "period": "1",
+   "team": "home",
+   "player": "Grant",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "16:26",
+   "period": "1",
+   "team": "guest",
+   "player": "Bachofner",
+   "type": "goal",
+   "score": "0:2",
+   "assists": [
+    "Björninen",
+    "Allenspach"
+   ]
+  },
+  {
+   "time": "20:51",
+   "period": "2",
+   "team": "home",
+   "player": "Geering",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "32:10",
+   "period": "2",
+   "team": "home",
+   "player": "Lammikko",
+   "type": "goal",
+   "score": "1:2",
+   "assists": [
+    "Baechler",
+    "Geering"
+   ]
+  },
+  {
+   "time": "36:40",
+   "period": "2",
+   "team": "guest",
+   "player": "Nussbaumer",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "39:09",
+   "period": "2",
+   "team": "home",
+   "player": "Sigrist",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "39:09",
+   "period": "2",
+   "team": "guest",
+   "player": "Wey",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "41:17",
+   "period": "3",
+   "team": "guest",
+   "player": "Baltisberger",
+   "type": "goal",
+   "score": "1:3",
+   "assists": [
+    "Mäenalanen",
+    "Schmutz"
+   ]
+  },
+  {
+   "time": "44:18",
+   "period": "3",
+   "team": "home",
+   "player": "Frödén",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "48:55",
+   "period": "3",
+   "team": "guest",
+   "player": "Meier",
+   "type": "goal",
+   "score": "1:4",
+   "assists": [
+    "Bachofner",
+    "Schmutz"
+   ]
+  },
+  {
+   "time": "56:04",
+   "period": "3",
+   "team": "guest",
+   "player": "Wey",
+   "type": "goal",
+   "score": "1:5",
+   "assists": [
+    "Schmutz"
+   ]
+  },
+  {
+   "time": "58:24",
+   "period": "3",
+   "team": "home",
+   "player": "Lehtonen",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Unsportliches Verhalten gegenüber Offiziellen"
+  },
+  {
+   "time": "60:00",
+   "period": "OT",
+   "team": "home",
+   "player": "Lehtonen",
+   "type": "penalty",
+   "minutes": 20,
+   "reason": "Unsportliches Verhalten gegenüber Offiziellen"
+  }
+ ],
+ "bestPlayers": [
+  {
+   "nr": "83",
+   "name": "Juho Lammikko"
+  }
+ ],
+ "spectators": "11’134",
+ "arena": "Swiss Life Arena",
+ "referees": "Michaël Tscherrig Alex Dipietro",
+ "linesmen": "Dominik Schlegel Fabrizio Bachelut",
+ "stats": {
+  "sog": [
+   32,
+   29
+  ],
+  "missed": [
+   17,
+   8
+  ],
+  "blocked": [
+   17,
+   17
+  ],
+  "faceoffs": [
+   29,
+   37
+  ],
+  "pim": [
+   30,
+   4
+  ],
+  "ppg": [
+   0,
+   1
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    14,
+    12,
+    6
+   ],
+   "guest": [
+    11,
+    8,
+    10
+   ]
+  },
+  "foPct": [
+   43.28,
+   55.22
+  ],
+  "ppTime": [
+   "02:00",
+   "06:14"
+  ],
+  "ppOpp": [
+   1,
+   4
+  ],
+  "ppPct": [
+   0.0,
+   25.0
+  ],
+  "pkPct": [
+   75.0,
+   100.0
+  ],
+  "abbr": [
+   "ZSC",
+   "SCL"
+  ]
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "events": [
+  {
+   "time": "03:19",
+   "period": "1",
+   "team": "guest",
+   "player": "Jäger",
+   "type": "goal",
+   "score": "0:1",
+   "assists": [
+    "Steiner",
+    "Allard"
+   ]
+  },
+  {
+   "time": "19:13",
+   "period": "1",
+   "team": "guest",
+   "player": "Zadina",
+   "type": "goal",
+   "score": "0:2",
+   "assists": [
+    "Corvi",
+    "Frehner"
+   ]
+  },
+  {
+   "time": "22:57",
+   "period": "2",
+   "team": "home",
+   "player": "Sigrist",
+   "type": "goal",
+   "score": "1:2",
+   "assists": [
+    "Strömwall",
+    "Lehtonen"
+   ]
+  },
+  {
+   "time": "36:14",
+   "period": "2",
+   "team": "guest",
+   "player": "Frehner",
+   "type": "goal",
+   "score": "1:3",
+   "assists": [
+    "Zadina",
+    "Egli"
+   ]
+  },
+  {
+   "time": "39:56",
+   "period": "2",
+   "team": "guest",
+   "player": "Parrée",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "42:11",
+   "period": "3",
+   "team": "guest",
+   "player": "Nussbaumer",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "44:16",
+   "period": "3",
+   "team": "home",
+   "player": "Lehtonen",
+   "type": "goal",
+   "score": "2:3",
+   "assists": [
+    "Balcers",
+    "Grant"
+   ]
+  },
+  {
+   "time": "58:04",
+   "period": "3",
+   "team": "home",
+   "player": "Hrubec",
+   "type": "goalie",
+   "note": "OUT"
+  }
+ ],
+ "bestPlayers": [
+  {
+   "nr": "62",
+   "name": "Denis Malgin"
+  }
+ ],
+ "spectators": "12’000",
+ "arena": "Swiss Life Arena",
+ "referees": "Daniel Piechaczek Phillip Ströbel",
+ "linesmen": "Lars Nater Benjamin Francey",
+ "stats": {
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    9,
+    13,
+    20
+   ],
+   "guest": [
+    13,
+    12,
+    7
+   ]
+  },
+  "foPct": [
+   55.17,
+   44.83
+  ],
+  "ppTime": [
+   "04:00",
+   "00:00"
+  ],
+  "ppOpp": [
+   2,
+   0
+  ],
+  "ppPct": [
+   0.0,
+   0.0
+  ],
+  "pkPct": [
+   0.0,
+   100.0
+  ],
+  "abbr": [
+   "ZSC",
+   "HCD"
+  ]
+ }
+}

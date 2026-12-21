@@ -120,12 +120,124 @@ function renderGames() {
 function gameRow(g) {
   const r = resultFor(g);
   const d = parseDate(g.date);
-  return `<li class="game ${r ? "game--" + r : ""}">
+  const tag = g.hasDetail ? "a" : "div";
+  const href = g.hasDetail ? ` href="#spiel-${esc(g.id)}"` : "";
+  return `<li class="game ${r ? "game--" + r : ""} ${g.hasDetail ? "game--link" : ""}"><${tag} class="game__in"${href}>
     <span class="game__date">${esc(dateFmt.format(d))}<br><small>${esc(g.time)}</small></span>
     <span class="game__team game__team--home ${g.home === TEAM ? "is-zsc" : ""}">${esc(g.home)}</span>
     <span class="game__score">${g.played ? `${g.homeScore}:${g.guestScore}<small>${suffix(g)}</small>` : "–:–"}</span>
     <span class="game__team ${g.guest === TEAM ? "is-zsc" : ""}">${esc(g.guest)}</span>
+  </${tag}></li>`;
+}
+
+// ---------- Spiel-Detail ----------
+
+const PERIOD_NAMES = { "1": "1. Drittel", "2": "2. Drittel", "3": "3. Drittel", OT: "Verlängerung" };
+
+async function showGame(id) {
+  const g = state.games.find((x) => x.id === id);
+  const hero = $("#gd-hero");
+  if (!g) { hero.innerHTML = `<div class="wrap"><p>Spiel nicht gefunden.</p></div>`; return; }
+  const r = resultFor(g);
+  hero.innerHTML = `
+    <div class="wrap gd-hero__in">
+      <p class="kicker">${esc(longFmt.format(parseDate(g.date)))} · ${esc(g.time)} Uhr · ${esc(g.league === "NL" ? "National League" : g.league)}
+        ${r ? `<span class="pill pill--${r}">${r === "win" ? "Sieg" : "Niederlage"}</span>` : ""}</p>
+      <div class="gd-score">
+        <span class="gd-team ${g.home === TEAM ? "is-zsc" : ""}">${esc(g.home)}</span>
+        <strong>${g.homeScore ?? "–"}:${g.guestScore ?? "–"}<small>${suffix(g)}</small></strong>
+        <span class="gd-team ${g.guest === TEAM ? "is-zsc" : ""}">${esc(g.guest)}</span>
+      </div>
+      <p class="gd-periods">${esc(g.periods.replace(/ \/ n\.[VP]/, ""))}</p>
+      <p class="gd-meta" id="gd-meta"></p>
+    </div>`;
+  $("#gd-verlauf").innerHTML = `<p class="muted">Lade Spieldaten…</p>`;
+  $("#gd-statistik").innerHTML = "";
+  let d;
+  try { d = await load(`games/${id}`); } catch { $("#gd-verlauf").innerHTML = `<p class="muted">Für dieses Spiel gibt es keine Details.</p>`; return; }
+  const meta = [d.arena, d.spectators && `${d.spectators} Zuschauer`].filter(Boolean).join(" · ");
+  $("#gd-meta").textContent = meta;
+  renderTimeline(g, d);
+  renderGameStats(g, d);
+}
+
+function renderTimeline(g, d) {
+  const evs = d.events.filter((e) => e.type === "goal" || e.type === "penalty");
+  const periods = [...new Set(evs.map((e) => e.period))];
+  const goals = evs.filter((e) => e.type === "goal");
+  const pens = evs.filter((e) => e.type === "penalty");
+  const pim = (side) => pens.filter((e) => e.team === side).reduce((a, e) => a + (e.minutes || 0), 0);
+  const summary = `
+    <div class="gd-summary">
+      <div><span>Tore</span><b>${goals.filter((e) => e.team === "home").length} : ${goals.filter((e) => e.team === "guest").length}</b></div>
+      <div><span>Strafen</span><b>${pens.filter((e) => e.team === "home").length} : ${pens.filter((e) => e.team === "guest").length}</b></div>
+      <div><span>Strafminuten</span><b>${pim("home")} : ${pim("guest")}</b></div>
+      ${d.bestPlayers?.length ? `<div><span>Best Player</span><b class="small">${d.bestPlayers.map((p) => `#${esc(p.nr)} ${esc(p.name)}`).join(", ")}</b></div>` : ""}
+    </div>
+    ${legend(g)}`;
+  const body = periods.map((p) => `
+    <h3 class="gd-period">${PERIOD_NAMES[p] || esc(p)}</h3>
+    <ol class="timeline">${evs.filter((e) => e.period === p).map(eventRow).join("")}</ol>`).join("");
+  $("#gd-verlauf").innerHTML = summary + (body || `<p class="muted">Keine Ereignisse erfasst.</p>`);
+}
+
+function legend(g) {
+  return `<div class="gd-legend"><span class="gd-side ${g.home === TEAM ? "is-zsc" : ""}">${esc(g.home)}</span><span class="gd-side gd-side--r ${g.guest === TEAM ? "is-zsc" : ""}">${esc(g.guest)}</span></div>`;
+}
+
+function eventRow(e) {
+  const isGoal = e.type === "goal";
+  const detail = isGoal
+    ? (e.assists.length ? `Assist: ${e.assists.map(esc).join(", ")}` : "ohne Assist")
+    : `${e.minutes ?? ""}' ${esc(e.reason)}`;
+  return `<li class="ev ev--${e.team} ev--${e.type}">
+    <span class="ev__time">${esc(e.time)}</span>
+    <span class="ev__card">
+      <span class="ev__icon">${isGoal ? "Tor" : "Strafe"}</span>
+      <span class="ev__who"><b>${esc(e.player)}</b><small>${detail}</small></span>
+      ${isGoal ? `<span class="ev__score">${esc(e.score)}</span>` : ""}
+    </span>
   </li>`;
+}
+
+function renderGameStats(g, d) {
+  const st = d.stats || {};
+  const pct = (v) => (v == null ? "–" : `${Math.round(v)}%`);
+  const rows = [
+    ["Schüsse aufs Tor", st.sog],
+    ["Schüsse neben das Tor", st.missed],
+    ["Geblockte Schüsse", st.blocked],
+    ["Gewonnene Bullys", st.faceoffs],
+    ["Bullys in %", st.foPct, pct],
+    ["Strafminuten", st.pim],
+    ["Powerplay-Tore", st.ppg],
+    ["Powerplay-Chancen", st.ppOpp],
+    ["Powerplay in %", st.ppPct, pct],
+    ["Boxplay in %", st.pkPct, pct],
+  ].filter(([, v]) => Array.isArray(v));
+  const bars = rows.map(([label, [h, a], fmt]) => {
+    const f = fmt || ((x) => x);
+    const total = (+h || 0) + (+a || 0) || 1;
+    const hp = ((+h || 0) / total) * 100;
+    return `<div class="cmp">
+      <div class="cmp__head"><b>${esc(f(h))}</b><span>${esc(label)}</span><b>${esc(f(a))}</b></div>
+      <div class="cmp__bar"><span class="cmp__h ${g.home === TEAM ? "is-zsc" : ""}" style="width:${hp}%"></span><span class="cmp__a ${g.guest === TEAM ? "is-zsc" : ""}" style="width:${100 - hp}%"></span></div>
+    </div>`;
+  }).join("");
+  const sp = st.sogByPeriod;
+  const periodTable = sp ? `
+    <h3>Schüsse pro Drittel</h3>
+    <div class="table-scroll"><table>
+      <thead><tr><th class="left">Team</th>${sp.labels.map((l) => `<th>${esc(l.replace("P", ". Dr.").replace("OT", "Verl."))}</th>`).join("")}<th>Total</th></tr></thead>
+      <tbody>
+        <tr><td class="left">${esc(g.home)}</td>${sp.home.map((v) => `<td>${v}</td>`).join("")}<td class="strong">${sp.home.reduce((a, b) => a + b, 0)}</td></tr>
+        <tr><td class="left">${esc(g.guest)}</td>${sp.guest.map((v) => `<td>${v}</td>`).join("")}<td class="strong">${sp.guest.reduce((a, b) => a + b, 0)}</td></tr>
+      </tbody></table></div>` : "";
+  const officials = d.referees ? `<p class="muted gd-officials">Schiedsrichter: ${esc(d.referees)}${d.linesmen ? ` · Linienrichter: ${esc(d.linesmen)}` : ""}</p>` : "";
+  $("#gd-statistik").innerHTML = rows.length
+    ? `${legend(g)}
+       <div class="cmp-list">${bars}</div>${periodTable}${officials}`
+    : `<p class="muted">Keine Statistik verfügbar.</p>`;
 }
 
 // ---------- Tabelle ----------
@@ -220,13 +332,19 @@ let firstView = true;
 
 function applyView(view) {
   document.querySelectorAll(".view").forEach((v) => (v.hidden = v.dataset.view !== view));
-  document.querySelectorAll("[data-nav]").forEach((a) => a.setAttribute("aria-current", a.dataset.nav === view ? "page" : "false"));
+  document.querySelectorAll("[data-nav]").forEach((a) => a.setAttribute("aria-current", a.dataset.nav === (view === "spiel" ? "spiele" : view) ? "page" : "false"));
   window.scrollTo({ top: 0, behavior: "instant" });
 }
 
 function showView() {
   const id = location.hash.slice(1);
-  const view = VIEWS.includes(id) ? id : "start";
+  const isGame = id.startsWith("spiel-");
+  const view = isGame ? "spiel" : VIEWS.includes(id) ? id : "start";
+  if (isGame && state.games.length) {
+    showGame(id.slice(6));
+    document.querySelectorAll("[data-gd]").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.gd === "verlauf")));
+    $("#gd-verlauf").hidden = false; $("#gd-statistik").hidden = true;
+  }
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (firstView || reduce) { firstView = false; applyView(view); return; }
   if (document.startViewTransition) {
@@ -263,7 +381,8 @@ function setupTabs(selector, attr, onChange) {
 }
 
 async function main() {
-  showView();
+  applyView(location.hash.startsWith("#spiel-") ? "spiel" : VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : "start");
+  firstView = false;
   addEventListener("hashchange", showView);
   const [standings, games, players, news, meta] = await Promise.all(
     ["standings", "games", "players", "news", "meta"].map((n) => load(n).catch(() => null))
@@ -278,6 +397,12 @@ async function main() {
 
   setupTabs("[data-games]", "games", (v) => { state.gamesView = v; renderGames(); });
   setupTabs("[data-sort]", "sort", (v) => { state.sortKey = v; renderSkaters(); });
+  setupTabs("[data-gd]", "gd", (v) => {
+    $("#gd-verlauf").hidden = v !== "verlauf";
+    $("#gd-statistik").hidden = v !== "statistik";
+    swap($(`#gd-${v}`), $(`#gd-${v}`).innerHTML);
+  });
+  if (location.hash.startsWith("#spiel-")) showGame(location.hash.slice(7));
 }
 
 main();

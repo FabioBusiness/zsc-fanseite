@@ -1,0 +1,361 @@
+{
+ "events": [
+  {
+   "time": "12:25",
+   "period": "1",
+   "team": "guest",
+   "player": "Strömwall",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "13:44",
+   "period": "1",
+   "team": "home",
+   "player": "Hofer",
+   "type": "goal",
+   "score": "1:0",
+   "assists": [
+    "Sylvegard",
+    "Söderström"
+   ]
+  },
+  {
+   "time": "14:37",
+   "period": "1",
+   "team": "home",
+   "player": "Rajala",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "28:56",
+   "period": "2",
+   "team": "home",
+   "player": "Neuenschwander",
+   "type": "goal",
+   "score": "2:0",
+   "assists": [
+    "Skinner"
+   ]
+  },
+  {
+   "time": "33:29",
+   "period": "2",
+   "team": "home",
+   "player": "Zryd",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "35:25",
+   "period": "2",
+   "team": "guest",
+   "player": "Strömwall",
+   "type": "goal",
+   "score": "2:1",
+   "assists": [
+    "Balcers",
+    "Lehtonen"
+   ]
+  },
+  {
+   "time": "40:40",
+   "period": "3",
+   "team": "home",
+   "player": "Zwerger",
+   "type": "goal",
+   "score": "3:1",
+   "assists": [
+    "Andersson",
+    "Sylvegard"
+   ]
+  },
+  {
+   "time": "44:11",
+   "period": "3",
+   "team": "guest",
+   "player": "Kukan",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Stockschlag"
+  },
+  {
+   "time": "48:03",
+   "period": "3",
+   "team": "guest",
+   "player": "Weber",
+   "type": "goal",
+   "score": "3:2",
+   "assists": [
+    "Balcers",
+    "Frödén"
+   ]
+  },
+  {
+   "time": "51:41",
+   "period": "3",
+   "team": "home",
+   "player": "",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Zu viele Spieler auf dem Eis"
+  },
+  {
+   "time": "58:15",
+   "period": "3",
+   "team": "guest",
+   "player": "Zumbühl",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "59:44",
+   "period": "3",
+   "team": "guest",
+   "player": "Frödén",
+   "type": "goal",
+   "score": "3:3",
+   "assists": [
+    "Malgin",
+    "Kukan"
+   ]
+  },
+  {
+   "time": "59:44",
+   "period": "3",
+   "team": "guest",
+   "player": "Zumbühl",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "59:44",
+   "period": "3",
+   "team": "guest",
+   "player": "Zumbühl",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "64:45",
+   "period": "OT",
+   "team": "guest",
+   "player": "Weber",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Behinderung"
+  },
+  {
+   "time": "64:45",
+   "period": "OT",
+   "team": "guest",
+   "player": "Zumbühl",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "64:45",
+   "period": "OT",
+   "team": "home",
+   "player": "Östlund",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "guest",
+   "player": "Frödén",
+   "type": "goalie",
+   "note": "Torhüter: Östlund"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "home",
+   "player": "Skinner",
+   "type": "goalie",
+   "note": "Torhüter: Zumbühl"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "guest",
+   "player": "Strömwall",
+   "type": "goalie",
+   "note": "Torhüter: Östlund"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "home",
+   "player": "Sever",
+   "type": "goalie",
+   "note": "Torhüter: Zumbühl"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "guest",
+   "player": "Balcers",
+   "type": "goalie",
+   "note": "Torhüter: Östlund"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "home",
+   "player": "Sylvegard",
+   "type": "goalie",
+   "note": "Torhüter: Zumbühl"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "guest",
+   "player": "Andrighetto",
+   "type": "goalie",
+   "note": "Torhüter: Östlund"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "home",
+   "player": "Neuenschwander",
+   "type": "goalie",
+   "note": "Torhüter: Zumbühl"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "guest",
+   "player": "Malgin",
+   "type": "goalie",
+   "note": "Torhüter: Östlund"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "home",
+   "player": "Andersson",
+   "type": "goalie",
+   "note": "Torhüter: Zumbühl"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "home",
+   "player": "Andersson",
+   "type": "goalie",
+   "note": "Torhüter: Zumbühl"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "guest",
+   "player": "Andrighetto",
+   "type": "goalie",
+   "note": "Torhüter: Östlund"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "home",
+   "player": "Sylvegard",
+   "type": "goalie",
+   "note": "Torhüter: Zumbühl"
+  },
+  {
+   "time": "",
+   "period": "",
+   "team": "guest",
+   "player": "Frödén",
+   "type": "goalie",
+   "note": "Torhüter: Östlund"
+  }
+ ],
+ "bestPlayers": [
+  {
+   "nr": "6",
+   "name": "Yannick Weber"
+  }
+ ],
+ "spectators": "5’671",
+ "arena": "Tissot Arena",
+ "referees": "Roland Gerber Alex Dipietro",
+ "linesmen": "Dominik Altmann Benjamin Francey",
+ "stats": {
+  "sog": [
+   29,
+   42
+  ],
+  "missed": [
+   9,
+   14
+  ],
+  "blocked": [
+   25,
+   14
+  ],
+  "faceoffs": [
+   23,
+   21
+  ],
+  "pim": [
+   6,
+   6
+  ],
+  "ppg": [
+   1,
+   1
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P",
+    "OT"
+   ],
+   "home": [
+    10,
+    13,
+    5,
+    1
+   ],
+   "guest": [
+    12,
+    13,
+    13,
+    4
+   ]
+  },
+  "foPct": [
+   53.49,
+   47.73
+  ],
+  "ppTime": [
+   "03:34",
+   "05:56"
+  ],
+  "ppOpp": [
+   3,
+   3
+  ],
+  "ppPct": [
+   33.33,
+   33.33
+  ],
+  "pkPct": [
+   66.67,
+   66.67
+  ],
+  "abbr": [
+   "EHCB",
+   "ZSC"
+  ]
+ }
+}

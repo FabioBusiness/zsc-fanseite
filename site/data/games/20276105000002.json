@@ -1,0 +1,321 @@
+{
+ "events": [
+  {
+   "time": "02:54",
+   "period": "1",
+   "team": "home",
+   "player": "Weber",
+   "type": "goal",
+   "score": "1:0",
+   "assists": []
+  },
+  {
+   "time": "04:46",
+   "period": "1",
+   "team": "guest",
+   "player": "Bennett",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Behinderung"
+  },
+  {
+   "time": "15:28",
+   "period": "1",
+   "team": "guest",
+   "player": "Macek",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "17:42",
+   "period": "1",
+   "team": "home",
+   "player": "Riedi",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Stockschlag"
+  },
+  {
+   "time": "18:39",
+   "period": "1",
+   "team": "home",
+   "player": "Andrighetto",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Stockschlag"
+  },
+  {
+   "time": "18:39",
+   "period": "1",
+   "team": "guest",
+   "player": "Macek",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Stockschlag"
+  },
+  {
+   "time": "20:29",
+   "period": "2",
+   "team": "home",
+   "player": "Schwendeler",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Stockschlag"
+  },
+  {
+   "time": "24:06",
+   "period": "2",
+   "team": "home",
+   "player": "Strömwall",
+   "type": "goal",
+   "score": "2:0",
+   "assists": [
+    "Balcers",
+    "Meier"
+   ]
+  },
+  {
+   "time": "25:07",
+   "period": "2",
+   "team": "home",
+   "player": "Riedi",
+   "type": "goal",
+   "score": "3:0",
+   "assists": [
+    "Berni",
+    "Malgin"
+   ]
+  },
+  {
+   "time": "25:43",
+   "period": "2",
+   "team": "guest",
+   "player": "Plachta",
+   "type": "goal",
+   "score": "3:1",
+   "assists": [
+    "Gawanke",
+    "Esposito"
+   ]
+  },
+  {
+   "time": "28:38",
+   "period": "2",
+   "team": "home",
+   "player": "Andrighetto",
+   "type": "goal",
+   "score": "4:1",
+   "assists": [
+    "Malgin"
+   ]
+  },
+  {
+   "time": "31:12",
+   "period": "2",
+   "team": "guest",
+   "player": "Hildebrand",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "31:12",
+   "period": "2",
+   "team": "guest",
+   "player": "Franzreb",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "31:12",
+   "period": "2",
+   "team": "guest",
+   "player": "Hildebrand",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "31:12",
+   "period": "2",
+   "team": "guest",
+   "player": "Franzreb",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "37:21",
+   "period": "2",
+   "team": "home",
+   "player": "Lehtonen",
+   "type": "penalty",
+   "minutes": null,
+   "reason": "Penaltyschuss"
+  },
+  {
+   "time": "44:02",
+   "period": "3",
+   "team": "guest",
+   "player": "Gawanke",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Unsportliches Verhalten"
+  },
+  {
+   "time": "46:12",
+   "period": "3",
+   "team": "home",
+   "player": "Strömwall",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Stockschlag"
+  },
+  {
+   "time": "48:31",
+   "period": "3",
+   "team": "guest",
+   "player": "Fohrler",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Hoher Stock"
+  },
+  {
+   "time": "48:56",
+   "period": "3",
+   "team": "home",
+   "player": "Frödén",
+   "type": "goal",
+   "score": "5:1",
+   "assists": [
+    "Gruber",
+    "Balcers"
+   ]
+  },
+  {
+   "time": "50:30",
+   "period": "3",
+   "team": "guest",
+   "player": "Rendouf",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Behinderung"
+  },
+  {
+   "time": "57:14",
+   "period": "3",
+   "team": "guest",
+   "player": "Fohrler",
+   "type": "goalie",
+   "note": "2', Behinderung am Torhüter"
+  },
+  {
+   "time": "57:56",
+   "period": "3",
+   "team": "home",
+   "player": "Andrighetto",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Stockschlag"
+  },
+  {
+   "time": "59:25",
+   "period": "3",
+   "team": "guest",
+   "player": "Plachta",
+   "type": "penalty",
+   "minutes": 20,
+   "reason": "Faustkampf"
+  },
+  {
+   "time": "59:25",
+   "period": "3",
+   "team": "guest",
+   "player": "Plachta",
+   "type": "penalty",
+   "minutes": 5,
+   "reason": "Faustkampf"
+  },
+  {
+   "time": "59:25",
+   "period": "3",
+   "team": "home",
+   "player": "Gruber",
+   "type": "penalty",
+   "minutes": 5,
+   "reason": "Faustkampf"
+  },
+  {
+   "time": "59:25",
+   "period": "3",
+   "team": "guest",
+   "player": "Fohrler",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Stockschlag"
+  },
+  {
+   "time": "59:25",
+   "period": "3",
+   "team": "home",
+   "player": "Gruber",
+   "type": "penalty",
+   "minutes": 20,
+   "reason": "Faustkampf"
+  },
+  {
+   "time": "59:47",
+   "period": "3",
+   "team": "guest",
+   "player": "Rendouf",
+   "type": "goalie",
+   "note": "2', Behinderung am Torhüter"
+  }
+ ],
+ "bestPlayers": [],
+ "spectators": "7’077",
+ "arena": "Swiss Life Arena",
+ "referees": "Loïc Ruprecht Michael Weber",
+ "linesmen": "Dominik Altmann Michael Stalder",
+ "stats": {
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    0,
+    0,
+    0
+   ],
+   "guest": [
+    0,
+    0,
+    0
+   ]
+  },
+  "foPct": [
+   0.0,
+   0.0
+  ],
+  "ppTime": [
+   "09:20",
+   "06:11"
+  ],
+  "ppOpp": [
+   7,
+   4
+  ],
+  "ppPct": [
+   14.29,
+   0.0
+  ],
+  "pkPct": [
+   100.0,
+   85.71
+  ],
+  "abbr": [
+   "ZSC",
+   "AM"
+  ]
+ }
+}

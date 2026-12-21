@@ -1,0 +1,214 @@
+{
+ "events": [
+  {
+   "time": "14:57",
+   "period": "1",
+   "team": "guest",
+   "player": "Balcers",
+   "type": "goal",
+   "score": "0:1",
+   "assists": [
+    "Frödén",
+    "Lammikko"
+   ]
+  },
+  {
+   "time": "17:31",
+   "period": "1",
+   "team": "guest",
+   "player": "Weber",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Behinderung"
+  },
+  {
+   "time": "19:47",
+   "period": "1",
+   "team": "guest",
+   "player": "Malgin",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "19:47",
+   "period": "1",
+   "team": "home",
+   "player": "Zgraggen",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "26:46",
+   "period": "2",
+   "team": "guest",
+   "player": "Strömwall",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "31:36",
+   "period": "2",
+   "team": "home",
+   "player": "Robin",
+   "type": "goal",
+   "score": "1:1",
+   "assists": [
+    "Smirnovs",
+    "Pilet"
+   ]
+  },
+  {
+   "time": "36:07",
+   "period": "2",
+   "team": "guest",
+   "player": "Andrighetto",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "45:18",
+   "period": "3",
+   "team": "guest",
+   "player": "Baltisberger",
+   "type": "goal",
+   "score": "1:2",
+   "assists": [
+    "Riedi",
+    "Weber"
+   ]
+  },
+  {
+   "time": "49:15",
+   "period": "3",
+   "team": "home",
+   "player": "Diem",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "56:39",
+   "period": "3",
+   "team": "guest",
+   "player": "Malgin",
+   "type": "goal",
+   "score": "1:3",
+   "assists": [
+    "Knak",
+    "Andrighetto"
+   ]
+  },
+  {
+   "time": "58:32",
+   "period": "3",
+   "team": "home",
+   "player": "Keller",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "58:51",
+   "period": "3",
+   "team": "home",
+   "player": "Devos",
+   "type": "goal",
+   "score": "2:3",
+   "assists": [
+    "Honka",
+    "Tanus"
+   ]
+  },
+  {
+   "time": "58:51",
+   "period": "3",
+   "team": "home",
+   "player": "Keller",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "58:55",
+   "period": "3",
+   "team": "home",
+   "player": "Keller",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "59:52",
+   "period": "3",
+   "team": "home",
+   "player": "Keller",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "59:59",
+   "period": "3",
+   "team": "guest",
+   "player": "Baechler",
+   "type": "goal",
+   "score": "2:4",
+   "assists": [
+    "Malgin"
+   ]
+  }
+ ],
+ "bestPlayers": [
+  {
+   "nr": "10",
+   "name": "Sven Andrighetto"
+  }
+ ],
+ "spectators": "3’682",
+ "arena": "Raiffeisen Arena",
+ "referees": "Sean MacFarlane Phillip Ströbel",
+ "linesmen": "Sandro Gurtner Dominik Schlegel",
+ "stats": {
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    5,
+    9,
+    11
+   ],
+   "guest": [
+    16,
+    8,
+    16
+   ]
+  },
+  "foPct": [
+   52.17,
+   50.0
+  ],
+  "ppTime": [
+   "06:00",
+   "02:00"
+  ],
+  "ppOpp": [
+   3,
+   1
+  ],
+  "ppPct": [
+   0.0,
+   0.0
+  ],
+  "pkPct": [
+   100.0,
+   100.0
+  ],
+  "abbr": [
+   "HCA",
+   "ZSC"
+  ]
+ }
+}

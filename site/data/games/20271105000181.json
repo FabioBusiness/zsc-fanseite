@@ -1,0 +1,255 @@
+{
+ "events": [
+  {
+   "time": "03:53",
+   "period": "1",
+   "team": "home",
+   "player": "Frödén",
+   "type": "goal",
+   "score": "1:0",
+   "assists": [
+    "Grant",
+    "Balcers"
+   ]
+  },
+  {
+   "time": "06:54",
+   "period": "1",
+   "team": "guest",
+   "player": "Christe",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "14:07",
+   "period": "1",
+   "team": "guest",
+   "player": "",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Zu viele Spieler auf dem Eis"
+  },
+  {
+   "time": "24:29",
+   "period": "2",
+   "team": "home",
+   "player": "Malgin",
+   "type": "goal",
+   "score": "2:0",
+   "assists": [
+    "Andrighetto",
+    "Weber"
+   ]
+  },
+  {
+   "time": "32:38",
+   "period": "2",
+   "team": "guest",
+   "player": "Wick",
+   "type": "goal",
+   "score": "2:1",
+   "assists": [
+    "Horak",
+    "Sopa"
+   ]
+  },
+  {
+   "time": "32:38",
+   "period": "2",
+   "team": "home",
+   "player": "",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Coach's Challenge"
+  },
+  {
+   "time": "47:40",
+   "period": "3",
+   "team": "home",
+   "player": "Lehtonen",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "51:53",
+   "period": "3",
+   "team": "guest",
+   "player": "",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Zu viele Spieler auf dem Eis"
+  },
+  {
+   "time": "52:35",
+   "period": "3",
+   "team": "home",
+   "player": "Frödén",
+   "type": "goal",
+   "score": "3:1",
+   "assists": [
+    "Andrighetto",
+    "Malgin"
+   ]
+  },
+  {
+   "time": "55:27",
+   "period": "3",
+   "team": "guest",
+   "player": "Robin",
+   "type": "goal",
+   "score": "3:2",
+   "assists": []
+  },
+  {
+   "time": "56:35",
+   "period": "3",
+   "team": "home",
+   "player": "Frödén",
+   "type": "goal",
+   "score": "4:2",
+   "assists": [
+    "Balcers",
+    "Grant"
+   ]
+  },
+  {
+   "time": "57:40",
+   "period": "3",
+   "team": "guest",
+   "player": "Keller",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "57:44",
+   "period": "3",
+   "team": "guest",
+   "player": "Keller",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "57:46",
+   "period": "3",
+   "team": "guest",
+   "player": "Keller",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "57:46",
+   "period": "3",
+   "team": "guest",
+   "player": "Wolf",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "58:41",
+   "period": "3",
+   "team": "guest",
+   "player": "Nättinen",
+   "type": "goal",
+   "score": "4:3",
+   "assists": [
+    "Tanus",
+    "Carr"
+   ]
+  },
+  {
+   "time": "58:41",
+   "period": "3",
+   "team": "guest",
+   "player": "Keller",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "59:04",
+   "period": "3",
+   "team": "guest",
+   "player": "Keller",
+   "type": "goalie",
+   "note": "IN"
+  }
+ ],
+ "bestPlayers": [
+  {
+   "nr": "28",
+   "name": "Jesper Fröden"
+  }
+ ],
+ "spectators": "12’000",
+ "arena": "Swiss Life Arena",
+ "referees": "Miroslav Stolc Cedric Borga",
+ "linesmen": "Sébastien Duc Marcel Allenspach",
+ "stats": {
+  "sog": [
+   39,
+   19
+  ],
+  "missed": [
+   11,
+   4
+  ],
+  "blocked": [
+   12,
+   22
+  ],
+  "faceoffs": [
+   29,
+   23
+  ],
+  "pim": [
+   4,
+   6
+  ],
+  "ppg": [
+   1,
+   0
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    18,
+    15,
+    6
+   ],
+   "guest": [
+    0,
+    8,
+    11
+   ]
+  },
+  "foPct": [
+   55.77,
+   44.23
+  ],
+  "ppTime": [
+   "04:42",
+   "04:00"
+  ],
+  "ppOpp": [
+   3,
+   2
+  ],
+  "ppPct": [
+   33.33,
+   0.0
+  ],
+  "pkPct": [
+   100.0,
+   66.67
+  ],
+  "abbr": [
+   "ZSC",
+   "HCA"
+  ]
+ }
+}

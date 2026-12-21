@@ -1,0 +1,158 @@
+{
+ "events": [
+  {
+   "time": "04:07",
+   "period": "1",
+   "team": "guest",
+   "player": "Knak",
+   "type": "penalty",
+   "minutes": 5,
+   "reason": "Bandencheck"
+  },
+  {
+   "time": "14:11",
+   "period": "1",
+   "team": "guest",
+   "player": "Knak",
+   "type": "goal",
+   "score": "0:1",
+   "assists": [
+    "Malgin",
+    "Andrighetto"
+   ]
+  },
+  {
+   "time": "16:59",
+   "period": "1",
+   "team": "guest",
+   "player": "Andrighetto",
+   "type": "goal",
+   "score": "0:2",
+   "assists": [
+    "Knak",
+    "Malgin"
+   ]
+  },
+  {
+   "time": "34:59",
+   "period": "2",
+   "team": "guest",
+   "player": "Geering",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Hoher Stock"
+  },
+  {
+   "time": "34:59",
+   "period": "2",
+   "team": "guest",
+   "player": "Geering",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Hoher Stock"
+  },
+  {
+   "time": "42:29",
+   "period": "3",
+   "team": "guest",
+   "player": "Strömwall",
+   "type": "goal",
+   "score": "0:3",
+   "assists": [
+    "Andrighetto",
+    "Malgin"
+   ]
+  },
+  {
+   "time": "46:15",
+   "period": "3",
+   "team": "guest",
+   "player": "Riedi",
+   "type": "goal",
+   "score": "0:4",
+   "assists": [
+    "Strömwall",
+    "Baechler"
+   ]
+  },
+  {
+   "time": "47:36",
+   "period": "3",
+   "team": "home",
+   "player": "Jäger",
+   "type": "goalie",
+   "note": "5', Behinderung am Torhüter"
+  },
+  {
+   "time": "52:22",
+   "period": "3",
+   "team": "home",
+   "player": "Zadina",
+   "type": "goal",
+   "score": "1:4",
+   "assists": [
+    "Tambellini",
+    "Gernat"
+   ]
+  },
+  {
+   "time": "56:03",
+   "period": "3",
+   "team": "guest",
+   "player": "Gruber",
+   "type": "goal",
+   "score": "1:5",
+   "assists": [
+    "Weber"
+   ]
+  }
+ ],
+ "bestPlayers": [],
+ "spectators": "6’547",
+ "arena": "VAT Arena",
+ "referees": "Daniel Stricker Cedric Borga",
+ "linesmen": "Gian Muggli Dominik Bichsel",
+ "stats": {
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    11,
+    13,
+    5
+   ],
+   "guest": [
+    11,
+    5,
+    15
+   ]
+  },
+  "foPct": [
+   46.15,
+   53.85
+  ],
+  "ppTime": [
+   "09:00",
+   "05:00"
+  ],
+  "ppOpp": [
+   3,
+   1
+  ],
+  "ppPct": [
+   0.0,
+   0.0
+  ],
+  "pkPct": [
+   100.0,
+   100.0
+  ],
+  "abbr": [
+   "HCD",
+   "ZSC"
+  ]
+ }
+}

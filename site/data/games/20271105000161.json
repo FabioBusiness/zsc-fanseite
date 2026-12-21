@@ -1,0 +1,209 @@
+{
+ "events": [
+  {
+   "time": "12:18",
+   "period": "1",
+   "team": "guest",
+   "player": "Maurer",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "17:51",
+   "period": "1",
+   "team": "guest",
+   "player": "Fazzini",
+   "type": "goal",
+   "score": "0:1",
+   "assists": [
+    "Sanford"
+   ]
+  },
+  {
+   "time": "26:49",
+   "period": "2",
+   "team": "guest",
+   "player": "",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Zu viele Spieler auf dem Eis"
+  },
+  {
+   "time": "29:04",
+   "period": "2",
+   "team": "guest",
+   "player": "Canonica",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "30:57",
+   "period": "2",
+   "team": "home",
+   "player": "Strömwall",
+   "type": "goal",
+   "score": "1:1",
+   "assists": [
+    "Balcers",
+    "Lammikko"
+   ]
+  },
+  {
+   "time": "35:37",
+   "period": "2",
+   "team": "home",
+   "player": "Berni",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "48:47",
+   "period": "3",
+   "team": "home",
+   "player": "Knak",
+   "type": "goal",
+   "score": "2:1",
+   "assists": [
+    "Sigrist",
+    "Andrighetto"
+   ]
+  },
+  {
+   "time": "56:29",
+   "period": "3",
+   "team": "home",
+   "player": "Knak",
+   "type": "goal",
+   "score": "3:1",
+   "assists": [
+    "Andrighetto",
+    "Malgin"
+   ]
+  },
+  {
+   "time": "56:29",
+   "period": "3",
+   "team": "guest",
+   "player": "",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Coach's Challenge"
+  },
+  {
+   "time": "57:01",
+   "period": "3",
+   "team": "guest",
+   "player": "Mayer",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "57:37",
+   "period": "3",
+   "team": "home",
+   "player": "Andrighetto",
+   "type": "goal",
+   "score": "4:1",
+   "assists": [
+    "Knak"
+   ]
+  },
+  {
+   "time": "57:37",
+   "period": "3",
+   "team": "guest",
+   "player": "Mayer",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "60:00",
+   "period": "OT",
+   "team": "guest",
+   "player": "Maurer",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Stockschlag"
+  }
+ ],
+ "bestPlayers": [
+  {
+   "nr": "88",
+   "name": "Malte Strömwall"
+  }
+ ],
+ "spectators": "12’000",
+ "arena": "Swiss Life Arena",
+ "referees": "Roland Gerber Michaël Tscherrig",
+ "linesmen": "Zach Steenstra Igor Lukac",
+ "stats": {
+  "sog": [
+   35,
+   23
+  ],
+  "missed": [
+   9,
+   10
+  ],
+  "blocked": [
+   14,
+   18
+  ],
+  "faceoffs": [
+   25,
+   29
+  ],
+  "pim": [
+   2,
+   10
+  ],
+  "ppg": [
+   2,
+   0
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P"
+   ],
+   "home": [
+    11,
+    16,
+    8
+   ],
+   "guest": [
+    6,
+    12,
+    5
+   ]
+  },
+  "foPct": [
+   46.3,
+   53.7
+  ],
+  "ppTime": [
+   "07:01",
+   "02:00"
+  ],
+  "ppOpp": [
+   4,
+   1
+  ],
+  "ppPct": [
+   50.0,
+   0.0
+  ],
+  "pkPct": [
+   100.0,
+   50.0
+  ],
+  "abbr": [
+   "ZSC",
+   "HCL"
+  ]
+ }
+}
