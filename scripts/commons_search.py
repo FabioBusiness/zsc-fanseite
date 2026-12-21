@@ -31,6 +31,8 @@ def collect(gen):
 
 
 import os
+if os.environ.get("CATS") is not None: CATS = [c for c in os.environ["CATS"].split(";") if c]
+if os.environ.get("SEARCH") is not None: SEARCH = [q for q in os.environ["SEARCH"].split(";") if q]
 res = json.load(open("scripts/commons_candidates.json")) if os.path.exists("scripts/commons_candidates.json") else {}
 res = {k: v for k, v in res.items() if v and "error" not in v}
 for c in CATS:

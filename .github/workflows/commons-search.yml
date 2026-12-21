@@ -1,0 +1,19 @@
+name: Bilder auf Wikimedia Commons suchen (einmalig)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python scripts/commons_search.py
+        env:
+          CATS: "Category:Kunsteisbahn und Wellenbad Dolder;Category:Dolder Kunsteisbahn;Category:Dolder Ice Rink;Category:Dolder (Zürich)"
+          SEARCH: "Dolder Eisbahn;Kunsteisbahn Dolder;Dolder Eis Zürich;ETH-BIB Dolder;Dolder ice rink;Dolder Eishockey;Dolder Schlittschuh"
+      - run: |
+          git config user.name "zsc-daten-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/commons_candidates.json
+          git commit -m "Commons-Kandidaten (Dolder)" && git pull --rebase && git push
