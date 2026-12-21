@@ -4,16 +4,14 @@ import json, time, urllib.parse, urllib.request
 
 UA = "Zueri1930-Fanseite/1.0 (unofficial fan site; GitHub Actions)"
 API = "https://commons.wikimedia.org/w/api.php"
-CATS = ["Category:ZSC Lions", "Category:ZSC Lions matches", "Category:ZSC Lions players", "Category:Hallenstadion",
-        "Category:Swiss Life Arena", "Category:Dolder Kunsteisbahn", "Category:Kunsteisbahn Dolder", "Category:Spengler Cup",
-        "Category:Victoria Cup", "Category:Champions Hockey League", "Category:Ice hockey in Zürich"]
-SEARCH = ["ZSC Lions", "Zürcher Schlittschuh Club", "ZSC Eishockey", "Hallenstadion Eishockey", "Dolder Eisbahn", "ZSC Meister"]
+CATS = ["Category:Hallenstadion", "Category:Swiss Life Arena", "Category:Kunsteisbahn Dolder", "Category:Spengler Cup"]
+SEARCH = ["ZSC Lions", "Zürcher Schlittschuh Club", "Dolder Kunsteisbahn", "Hallenstadion Eishockey", "Victoria Cup 2009"]
 
 
 def get(params):
     params.update(format="json")
     req = urllib.request.Request(API + "?" + urllib.parse.urlencode(params), headers={"User-Agent": UA})
-    time.sleep(1.5)
+    time.sleep(6)
     return json.load(urllib.request.urlopen(req, timeout=30))
 
 
@@ -32,12 +30,14 @@ def collect(gen):
     return out
 
 
-res = {}
+import os
+res = json.load(open("scripts/commons_candidates.json")) if os.path.exists("scripts/commons_candidates.json") else {}
+res = {k: v for k, v in res.items() if v and "error" not in v}
 for c in CATS:
     try:
         res[c] = collect(dict(generator="categorymembers", gcmtitle=c, gcmtype="file", gcmlimit=50))
         sub = get(dict(action="query", list="categorymembers", cmtitle=c, cmtype="subcat", cmlimit=50))
-        for s in sub.get("query", {}).get("categorymembers", [])[:12]:
+        for s in sub.get("query", {}).get("categorymembers", [])[:3]:
             res[s["title"]] = collect(dict(generator="categorymembers", gcmtitle=s["title"], gcmtype="file", gcmlimit=30))
     except Exception as e:
         res[c] = {"error": str(e)}
