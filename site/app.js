@@ -694,15 +694,15 @@ function setupIce() {
 // ---------- Über den ZSC: Zeitstrahl ----------
 // kind: title = Meistertitel, cup = internationaler Titel, arena = Stadion, club = Vereinsgeschichte
 const HISTORY = [
-  { year: "1930", kind: "club", title: "Gründung", short: "Der Zürcher Schlittschuh-Club wird am 15. Oktober gegründet.",
+  { year: "1930", img: "choreo2010", cap: "Choreo der ZSC-Fans mit dem Gründungsjahr 1930 (2010)", kind: "club", title: "Gründung", short: "Der Zürcher Schlittschuh-Club wird am 15. Oktober gegründet.",
     text: "Am 15. Oktober 1930 wird in Zürich der Zürcher Schlittschuh-Club gegründet, kurz ZSC. Gespielt wird unter freiem Himmel auf der Kunsteisbahn Dolder hoch über der Stadt. Das Gründungsjahr steckt bis heute im Namen dieser Fanseite." },
-  { year: "1936", kind: "title", title: "Erster Meistertitel", short: "Nur sechs Jahre nach der Gründung ist der ZSC Schweizer Meister.",
+  { year: "1936", img: "c1932", cap: "Eishockey in den 1930er-Jahren: Spengler Cup 1932 mit dem Akademischen EHC Zürich", kind: "title", title: "Erster Meistertitel", short: "Nur sechs Jahre nach der Gründung ist der ZSC Schweizer Meister.",
     text: "Schon 1936 holt der junge Club seinen ersten Schweizer Meistertitel. Der ZSC gehört damit früh zu den grossen Namen im Schweizer Eishockey." },
-  { year: "1944", kind: "cup", title: "Spengler Cup", short: "Zwei Siege in Davos: 1944 und 1945.",
+  { year: "1944", img: "spengler", cap: "Der Spengler Cup (Pokal)", kind: "cup", title: "Spengler Cup", short: "Zwei Siege in Davos: 1944 und 1945.",
     text: "1944 und 1945 gewinnt der ZSC den Spengler Cup in Davos, das traditionsreichste Klubturnier im Eishockey." },
   { year: "1949", kind: "title", title: "Zweiter Titel", short: "Meistertitel Nummer zwei.",
     text: "1949 wird der ZSC zum zweiten Mal Schweizer Meister. Es ist der letzte Titel der Dolder-Zeit." },
-  { year: "1950", kind: "arena", title: "Hallenstadion", short: "Umzug ins Hallenstadion in Oerlikon.",
+  { year: "1950", img: "hallen1966", cap: "Das Hallenstadion im Jahr 1966", kind: "arena", title: "Hallenstadion", short: "Umzug ins Hallenstadion in Oerlikon.",
     text: "1950 zieht der ZSC ins Hallenstadion in Zürich-Oerlikon. Für mehr als 70 Jahre wird die Halle zur Heimat des Clubs und zu einem der bekanntesten Eishockey-Tempel der Schweiz." },
   { year: "1961", kind: "title", title: "Dritter Titel", short: "Meister im Hallenstadion.",
     text: "1961 folgt der dritte Meistertitel. Danach beginnt eine lange Durststrecke von fast 40 Jahren ohne Titel." },
@@ -714,27 +714,35 @@ const HISTORY = [
     text: "Im Jahr 2000 ist es endlich wieder so weit: Die ZSC Lions schlagen im Final den HC Lugano und holen den ersten Meistertitel seit 1961." },
   { year: "2001", kind: "title", title: "Titelverteidigung", short: "Erneut Meister gegen Lugano, dazu der Continental Cup.",
     text: "2001 verteidigen die Lions den Titel, wieder im Final gegen Lugano. Dazu kommen 2001 und 2002 zwei Siege im europäischen Continental Cup." },
-  { year: "2008", kind: "title", title: "Sechster Titel", short: "Meister gegen Genève-Servette.",
+  { year: "2008", img: "fans2008", cap: "ZSC-Fans im Hallenstadion, Dezember 2008", kind: "title", title: "Sechster Titel", short: "Meister gegen Genève-Servette.",
     text: "2008 gewinnen die ZSC Lions im Final gegen Genève-Servette ihren sechsten Meistertitel." },
-  { year: "2009", kind: "cup", title: "Champions League & Victoria Cup", short: "Erster Sieger der Champions Hockey League, dann Sieg gegen die Chicago Blackhawks.",
+  { year: "2009", img: "lineup2010", cap: "Die Lions im Hallenstadion (2010)", kind: "cup", title: "Champions League & Victoria Cup", short: "Erster Sieger der Champions Hockey League, dann Sieg gegen die Chicago Blackhawks.",
     text: "2009 gewinnen die ZSC Lions als erstes Team überhaupt die Champions Hockey League, im Final gegen Metallurg Magnitogorsk. Im September schlagen sie im Victoria Cup sogar das NHL-Team Chicago Blackhawks mit 2:1." },
   { year: "2012", kind: "title", title: "Das Wunder von Bern", short: "Meister in letzter Sekunde gegen den SC Bern.",
     text: "2012 drehen die Lions im Final gegen den SC Bern einen 1:3-Rückstand in der Serie. Im entscheidenden siebten Spiel in Bern fällt das Siegtor wenige Sekunden vor Schluss. Einer der berühmtesten Momente der Clubgeschichte." },
-  { year: "2014", kind: "title", title: "Achter Titel", short: "Meister gegen den EHC Kloten.",
+  { year: "2014", img: "zsc2014c", cap: "ZSC Lions gegen Genève-Servette, Oktober 2014", kind: "title", title: "Achter Titel", short: "Meister gegen den EHC Kloten.",
     text: "2014 holen die ZSC Lions im Zürcher Final gegen den EHC Kloten den achten Meistertitel." },
   { year: "2018", kind: "title", title: "Neunter Titel", short: "Meister gegen Lugano, nach einer schwierigen Qualifikation.",
     text: "2018 starten die Lions nur als Siebte in die Playoffs und werden trotzdem Meister, im Final gegen den HC Lugano." },
-  { year: "2022", kind: "arena", title: "Swiss Life Arena", short: "Neue eigene Heimat in Zürich-Altstetten.",
+  { year: "2022", img: "sla2022", cap: "Die Gegentribüne der Swiss Life Arena (2022)", kind: "arena", title: "Swiss Life Arena", short: "Neue eigene Heimat in Zürich-Altstetten.",
     text: "Im Oktober 2022 bezieht der ZSC die Swiss Life Arena in Zürich-Altstetten, das erste eigene Stadion der Clubgeschichte. Der Abschied aus dem Hallenstadion nach 72 Jahren ist emotional." },
-  { year: "2024", kind: "title", title: "Zehnter Titel", short: "Meister in Spiel 7 gegen Lausanne, der erste Titel in der neuen Arena.",
+  { year: "2024", img: "sla2026c", cap: "Bully in der Swiss Life Arena", kind: "title", title: "Zehnter Titel", short: "Meister in Spiel 7 gegen Lausanne, der erste Titel in der neuen Arena.",
     text: "2024 gewinnen die ZSC Lions den Final gegen Lausanne mit 4:3 Siegen und feiern Meistertitel Nummer zehn, den ersten in der Swiss Life Arena." },
-  { year: "2025", kind: "cup", title: "Doppel-Triumph", short: "Champions Hockey League und elfter Meistertitel.",
+  { year: "2025", img: "chl2024c", cap: "Champions-League-Viertelfinal in Berlin, Dezember 2024", kind: "cup", title: "Doppel-Triumph", short: "Champions Hockey League und elfter Meistertitel.",
     text: "Im Februar 2025 gewinnen die Lions zum zweiten Mal die Champions Hockey League, 2:1 im Final gegen Färjestad. Im April folgt die Titelverteidigung in der Meisterschaft, wieder gegen Lausanne: Meistertitel Nummer elf." },
-  { year: "2026", kind: "club", title: "Halbfinal", short: "Der Titel-Hattrick scheitert im Halbfinal an Davos.",
+  { year: "2026", img: "sla2026b", cap: "Swiss Life Arena, Januar 2026", kind: "club", title: "Halbfinal", short: "Der Titel-Hattrick scheitert im Halbfinal an Davos.",
     text: "2026 wollen die Lions als erstes Team seit Langem den dritten Titel in Serie holen. Im Halbfinal ist gegen den HC Davos aber Schluss." },
-  { year: "Heute", kind: "now", title: "Saison 2026/27", short: "Die aktuelle Saison: Tabelle, Spiele und Stats auf dieser Seite.",
+  { year: "Heute", img: "sla2026a", cap: "Das ZSC-Logo in der Swiss Life Arena", kind: "now", title: "Saison 2026/27", short: "Die aktuelle Saison: Tabelle, Spiele und Stats auf dieser Seite.",
     text: "Die Geschichte geht weiter. Wie es in der aktuellen Saison läuft, siehst du in der Tabelle, bei den Spielen und in den Stats.", link: ["#tabelle", "Zur Tabelle"] },
 ];
+let IMG_CREDITS = {};
+fetch("img/geschichte/credits.json").then((r) => r.json()).then((c) => (IMG_CREDITS = c)).catch(() => {});
+const imgSrc = (e) => (e.img ? `img/geschichte/${e.img}.jpg` : "");
+const creditLine = (e) => {
+  const c = IMG_CREDITS[e.img];
+  if (!c) return "";
+  return `Foto: ${esc(c.artist || "Unbekannt")} · <a href="${esc(c.page)}" target="_blank" rel="noopener">${esc(c.license)}, Wikimedia Commons</a>`;
+};
 const KIND_LABEL = { title: "Meistertitel", cup: "Internationaler Titel", arena: "Stadion", club: "Club", now: "Heute" };
 
 const TROPHY = `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.3A5 5 0 0 1 13 14.9V17h3v2H8v-2h3v-2.1A5 5 0 0 1 8.3 12H8a4 4 0 0 1-4-4V5h3V3Zm0 4H6v1a2 2 0 0 0 1.2 1.8A5 5 0 0 1 7 9V7Zm10 0v2c0 .3 0 .5-.1.8A2 2 0 0 0 18 8V7h-1ZM6 20h12v2H6v-2Z"/></svg>`;
@@ -823,10 +831,16 @@ function renderHistory() {
   // Vorschau beim Darüberfahren
   const showTip = (li) => {
     const e = HISTORY[+li.dataset.i];
-    tip.innerHTML = `<p class="kicker">${esc(KIND_LABEL[e.kind])} · ${esc(e.year)}</p><b>${esc(e.title)}</b><p>${esc(e.short)}</p><span class="road__more">Klick für die ganze Geschichte →</span>`;
+    tip.innerHTML = `${e.img ? `<img class="road__img" src="${imgSrc(e)}" alt="${esc(e.cap)}">` : ""}
+      <div class="road__tipbody"><p class="kicker">${esc(KIND_LABEL[e.kind])} · ${esc(e.year)}</p><b>${esc(e.title)}</b><p>${esc(e.text)}</p>
+      ${e.img ? `<small class="road__credit">${esc(e.cap)}. ${creditLine(e)}</small>` : ""}
+      <span class="road__more">Klick für die Detailseite →</span></div>`;
     tip.className = `road__tip tip--${e.kind} ${li.classList.contains("stop--r") ? "tip--l" : "tip--r"}`;
     tip.style.left = li.style.left; tip.style.top = li.style.top;
     tip.hidden = false;
+    // nicht über den Bildschirmrand hinaus
+    const r = tip.getBoundingClientRect(), shift = Math.max(0, 80 - r.top) - Math.max(0, r.bottom - innerHeight + 12);
+    tip.style.top = `${parseFloat(li.style.top) + shift}px`;
   };
   stops.addEventListener("pointerover", (ev) => { const li = ev.target.closest(".stop"); if (li && ev.pointerType === "mouse") showTip(li); });
   stops.addEventListener("pointerout", (ev) => { const li = ev.target.closest(".stop"); if (li && !li.contains(ev.relatedTarget)) tip.hidden = true; });
@@ -839,7 +853,8 @@ function showStation(i) {
   const e = HISTORY[i];
   if (!e) { location.hash = "#club"; return; }
   const prev = HISTORY[i - 1], next = HISTORY[i + 1];
-  $("#station-hero").className = `club-hero station-hero station--${e.kind}`;
+  $("#station-hero").className = `club-hero station-hero station--${e.kind} ${e.img ? "has-img" : ""}`;
+  $("#station-hero").style.backgroundImage = e.img ? `linear-gradient(90deg, rgba(14,15,18,.95) 0%, rgba(14,15,18,.75) 45%, rgba(14,15,18,.35) 100%), url(${imgSrc(e)})` : "";
   $("#station-hero").innerHTML = `
     <div class="wrap station-hero__in">
       ${isTrophy(e) ? `<span class="station-hero__cup">${trophyFor(e)}</span>` : ""}
@@ -851,6 +866,7 @@ function showStation(i) {
   $("#station-body").innerHTML = `
     <a class="gd-back" href="#club">Zum Zeitstrahl</a>
     <p class="station-text">${esc(e.text)}</p>
+    ${e.img ? `<figure class="station-fig"><img src="${imgSrc(e)}" alt="${esc(e.cap)}" loading="lazy"><figcaption>${esc(e.cap)}. ${creditLine(e)}</figcaption></figure>` : ""}
     ${e.link ? `<a class="tl__link" href="${e.link[0]}">${esc(e.link[1])} →</a>` : ""}
     <nav class="station-nav" aria-label="Weitere Stationen">
       ${prev ? `<a class="station-nav__card" href="#zsc-${i - 1}"><span>‹ Früher</span><b>${esc(prev.year)} · ${esc(prev.title)}</b></a>` : "<span></span>"}
