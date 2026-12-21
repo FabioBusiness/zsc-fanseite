@@ -120,8 +120,9 @@ function renderQuickStats(standings, players) {
   if (zsc) items.push(["Tabellenrang", `${zsc.rank}.`], ["Punkte", zsc.pts], ["Torverhältnis", `${zsc.gf}:${zsc.ga}`]);
   if (team.ppPct) items.push(["Powerplay", team.ppPct]);
   if (team.pkPct) items.push(["Boxplay", team.pkPct]);
-  $("#quick-stats").innerHTML = items.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")
-    + (top ? `<div class="kpi-top"><dt>Topskorer</dt><dd>${esc(top.pts)} Pkt.<span>#${esc(top.nr)} ${esc(top.name)}</span></dd></div>` : "");
+  const target = (k) => (["Tabellenrang", "Punkte", "Torverhältnis"].includes(k) ? "#tabelle" : "#stats");
+  $("#quick-stats").innerHTML = items.map(([k, v]) => `<a class="kpi-link" href="${target(k)}"><dl><dt>${esc(k)}</dt><dd>${esc(v)}</dd></dl></a>`).join("")
+    + (top ? `<a class="kpi-link kpi-top" href="#stats"><dl><dt>Topskorer</dt><dd>${esc(top.name.split(" ").slice(-1)[0])}<span>#${esc(top.nr)} · ${esc(top.pts)} Pkt.</span></dd></dl></a>` : "");
 }
 
 // ---------- Spiele ----------
