@@ -367,3 +367,11 @@ tr:last-child td { border-bottom: 0; }
 .news__src { font-size: 0.8rem; color: var(--muted); font-weight: 600; }
 .news li:first-child .news__src { color: #b4bcc8; }
 .news li:first-child .src--nl { background: #fff; color: #111; }
+
+/* Community */
+.community { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.ideas { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
+.ideas > p { margin: 0 0 18px; }
+.soon-note { display: flex; align-items: center; gap: 10px; color: var(--muted); margin: 0; }
+#cusdis_thread iframe { width: 100%; }
+@media (max-width: 960px) { .community { grid-template-columns: 1fr; } }

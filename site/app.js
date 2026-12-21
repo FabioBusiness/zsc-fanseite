@@ -404,6 +404,29 @@ function swap(el, html) {
   el.classList.add("is-swapping");
 }
 
+// ---------- Ideen-Box (Cusdis) ----------
+
+function setupIdeas() {
+  const box = $("#ideas-box");
+  const id = window.ZUERI1930?.cusdisAppId;
+  if (!id) {
+    box.innerHTML = `<p class="soon-note"><span class="badge">Kommt bald</span> Die Ideen-Box wird gerade eingerichtet.</p>`;
+    return;
+  }
+  box.innerHTML = `<div id="cusdis_thread" data-host="https://cusdis.com" data-app-id="${esc(id)}"
+    data-page-id="ideen-box" data-page-url="${esc(location.origin + location.pathname)}#community" data-page-title="Ideen-Box" data-theme="auto"></div>`;
+  window.CUSDIS_LOCALE = undefined;
+  const lang = document.createElement("script");
+  lang.src = "https://cusdis.com/js/widget/lang/de.js";
+  lang.onload = () => {
+    const w = document.createElement("script");
+    w.src = "https://cusdis.com/js/cusdis.es.js";
+    w.async = true;
+    document.body.appendChild(w);
+  };
+  document.body.appendChild(lang);
+}
+
 // ---------- Tabs ----------
 
 function setupTabs(selector, attr, onChange) {
@@ -438,6 +461,7 @@ async function main() {
     $("#gd-statistik").hidden = v !== "statistik";
     swap($(`#gd-${v}`), $(`#gd-${v}`).innerHTML);
   });
+  setupIdeas();
   if (location.hash.startsWith("#spiel-")) showGame(location.hash.slice(7));
 }
 
