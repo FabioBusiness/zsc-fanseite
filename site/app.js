@@ -753,7 +753,7 @@ function trophyFor(e) {
 function renderHistory() {
   const road = $("#road"), stops = $("#history-line"), tip = $("#road-tip");
   if (!road || !stops) return;
-  const svg = $("#road-svg"), head = $("#road-head"), spot = $("#spot-c");
+  const svg = $("#road-svg"), spot = $("#spot-c");
   const haze = $("#fog-haze"), glow = $("#fog-lit"), beam = $("#fog-core"), flow = $("#fog-flow"), hot = $("#fog-hot"), hotcore = $("#fog-hotcore");
   // Unregelmässige Ausschläge (-1 = ganz links, 1 = ganz rechts), damit die Welle natürlich wirkt
   const SWAY = [0.05, 0.62, -0.38, 0.18, -0.74, 0.46, -0.12, 0.8, -0.55, 0.3, -0.85, 0.08, 0.7, -0.42, 0.52, -0.68, 0.25, -0.3, 0.6, 0.0];
@@ -797,14 +797,15 @@ function renderHistory() {
   };
   // Wie weit der Strahl reicht: bis zur Bildschirmmitte
   const lenAtY = (y) => { let lo = 0, hi = len; for (let k = 0; k < 18; k++) { const m = (lo + hi) / 2; if (beam.getPointAtLength(m).y < y) lo = m; else hi = m; } return lo; };
+  // Die helle Linie reicht bis zum Mauszeiger (ohne Maus, z.B. auf dem Handy: bis zur Bildschirmmitte)
+  let cursorY = null;
   function onScroll() {
     if (!len || road.closest(".view").hidden) return;
     const r = road.getBoundingClientRect();
-    const y = Math.max(0, Math.min(r.height, innerHeight * 0.6 - r.top));
+    const target = cursorY != null ? cursorY : innerHeight * 0.6;
+    const y = Math.max(0, Math.min(r.height, target - r.top));
     const l = lenAtY(y);
     [glow, beam].forEach((p) => { p.style.strokeDashoffset = len - l; });
-    const pt = beam.getPointAtLength(l);
-    head.setAttribute("cx", pt.x); head.setAttribute("cy", pt.y); head.style.opacity = l > 2 ? 1 : 0;
     stops.querySelectorAll(".stop").forEach((li, i) => li.classList.toggle("is-lit", pts[i] && pts[i].y <= y + 4));
   }
   addEventListener("scroll", onScroll, { passive: true });
@@ -813,6 +814,7 @@ function renderHistory() {
     if (ev.pointerType !== "mouse") return;
     const r = road.getBoundingClientRect();
     spot.setAttribute("cx", ev.clientX - r.left); spot.setAttribute("cy", ev.clientY - r.top); spot.setAttribute("r", 260);
+    cursorY = ev.clientY; onScroll();
   });
   road.addEventListener("pointerleave", () => spot.setAttribute("r", 0));
   addEventListener("roadresize", layout);
