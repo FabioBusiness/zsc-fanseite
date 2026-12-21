@@ -120,8 +120,8 @@ function renderQuickStats(standings, players) {
   if (zsc) items.push(["Tabellenrang", `${zsc.rank}.`], ["Punkte", zsc.pts], ["Torverhältnis", `${zsc.gf}:${zsc.ga}`]);
   if (team.ppPct) items.push(["Powerplay", team.ppPct]);
   if (team.pkPct) items.push(["Boxplay", team.pkPct]);
-  if (top) items.push(["Topskorer", `${top.name.split(" ").slice(-1)[0]} · ${top.pts}`]);
-  $("#quick-stats").innerHTML = items.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("");
+  $("#quick-stats").innerHTML = items.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")
+    + (top ? `<div class="kpi-top"><dt>Topskorer</dt><dd>${esc(top.pts)} Pkt.<span>#${esc(top.nr)} ${esc(top.name)}</span></dd></div>` : "");
 }
 
 // ---------- Spiele ----------

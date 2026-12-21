@@ -404,3 +404,4 @@ tr:last-child td { border-bottom: 0; }
 .gd-video__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .gd-video__src { max-width: 720px; margin: 10px auto 0; font-size: 0.85rem; opacity: 0.85; text-align: center; }
 .gd-video__src a { color: inherit; }
+.kpi-top dd span { display: block; margin-top: 4px; font: 700 0.95rem/1.2 var(--body); letter-spacing: 0; }
