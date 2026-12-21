@@ -513,3 +513,22 @@ tr:last-child td { border-bottom: 0; }
 .station-fig img { display: block; width: 100%; max-height: 460px; object-fit: cover; border-radius: var(--radius); }
 .station-fig figcaption { margin-top: 8px; font-size: 0.8rem; color: #8a929d; }
 .station-fig figcaption a { color: inherit; }
+/* Einstieg Über den ZSC */
+.club-intro { padding: 80px 0 40px; text-align: center; overflow: hidden; }
+.club-intro__mark { position: absolute; left: 50%; top: 46%; translate: -50% -50%; font: 400 clamp(10rem, 32vw, 26rem)/1 var(--display); color: transparent; -webkit-text-stroke: 1px rgba(255, 255, 255, 0.07); letter-spacing: 0.04em; pointer-events: none; user-select: none; }
+.club-intro__in { position: relative; display: grid; justify-items: center; }
+.club-intro .kicker { letter-spacing: 0.12em; text-transform: uppercase; font-size: 0.78rem; }
+.club-intro h2 { max-width: 900px; font-size: clamp(2.6rem, 7vw, 5.4rem); line-height: 0.95; margin: 10px 0 18px; }
+.club-intro h2 span { background: linear-gradient(90deg, #4f9bff, #ff3b44); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.club-intro__lead { max-width: 620px; margin: 0 auto 30px; color: #c4cad3; font-size: 1.08rem; line-height: 1.6; }
+.club-intro__stats { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.club-intro__stats li { display: grid; gap: 2px; min-width: 130px; padding: 14px 18px; border-radius: var(--radius); background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.1); backdrop-filter: blur(6px); transition: transform 0.2s ease, border-color 0.2s ease; }
+.club-intro__stats li:hover { transform: translateY(-3px); border-color: rgba(79, 155, 255, 0.6); }
+.club-intro__stats b { font: 400 2.6rem/1 var(--display); color: #fff; }
+.club-intro__stats li:first-child b { color: var(--red); }
+.club-intro__stats li:not(:first-child) b { color: #e0b43a; }
+.club-intro__stats span { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: #aab2bd; }
+.club-intro__hint { margin: 34px 0 0; font-size: 0.85rem; color: #8a929d; }
+.club-intro__hint span { display: inline-block; animation: hintBob 1.6s ease-in-out infinite; }
+@keyframes hintBob { 50% { transform: translateY(4px); } }
+@media (max-width: 600px) { .club-intro { padding-top: 48px; } .club-intro__stats li { min-width: 0; flex: 1 1 40%; } }
