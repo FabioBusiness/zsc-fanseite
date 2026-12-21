@@ -734,34 +734,35 @@ const HISTORY = [
 const KIND_LABEL = { title: "Meistertitel", cup: "Internationaler Titel", arena: "Stadion", club: "Club", now: "Heute" };
 
 function renderHistory() {
-  const line = $("#history-line"), detail = $("#history-detail");
+  const line = $("#history-line");
   if (!line) return;
   line.innerHTML = HISTORY.map((e, i) => `
-    <li class="hist hist--${e.kind}">
-      <button type="button" class="hist__dot" data-i="${i}" aria-label="${esc(e.year)}: ${esc(e.title)}">
-        <span class="hist__year">${esc(e.year)}</span>
-        <span class="hist__tip" role="tooltip"><b>${esc(e.title)}</b>${esc(e.short)}</span>
-      </button>
+    <li class="tl__item tl--${e.kind}">
+      <span class="tl__year">${esc(e.year)}</span>
+      <span class="tl__dot" aria-hidden="true"></span>
+      <div class="tl__card">
+        <button type="button" class="tl__head" aria-expanded="false" aria-controls="tl-${i}">
+          <span class="tl__kind">${esc(KIND_LABEL[e.kind])}</span>
+          <strong class="tl__title">${esc(e.title)}</strong>
+          <span class="tl__short">${esc(e.short)}</span>
+        </button>
+        <div class="tl__more" id="tl-${i}"><div>
+          <p>${esc(e.text)}</p>
+          ${e.link ? `<a class="tl__link" href="${e.link[0]}">${esc(e.link[1])} →</a>` : ""}
+        </div></div>
+      </div>
     </li>`).join("");
-  const show = (i) => {
-    const e = HISTORY[i];
-    line.querySelectorAll(".hist__dot").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.i === i)));
-    detail.className = `history__detail hist--${e.kind}`;
-    detail.innerHTML = `
-      <p class="kicker">${esc(KIND_LABEL[e.kind])}</p>
-      <h3><span>${esc(e.year)}</span> ${esc(e.title)}</h3>
-      <p>${esc(e.text)}</p>
-      ${e.link ? `<a class="btn" href="${e.link[0]}">${esc(e.link[1])} →</a>` : ""}
-      <div class="history__nav">
-        <button type="button" data-step="-1" ${i === 0 ? "disabled" : ""}>‹ Früher</button>
-        <button type="button" data-step="1" ${i === HISTORY.length - 1 ? "disabled" : ""}>Später ›</button>
-      </div>`;
-    detail.querySelectorAll("[data-step]").forEach((b) => b.addEventListener("click", () => show(i + +b.dataset.step)));
-    detail.classList.remove("is-in"); void detail.offsetWidth; detail.classList.add("is-in");
-    line.querySelector(`[data-i="${i}"]`)?.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
-  };
-  line.addEventListener("click", (ev) => { const b = ev.target.closest(".hist__dot"); if (b) show(+b.dataset.i); });
-  show(0);
+  line.addEventListener("click", (ev) => {
+    const b = ev.target.closest(".tl__head"); if (!b) return;
+    const open = b.getAttribute("aria-expanded") !== "true";
+    b.setAttribute("aria-expanded", String(open));
+    b.closest(".tl__item").classList.toggle("is-open", open);
+  });
+  // Stationen erscheinen beim Scrollen
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver((ents) => ents.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("is-seen"); io.unobserve(en.target); } }), { rootMargin: "0px 0px -8% 0px" });
+    line.querySelectorAll(".tl__item").forEach((li) => { li.classList.add("tl--reveal"); io.observe(li); });
+  }
 }
 
 async function main() {
