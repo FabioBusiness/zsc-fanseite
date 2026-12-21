@@ -1,4 +1,4 @@
-# Löwenbau · Inoffizielle ZSC-Lions-Fanseite
+# Züri 1930 · Inoffizielle ZSC-Lions-Fanseite
 
 Tabelle, Resultate, Spielerstatistik und News der ZSC Lions auf einer Seite.
 

@@ -3,46 +3,92 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Löwenbau · Inoffizielle ZSC-Lions-Fanseite</title>
+  <title>Züri 1930 · Inoffizielle ZSC-Lions-Fanseite</title>
   <meta name="description" content="Tabelle, Resultate, Spielerstatistiken und News der ZSC Lions auf einen Blick. Inoffizielle Fanseite.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="topbar">
     <div class="wrap topbar__inner">
-      <a class="brand" href="#top" aria-label="Zur Startseite">
+      <a class="brand" href="#start" aria-label="Zur Startseite">
         <span class="brand__mark" aria-hidden="true">Z</span>
-        <span class="brand__name">Löwenbau</span>
+        <span class="brand__name">Züri 1930</span>
       </a>
       <nav class="nav" aria-label="Hauptnavigation">
-        <a href="#spiele">Spiele</a>
-        <a href="#tabelle">Tabelle</a>
-        <a href="#stats">Stats</a>
-        <a href="#news">News</a>
-        <a href="#community">Community</a>
+        <a href="#start" data-nav="start">Übersicht</a>
+        <a href="#spiele" data-nav="spiele">Spiele</a>
+        <a href="#tabelle" data-nav="tabelle">Tabelle</a>
+        <a href="#stats" data-nav="stats">Stats</a>
+        <a href="#news" data-nav="news">News</a>
+        <a href="#community" data-nav="community">Community</a>
       </nav>
     </div>
   </header>
 
   <main id="top">
+    <div class="view" data-view="start">
     <section class="hero">
-      <div class="wrap hero__grid">
-        <div class="hero__card" id="next-game">
-          <p class="eyebrow">Nächstes Spiel</p>
-          <div class="skeleton">Lade Daten…</div>
+      <svg class="hero__rink" viewBox="0 0 600 300" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+        <rect x="6" y="6" width="588" height="288" rx="90" fill="none" stroke="currentColor" stroke-width="3"/>
+        <line x1="300" y1="6" x2="300" y2="294" stroke="#e30613" stroke-width="6"/>
+        <line x1="200" y1="6" x2="200" y2="294" stroke="currentColor" stroke-width="7" opacity=".55"/>
+        <line x1="400" y1="6" x2="400" y2="294" stroke="currentColor" stroke-width="7" opacity=".55"/>
+        <line x1="50" y1="14" x2="50" y2="286" stroke="#e30613" stroke-width="2"/>
+        <line x1="550" y1="14" x2="550" y2="286" stroke="#e30613" stroke-width="2"/>
+        <circle cx="300" cy="150" r="45" fill="none" stroke="currentColor" stroke-width="2.5"/>
+        <circle cx="300" cy="150" r="4" fill="currentColor"/>
+        <g fill="none" stroke="#e30613" stroke-width="2.5">
+          <circle cx="120" cy="80" r="40"/><circle cx="120" cy="220" r="40"/>
+          <circle cx="480" cy="80" r="40"/><circle cx="480" cy="220" r="40"/>
+        </g>
+        <g fill="#e30613"><circle cx="120" cy="80" r="4"/><circle cx="120" cy="220" r="4"/><circle cx="480" cy="80" r="4"/><circle cx="480" cy="220" r="4"/>
+          <circle cx="240" cy="80" r="4"/><circle cx="240" cy="220" r="4"/><circle cx="360" cy="80" r="4"/><circle cx="360" cy="220" r="4"/></g>
+        <path d="M50 130 a22 22 0 0 1 0 40" fill="none" stroke="currentColor" stroke-width="2.5"/>
+        <path d="M550 130 a22 22 0 0 0 0 40" fill="none" stroke="currentColor" stroke-width="2.5"/>
+      </svg>
+      <div class="wrap hero__inner">
+        <div class="hero__main" id="next-game">
+          <p class="kicker">Nächstes Spiel</p>
+          <p class="hero__loading">Lade Daten…</p>
         </div>
-        <div class="hero__card" id="last-game">
-          <p class="eyebrow">Letztes Resultat</p>
-          <div class="skeleton">Lade Daten…</div>
+        <div class="hero__side">
+          <div class="card card--glass" id="last-game">
+            <p class="kicker">Letztes Resultat</p>
+          </div>
+          <div class="form" id="form" aria-label="Form der letzten Spiele"></div>
         </div>
-        <div class="hero__card hero__card--stats" id="quick-stats">
-          <p class="eyebrow">Saison <span data-season></span></p>
-          <div class="skeleton">Lade Daten…</div>
-        </div>
+      </div>
+      <div class="kpi-band">
+        <dl class="wrap kpis" id="quick-stats"></dl>
       </div>
     </section>
 
-    <section class="section" id="spiele">
+    <section class="section overview">
+      <div class="wrap overview__grid">
+        <article class="tile tile--games">
+          <header class="tile__head"><h3>Letzte Spiele</h3><a href="#spiele">Alle Spiele</a></header>
+          <ol class="games games--compact" id="ov-games"></ol>
+        </article>
+        <article class="tile tile--table">
+          <header class="tile__head"><h3>Tabelle</h3><a href="#tabelle">Ganze Tabelle</a></header>
+          <ol class="mini-table" id="ov-table"></ol>
+        </article>
+        <article class="tile tile--scorers">
+          <header class="tile__head"><h3>Topskorer</h3><a href="#stats">Alle Stats</a></header>
+          <ol class="scorers" id="ov-scorers"></ol>
+        </article>
+        <article class="tile tile--news">
+          <header class="tile__head"><h3>Neuste News</h3><a href="#news">Alle News</a></header>
+          <ul class="ov-news" id="ov-news"></ul>
+        </article>
+      </div>
+    </section>
+    </div>
+
+    <section class="section view" data-view="spiele">
       <div class="wrap">
         <div class="section__head">
           <h2>Spiele</h2>
@@ -56,7 +102,7 @@
       </div>
     </section>
 
-    <section class="section section--alt" id="tabelle">
+    <section class="section view" data-view="tabelle">
       <div class="wrap">
         <div class="section__head">
           <h2>Tabelle National League</h2>
@@ -77,7 +123,7 @@
       </div>
     </section>
 
-    <section class="section" id="stats">
+    <section class="section view" data-view="stats">
       <div class="wrap">
         <div class="section__head">
           <h2>Spielerstatistik</h2>
@@ -105,7 +151,7 @@
       </div>
     </section>
 
-    <section class="section section--alt" id="news">
+    <section class="section view" data-view="news">
       <div class="wrap">
         <div class="section__head">
           <h2>News</h2>
@@ -115,7 +161,7 @@
       </div>
     </section>
 
-    <section class="section" id="community">
+    <section class="section view" data-view="community">
       <div class="wrap">
         <div class="section__head">
           <h2>Community</h2>
@@ -128,7 +174,7 @@
           </div>
           <div class="soon">
             <h3>Fan-Wall</h3>
-            <p>Poste deine Bilder auf Instagram mit dem Hashtag <strong>#löwenbaufans</strong>. Sie erscheinen bald hier.</p>
+            <p>Poste deine Bilder auf Instagram mit dem Hashtag <strong>#zueri1930</strong>. Sie erscheinen bald hier.</p>
             <span class="badge">Kommt bald</span>
           </div>
         </div>

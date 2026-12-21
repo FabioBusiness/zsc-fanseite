@@ -37,38 +37,45 @@ function suffix(game) {
 function renderHero(games) {
   const nl = games.filter((g) => g.league === "NL");
   const next = nl.find((g) => !g.played);
-  const last = [...nl].reverse().find((g) => g.played);
+  const played = nl.filter((g) => g.played);
+  const last = played[played.length - 1];
 
   const nextEl = $("#next-game");
   if (next) {
     const d = parseDate(next.date);
     const home = next.home === TEAM;
     nextEl.innerHTML = `
-      <p class="eyebrow">Nächstes Spiel · ${home ? "Heim" : "Auswärts"}</p>
-      <div class="matchup">
-        <span class="team ${home ? "team--zsc" : ""}">${esc(next.home)}</span>
-        <span class="vs">vs</span>
-        <span class="team ${!home ? "team--zsc" : ""}">${esc(next.guest)}</span>
-      </div>
-      <p class="when">${esc(longFmt.format(d))}, ${esc(next.time)} Uhr</p>
-      <p class="countdown" data-countdown="${esc(next.date)}"></p>`;
+      <p class="kicker">Nächstes Spiel · ${home ? "Heimspiel" : "Auswärts"}</p>
+      <h1 class="matchup">
+        <span class="${home ? "is-zsc" : ""}">${esc(next.home)}</span>
+        <span class="matchup__vs">gegen</span>
+        <span class="${!home ? "is-zsc" : ""}">${esc(next.guest)}</span>
+      </h1>
+      <p class="when">${esc(longFmt.format(d))} · ${esc(next.time)} Uhr${home ? " · Swiss Life Arena" : ""}</p>
+      <div class="countdown" data-countdown="${esc(next.date)}"></div>`;
     tickCountdown();
   } else {
-    nextEl.innerHTML = `<p class="eyebrow">Nächstes Spiel</p><p class="when">Zurzeit kein Spiel geplant.</p>`;
+    nextEl.innerHTML = `<p class="kicker">Nächstes Spiel</p><h1 class="matchup">Spielpause</h1><p class="when">Zurzeit ist kein Spiel geplant.</p>`;
   }
 
-  const lastEl = $("#last-game");
   if (last) {
     const r = resultFor(last);
-    lastEl.innerHTML = `
-      <p class="eyebrow">Letztes Resultat · <span class="pill pill--${r}">${r === "win" ? "Sieg" : "Niederlage"}</span></p>
+    $("#last-game").innerHTML = `
+      <p class="kicker">Letztes Resultat <span class="pill pill--${r}">${r === "win" ? "Sieg" : "Niederlage"}</span></p>
       <div class="scoreline">
-        <span class="team ${last.home === TEAM ? "team--zsc" : ""}">${esc(last.home)}</span>
-        <span class="score">${last.homeScore}:${last.guestScore}<small>${suffix(last)}</small></span>
-        <span class="team ${last.guest === TEAM ? "team--zsc" : ""}">${esc(last.guest)}</span>
+        <span class="${last.home === TEAM ? "is-zsc" : ""}">${esc(last.home)}</span>
+        <strong>${last.homeScore}:${last.guestScore}<small>${suffix(last)}</small></strong>
+        <span class="${last.guest === TEAM ? "is-zsc" : ""}">${esc(last.guest)}</span>
       </div>
-      <p class="when">${esc(longFmt.format(parseDate(last.date)))} · Drittel ${esc(last.periods.replace(/ \/ n\.[VP]/, ""))}</p>`;
+      <p class="periods">${esc(longFmt.format(parseDate(last.date)))} · ${esc(last.periods.replace(/ \/ n\.[VP]/, ""))}</p>`;
   }
+
+  const recent = played.slice(-5);
+  $("#form").innerHTML = `<span class="form__label">Form</span>` + recent.map((g) => {
+    const r = resultFor(g);
+    const opp = g.home === TEAM ? g.guest : g.home;
+    return `<span class="form__dot form__dot--${r}" title="${esc(opp)} ${g.homeScore}:${g.guestScore}">${r === "win" ? "S" : "N"}</span>`;
+  }).join("");
 }
 
 function tickCountdown() {
@@ -77,9 +84,9 @@ function tickCountdown() {
   const target = new Date(el.dataset.countdown);
   const update = () => {
     const ms = target - new Date();
-    if (ms <= 0) { el.textContent = "Das Spiel läuft oder ist vorbei."; return; }
-    const d = Math.floor(ms / 864e5), h = Math.floor((ms % 864e5) / 36e5), m = Math.floor((ms % 36e5) / 6e4);
-    el.textContent = `Noch ${d > 0 ? d + " T " : ""}${h} Std ${m} Min`;
+    if (ms <= 0) { el.innerHTML = `<span class="cd cd--live">Das Spiel läuft oder ist vorbei</span>`; return; }
+    const parts = [[Math.floor(ms / 864e5), "Tage"], [Math.floor((ms % 864e5) / 36e5), "Std"], [Math.floor((ms % 36e5) / 6e4), "Min"]];
+    el.innerHTML = parts.map(([v, l]) => `<span class="cd"><b>${v}</b>${l}</span>`).join("");
   };
   update();
   setInterval(update, 30000);
@@ -87,19 +94,15 @@ function tickCountdown() {
 
 function renderQuickStats(standings, players) {
   const zsc = standings.find((t) => t.team === TEAM);
-  const el = $("#quick-stats");
   document.querySelectorAll("[data-season]").forEach((s) => (s.textContent = players?.season || ""));
   const team = players?.team || {};
   const top = players?.skaters?.[0];
-  el.innerHTML = `
-    <p class="eyebrow">Saison ${esc(players?.season || "")}</p>
-    <dl class="kpis">
-      ${zsc ? `<div><dt>Rang</dt><dd>${zsc.rank}.</dd></div><div><dt>Punkte</dt><dd>${zsc.pts}</dd></div>
-      <div><dt>Tore</dt><dd>${zsc.gf}:${zsc.ga}</dd></div>` : ""}
-      ${team.ppPct ? `<div><dt>Powerplay</dt><dd>${esc(team.ppPct)}</dd></div>` : ""}
-      ${team.pkPct ? `<div><dt>Boxplay</dt><dd>${esc(team.pkPct)}</dd></div>` : ""}
-      ${top ? `<div><dt>Topskorer</dt><dd class="small">${esc(top.name)} · ${top.pts}</dd></div>` : ""}
-    </dl>`;
+  const items = [];
+  if (zsc) items.push(["Tabellenrang", `${zsc.rank}.`], ["Punkte", zsc.pts], ["Torverhältnis", `${zsc.gf}:${zsc.ga}`]);
+  if (team.ppPct) items.push(["Powerplay", team.ppPct]);
+  if (team.pkPct) items.push(["Boxplay", team.pkPct]);
+  if (top) items.push(["Topskorer", `${top.name.split(" ").slice(-1)[0]} · ${top.pts}`]);
+  $("#quick-stats").innerHTML = items.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("");
 }
 
 // ---------- Spiele ----------
@@ -111,17 +114,18 @@ function renderGames() {
   else if (state.gamesView === "upcoming") list = nl.filter((g) => !g.played).slice(0, 6);
   else list = nl;
 
-  $("#games-list").innerHTML = list.map((g) => {
-    const r = resultFor(g);
-    const d = parseDate(g.date);
-    return `<li class="game ${r ? "game--" + r : ""}">
-      <span class="game__date">${esc(dateFmt.format(d))}<br><small>${esc(g.time)}</small></span>
-      <span class="game__team game__team--home ${g.home === TEAM ? "is-zsc" : ""}">${esc(g.home)}</span>
-      <span class="game__score">${g.played ? `${g.homeScore}:${g.guestScore}<small>${suffix(g)}</small>` : "–:–"}</span>
-      <span class="game__team ${g.guest === TEAM ? "is-zsc" : ""}">${esc(g.guest)}</span>
-      <span class="game__flag">${r === "win" ? "S" : r === "loss" ? "N" : ""}</span>
-    </li>`;
-  }).join("") || `<li class="empty">Keine Spiele gefunden.</li>`;
+  $("#games-list").innerHTML = list.map(gameRow).join("") || `<li class="empty">Keine Spiele gefunden.</li>`;
+}
+
+function gameRow(g) {
+  const r = resultFor(g);
+  const d = parseDate(g.date);
+  return `<li class="game ${r ? "game--" + r : ""}">
+    <span class="game__date">${esc(dateFmt.format(d))}<br><small>${esc(g.time)}</small></span>
+    <span class="game__team game__team--home ${g.home === TEAM ? "is-zsc" : ""}">${esc(g.home)}</span>
+    <span class="game__score">${g.played ? `${g.homeScore}:${g.guestScore}<small>${suffix(g)}</small>` : "–:–"}</span>
+    <span class="game__team ${g.guest === TEAM ? "is-zsc" : ""}">${esc(g.guest)}</span>
+  </li>`;
 }
 
 // ---------- Tabelle ----------
@@ -181,6 +185,45 @@ function renderNews(items) {
     </a></li>`).join("");
 }
 
+// ---------- Übersicht ----------
+
+function renderOverview(standings, games, players, news) {
+  if (games) {
+    const played = games.filter((g) => g.league === "NL" && g.played).slice(-4).reverse();
+    $("#ov-games").innerHTML = played.map(gameRow).join("");
+  }
+  if (standings) {
+    const zsc = standings.find((t) => t.team === TEAM);
+    const rows = standings.slice(0, 6);
+    if (zsc && zsc.rank > 6) rows.push(zsc);
+    $("#ov-table").innerHTML = rows.map((t) => `
+      <li class="${t.team === TEAM ? "is-zsc" : ""}"><span class="mt__rank">${t.rank}</span>
+      <span class="mt__team">${esc(t.team)}</span><span class="mt__gp">${t.gp} Sp.</span><span class="mt__pts">${t.pts}</span></li>`).join("");
+  }
+  if (players) {
+    $("#ov-scorers").innerHTML = players.skaters.slice(0, 5).map((p, i) => `
+      <li><span class="sc__rank">${i + 1}</span><span class="sc__name">${esc(p.name)}<small>${p.g} Tore · ${p.a} Assists</small></span><span class="sc__pts">${p.pts}</span></li>`).join("");
+  }
+  if (news) {
+    const fmt = new Intl.DateTimeFormat("de-CH", { day: "numeric", month: "short" });
+    $("#ov-news").innerHTML = news.slice(0, 4).map((n) => `
+      <li><a href="${esc(n.url)}" target="_blank" rel="noopener"><span class="news__meta">${esc(fmt.format(new Date(n.date)))} · ${esc(n.category)}</span>
+      <span class="ov-news__title">${esc(n.title)}</span></a></li>`).join("");
+  }
+}
+
+// ---------- Unterseiten (Navigation über #name) ----------
+
+const VIEWS = ["start", "spiele", "tabelle", "stats", "news", "community"];
+
+function showView() {
+  const id = location.hash.slice(1);
+  const view = VIEWS.includes(id) ? id : "start";
+  document.querySelectorAll(".view").forEach((v) => (v.hidden = v.dataset.view !== view));
+  document.querySelectorAll("[data-nav]").forEach((a) => a.setAttribute("aria-current", a.dataset.nav === view ? "page" : "false"));
+  window.scrollTo(0, 0);
+}
+
 // ---------- Tabs ----------
 
 function setupTabs(selector, attr, onChange) {
@@ -192,6 +235,8 @@ function setupTabs(selector, attr, onChange) {
 }
 
 async function main() {
+  showView();
+  addEventListener("hashchange", showView);
   const [standings, games, players, news, meta] = await Promise.all(
     ["standings", "games", "players", "news", "meta"].map((n) => load(n).catch(() => null))
   );
@@ -200,6 +245,7 @@ async function main() {
   if (standings || players) renderQuickStats(standings || [], players);
   if (players) { state.players = players; renderSkaters(); renderGoalies(players.goalies); }
   if (news) renderNews(news);
+  renderOverview(standings, games, players, news);
   if (meta?.updated) $("#updated").textContent = new Date(meta.updated).toLocaleString("de-CH", { dateStyle: "medium", timeStyle: "short" });
 
   setupTabs("[data-games]", "games", (v) => { state.gamesView = v; renderGames(); });
