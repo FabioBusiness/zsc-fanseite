@@ -336,3 +336,16 @@ tr:last-child td { border-bottom: 0; }
   .gd-team { flex-direction: column-reverse; gap: 8px; text-align: center; }
   .gd-team:last-child { flex-direction: column; }
 }
+
+/* Teamkopf über dem Spielverlauf grösser, Ereignisse kompakter */
+.gd-legend { padding: 14px 18px; margin: 0 0 12px; background: var(--navy); color: #fff; border-radius: var(--radius); }
+.gd-legend .gd-side { font: 400 clamp(1.2rem, 2.6vw, 1.8rem)/1.1 var(--display); text-transform: uppercase; gap: 14px; }
+.gd-legend .logo { width: clamp(36px, 5vw, 52px); height: clamp(36px, 5vw, 52px); background: #fff; border-radius: 50%; padding: 4px; }
+.gd-legend .gd-side:not(.is-zsc) { color: #cfd4dc; }
+.timeline { gap: 5px; }
+.ev__card { padding: 6px 12px; gap: 10px; border-radius: 10px; font-size: 0.88rem; }
+.ev__who small { font-size: 0.75rem; }
+.ev__score { font-size: 1.3rem; }
+.ev__icon { font-size: 0.65rem; padding: 2px 7px; }
+.ev__time { font-size: 0.8rem; }
+.gd-period { margin: 20px 0 8px; font-size: 1.1rem; }
