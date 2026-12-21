@@ -92,11 +92,10 @@
  },
  "fusion1997": {
   "file": "fusion1997.jpg",
-  "title": "GC Zürich Logo.svg / RZ ZSC Logo RGB.png",
-  "page": "https://commons.wikimedia.org/wiki/File:RZ_ZSC_Logo_RGB.png",
-  "license": "gemeinfrei / CC BY-SA 3.0 de",
-  "artist": "Grasshopper Club Zürich, ZSC Lions",
+  "page": "https://www.zsclions.ch/club/geschichte/logos/",
+  "license": "zsclions.ch, GC-Logo gemeinfrei",
+  "artist": "ZSC Lions, GC",
   "label": "Logos",
-  "page2": "https://commons.wikimedia.org/wiki/File:GC_Z%C3%BCrich_Logo.svg"
+  "noCommons": true
  }
 }

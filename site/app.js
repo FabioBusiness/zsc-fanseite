@@ -741,7 +741,7 @@ const imgSrc = (e) => (e.img ? `img/geschichte/${e.img}.jpg` : "");
 const creditLine = (e) => {
   const c = IMG_CREDITS[e.img];
   if (!c) return "";
-  return `${esc(c.label || "Foto")}: ${esc(c.artist || "Unbekannt")} · <a href="${esc(c.page)}" target="_blank" rel="noopener">${esc(c.license)}, Wikimedia Commons</a>`;
+  return `${esc(c.label || "Foto")}: ${esc(c.artist || "Unbekannt")} · <a href="${esc(c.page)}" target="_blank" rel="noopener">${esc(c.license)}${c.noCommons ? "" : ", Wikimedia Commons"}</a>`;
 };
 const KIND_LABEL = { title: "Meistertitel", cup: "Internationaler Titel", arena: "Stadion", club: "Club", now: "Heute" };
 
@@ -808,34 +808,41 @@ function renderHistory() {
   const eras = document.createElement("div");
   eras.className = "road__eras"; eras.setAttribute("aria-hidden", "true");
   road.prepend(eras);
-  const eraMark = (e) => (+e.year < 1997)
-    ? `<span class="era era--old"><b>ZSC</b><small>Zürcher Schlittschuh-Club</small></span>`
-    : `<img class="era era--logo" src="img/era/zsc-lions.png" alt="">`;
+  // Logos aus der Club-Geschichte (Quelle: zsclions.ch/club/geschichte/logos), jeweils ab dem genannten Jahr
+  const ERAS = [1930, 1946, 1964, 1980, 1998, 2021];
   function placeEras(w, narrow) {
     eras.innerHTML = "";
     if (narrow) return;
     const SIZE = 240, LABEL = 240;
+    const yr = HISTORY.map((e) => (e.year === "Heute" ? new Date().getFullYear() : +e.year));
     let lastY = -1e9;
-    HISTORY.forEach((e, i) => {
-      if (i === 0 || pts[i].y - lastY < 3 * GAP) return;
-      const near = [i - 1, i, i + 1].filter((k) => pts[k]);
+    ERAS.forEach((era) => {
+      // Position auf dem Zeitstrahl, an der die Ära beginnt (zwischen zwei Stationen interpoliert)
+      let k = yr.findIndex((y) => y >= era);
+      if (k < 0) return;
+      let y = pts[k].y;
+      if (k > 0 && yr[k] > era) y = pts[k - 1].y + (era - yr[k - 1]) / (yr[k] - yr[k - 1]) * (pts[k].y - pts[k - 1].y);
+      y = Math.max(y, lastY + SIZE + 60);
+      // Freie Seite neben der Linie suchen (Stationen in der Nähe samt Beschriftung meiden)
       let lo = Infinity, hi = -Infinity;
-      near.forEach((k) => {
-        const left = pts[k].x < w / 2 - 10;
-        lo = Math.min(lo, pts[k].x - (left ? LABEL : 40));
-        hi = Math.max(hi, pts[k].x + (left ? 40 : LABEL));
+      pts.forEach((p, n) => {
+        if (Math.abs(p.y - y) > GAP * 1.2) return;
+        const left = p.x < w / 2 - 10;
+        lo = Math.min(lo, p.x - (left ? LABEL : 40));
+        hi = Math.max(hi, p.x + (left ? 40 : LABEL));
       });
-      // Die Logos dürfen auch in den Seitenrand neben dem Zeitstrahl ragen
+      if (lo === Infinity) { lo = w / 2; hi = w / 2; }
       const m = Math.max(0, (document.documentElement.clientWidth - w) / 2);
       const freeL = lo + m, freeR = w + m - hi;
       if (Math.max(freeL, freeR) < SIZE) return;
-      const x = freeL > freeR ? lo - freeL / 2 : hi + freeR / 2;
+      const x = Math.max(-m + SIZE / 2 + 10, Math.min(w + m - SIZE / 2 - 10, freeL > freeR ? lo - freeL / 2 : hi + freeR / 2));
       const el = document.createElement("div");
-      el.className = "road__era";
-      el.style.left = x + "px"; el.style.top = pts[i].y + "px";
-      el.innerHTML = eraMark(e);
+      // Logo dreht sich in 3D Richtung Zeitstrahl
+      el.className = `road__era ${freeL > freeR ? "road__era--l" : "road__era--r"}`;
+      el.style.left = x + "px"; el.style.top = y + "px";
+      el.innerHTML = `<img class="era era--logo" src="img/era/zsc-${era}.png" alt=""><small class="era__year">Logo ab ${era}</small>`;
       eras.append(el);
-      lastY = pts[i].y;
+      lastY = y;
     });
   }
   // Wie weit der Strahl reicht: bis zur Bildschirmmitte
