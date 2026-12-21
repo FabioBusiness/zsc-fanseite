@@ -554,3 +554,10 @@ tr:last-child td { border-bottom: 0; }
 .road__era--r .era--logo { transform: rotateY(-42deg) rotateX(14deg) rotateZ(6deg); transform-origin: 70% 50%; filter: drop-shadow(-10px 6px 0 rgba(255, 255, 255, 0.25)); }
 .road__era--l .era__year { transform: rotateY(42deg); }
 .road__era--r .era__year { transform: rotateY(-42deg); }
+
+/* Ära-Logos: Leuchten bei Mausnähe */
+.road__era { --g: 0; }
+.road__era .era--logo { opacity: calc(0.11 + var(--g) * 0.4); transition: transform 0.6s ease, opacity 0.25s ease, filter 0.25s ease; }
+.road__era--l .era--logo { filter: drop-shadow(10px 6px 0 rgba(255, 255, 255, 0.25)) drop-shadow(0 0 calc(var(--g) * 22px) rgba(130, 160, 255, calc(var(--g) * 0.9))); }
+.road__era--r .era--logo { filter: drop-shadow(-10px 6px 0 rgba(255, 255, 255, 0.25)) drop-shadow(0 0 calc(var(--g) * 22px) rgba(130, 160, 255, calc(var(--g) * 0.9))); }
+.road__era .era__year { color: rgba(255, 255, 255, calc(0.18 + var(--g) * 0.4)); }

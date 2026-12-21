@@ -867,6 +867,15 @@ function renderHistory() {
     cursorY = ev.clientY; onScroll();
   });
   road.addEventListener("pointerleave", () => spot.setAttribute("r", 0));
+  // Ära-Logos leuchten auf, wenn die Maus in der Nähe ist (wie der Lichtstrahl)
+  addEventListener("pointermove", (ev) => {
+    if (ev.pointerType !== "mouse" || road.closest(".view").hidden) return;
+    eras.querySelectorAll(".road__era").forEach((el) => {
+      const r = el.getBoundingClientRect();
+      const d = Math.hypot(ev.clientX - (r.left + r.width / 2), ev.clientY - (r.top + r.height / 2));
+      el.style.setProperty("--g", Math.max(0, 1 - d / 260).toFixed(3));
+    });
+  }, { passive: true });
   addEventListener("roadresize", layout);
   new ResizeObserver(layout).observe(road);
   layout();
