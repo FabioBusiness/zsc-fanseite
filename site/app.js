@@ -475,101 +475,207 @@ function setupTabs(selector, attr, onChange) {
 }
 
 
-// ---------- Eis-Spiel: Puck auf dem Feld, Maus ist der Schläger ----------
+// ---------- Eis-Spiel: Puck auf dem Feld, Maus ist der Schläger, Tore links und rechts ----------
 function setupIce() {
-  const hero = $(".hero"), cv = $("#hero-ice");
-  if (!hero || !cv || !matchMedia("(hover: hover) and (pointer: fine)").matches || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const hero = $(".hero"), cv = $("#hero-ice"), rinkSvg = $(".hero__rink");
+  if (!hero || !cv || !rinkSvg || !matchMedia("(hover: hover) and (pointer: fine)").matches || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  hero.classList.add("hero--game");
   const ctx = cv.getContext("2d");
-  const R = 13, STICK = 16, FRICTION = 0.985, MAX = 28;
-  let w = 0, h = 0, raf = 0, inside = false, placed = false;
-  const stick = { x: -99, y: -99, px: -99, py: -99, vx: 0, vy: 0 };
-  const puck = { x: 0, y: 0, vx: 0, vy: 0 }, trail = [];
+  const R = 12, STICK = 14, FRICTION = 0.986, MAX = 26;
+  // Masse im SVG-Spielfeld (viewBox 600 x 300)
+  const V = { x0: 6, y0: 6, x1: 594, y1: 294, r: 90, goalL: 50, goalR: 550, mouth: 22, depth: 16 };
+  let w = 0, h = 0, raf = 0, inside = false, S = 1, L = 0, T = 0;
+  const stick = { x: 0, y: 0, px: 0, py: 0, vx: 0, vy: 0 };
+  const puck = { x: 0, y: 0, vx: 0, vy: 0, z: 0, vz: 0, live: false }, trail = [];
+  let celebrate = null, resetTimer = 0;
+  const X = (vx) => L + vx * S, Y = (vy) => T + vy * S;
+
   const size = () => {
     const dpr = Math.min(devicePixelRatio || 1, 2);
+    const ow = w, oh = h;
     w = hero.clientWidth; h = hero.clientHeight;
     cv.width = w * dpr; cv.height = h * dpr;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    if (!placed) { puck.x = w * 0.62; puck.y = h * 0.82; placed = true; }
-    puck.x = Math.min(Math.max(puck.x, R + 16), w - R - 16);
-    puck.y = Math.min(Math.max(puck.y, R + 4), h - R - 4);
+    // Puck und Spur in Spielfeld-Einheiten merken, damit sie bei neuer Grösse am gleichen Ort bleiben
+    const toV = (o) => ({ x: (o.x - L) / S, y: (o.y - T) / S });
+    const pv = toV(puck), tv = trail.map(toV);
+    const W = Math.max(300, Math.min(w - 60, (h - 30) * 2));
+    rinkSvg.style.width = W + "px";
+    S = W / 600; L = (w - W) / 2; T = (h - W / 2) / 2;
+    if (!ow) drop();
+    else if (ow !== w || oh !== h) {
+      puck.x = X(pv.x); puck.y = Y(pv.y);
+      trail.forEach((t, i) => { t.x = X(tv[i].x); t.y = Y(tv[i].y); });
+      keepIn(puck, R);
+    }
     draw();
   };
+  function drop() {
+    puck.x = X(300); puck.y = Y(150); puck.vx = puck.vy = 0;
+    puck.z = 140; puck.vz = 0; puck.live = false; trail.length = 0;
+    start();
+  }
+  // Hält einen Kreis innerhalb der Bande (abgerundetes Rechteck); gibt die Normale zurück, falls er anstösst
+  function keepIn(o, rad) {
+    const x0 = X(V.x0) + rad, x1 = X(V.x1) - rad, y0 = Y(V.y0) + rad, y1 = Y(V.y1) - rad;
+    const cr = Math.max(V.r * S - rad, 0);
+    const cx = Math.min(Math.max(o.x, x0 + cr), x1 - cr), cy = Math.min(Math.max(o.y, y0 + cr), y1 - cr);
+    const inCorner = (o.x < x0 + cr || o.x > x1 - cr) && (o.y < y0 + cr || o.y > y1 - cr);
+    if (inCorner) {
+      const dx = o.x - cx, dy = o.y - cy, d = Math.hypot(dx, dy);
+      if (d > cr) { o.x = cx + (dx / d) * cr; o.y = cy + (dy / d) * cr; return { nx: -dx / d, ny: -dy / d }; }
+      return null;
+    }
+    let n = null;
+    if (o.x < x0) { o.x = x0; n = { nx: 1, ny: 0 }; } else if (o.x > x1) { o.x = x1; n = { nx: -1, ny: 0 }; }
+    if (o.y < y0) { o.y = y0; n = { nx: 0, ny: 1 }; } else if (o.y > y1) { o.y = y1; n = { nx: 0, ny: -1 }; }
+    return n;
+  }
+  const bounce = (n, k = 0.8) => {
+    const dot = puck.vx * n.nx + puck.vy * n.ny;
+    if (dot < 0) { puck.vx -= (1 + k) * dot * n.nx; puck.vy -= (1 + k) * dot * n.ny; }
+  };
+  // Tor als drei Linien (Rückwand und zwei Seiten); die Öffnung zeigt zur Feldmitte
+  const goalSegs = (side) => {
+    const gx = X(side < 0 ? V.goalL : V.goalR), bx = gx + side * V.depth * S;
+    const top = Y(150 - V.mouth), bot = Y(150 + V.mouth);
+    return { gx, bx, top, bot, segs: [[gx, top, bx, top], [bx, top, bx, bot], [bx, bot, gx, bot]] };
+  };
+  function hitSeg(o, rad, [ax, ay, bx, by]) {
+    const vx = bx - ax, vy = by - ay, t = Math.max(0, Math.min(1, ((o.x - ax) * vx + (o.y - ay) * vy) / (vx * vx + vy * vy)));
+    const qx = ax + vx * t, qy = ay + vy * t, dx = o.x - qx, dy = o.y - qy, d = Math.hypot(dx, dy);
+    if (d < rad && d > 0) { o.x = qx + (dx / d) * rad; o.y = qy + (dy / d) * rad; return { nx: dx / d, ny: dy / d }; }
+    return null;
+  }
+
+  const drawGoal = (side) => {
+    const g = goalSegs(side);
+    ctx.save();
+    // Netz
+    ctx.fillStyle = "rgba(255, 255, 255, 0.08)";
+    ctx.fillRect(Math.min(g.gx, g.bx), g.top, Math.abs(g.gx - g.bx), g.bot - g.top);
+    ctx.strokeStyle = "rgba(255, 255, 255, 0.22)"; ctx.lineWidth = 1;
+    for (let y = g.top + 6; y < g.bot; y += 6) { ctx.beginPath(); ctx.moveTo(g.gx, y); ctx.lineTo(g.bx, y); ctx.stroke(); }
+    for (let i = 1; i < 3; i++) { const x = g.gx + (g.bx - g.gx) * (i / 3); ctx.beginPath(); ctx.moveTo(x, g.top); ctx.lineTo(x, g.bot); ctx.stroke(); }
+    // Rahmen
+    ctx.strokeStyle = "#e3242b"; ctx.lineWidth = 4; ctx.lineJoin = "round";
+    ctx.beginPath(); ctx.moveTo(g.gx, g.top); ctx.lineTo(g.bx, g.top); ctx.lineTo(g.bx, g.bot); ctx.lineTo(g.gx, g.bot); ctx.stroke();
+    // Torraum
+    ctx.fillStyle = "rgba(42, 110, 187, 0.18)";
+    ctx.beginPath(); ctx.moveTo(g.gx, g.top); ctx.arc(g.gx, Y(150), V.mouth * S, -Math.PI / 2, Math.PI / 2, side > 0); ctx.closePath(); ctx.fill();
+    ctx.restore();
+  };
   const drawPuck = () => {
-    const { x, y } = puck;
-    ctx.fillStyle = "rgba(0, 0, 0, 0.45)";
-    ctx.beginPath(); ctx.ellipse(x + 3, y + 7, R + 1, 7, 0, 0, Math.PI * 2); ctx.fill();
+    const { x, y, z } = puck, sc = 1 + z / 400;
+    ctx.fillStyle = `rgba(0, 0, 0, ${0.45 - Math.min(z, 140) / 500})`;
+    ctx.beginPath(); ctx.ellipse(x + 3, y + 7, (R + 1) * (1 - z / 500), 7 * (1 - z / 500), 0, 0, Math.PI * 2); ctx.fill();
+    ctx.save(); ctx.translate(x, y - z); ctx.scale(sc, sc);
     ctx.fillStyle = "#050505";
-    ctx.fillRect(x - R, y - 3, R * 2, 7);
-    ctx.beginPath(); ctx.ellipse(x, y + 4, R, 6, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.fillRect(-R, -3, R * 2, 7);
+    ctx.beginPath(); ctx.ellipse(0, 4, R, 5.5, 0, 0, Math.PI * 2); ctx.fill();
     ctx.fillStyle = "#1e1e1e";
-    ctx.beginPath(); ctx.ellipse(x, y - 3, R, 6, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.ellipse(0, -3, R, 5.5, 0, 0, Math.PI * 2); ctx.fill();
     ctx.strokeStyle = "rgba(255, 255, 255, 0.4)"; ctx.lineWidth = 1;
-    ctx.beginPath(); ctx.ellipse(x, y - 3, R - 1, 5.3, 0, Math.PI * 1.05, Math.PI * 1.75); ctx.stroke();
+    ctx.beginPath(); ctx.ellipse(0, -3, R - 1, 4.8, 0, Math.PI * 1.05, Math.PI * 1.75); ctx.stroke();
+    ctx.restore();
   };
   const drawStick = () => {
     const { x, y } = stick;
     ctx.save(); ctx.lineCap = "round"; ctx.lineJoin = "round";
-    // Schaft (schräg nach oben rechts) mit rotem Tape-Griff
-    ctx.strokeStyle = "#f2f2f2"; ctx.lineWidth = 6;
-    ctx.beginPath(); ctx.moveTo(x + 10, y - 2); ctx.lineTo(x + 62, y - 92); ctx.stroke();
-    ctx.strokeStyle = "#e3242b"; ctx.lineWidth = 7;
-    ctx.beginPath(); ctx.moveTo(x + 54, y - 78); ctx.lineTo(x + 64, y - 96); ctx.stroke();
-    // Schaufel mit blauem Tape
-    ctx.strokeStyle = "#f2f2f2"; ctx.lineWidth = 8;
-    ctx.beginPath(); ctx.moveTo(x + 12, y - 2); ctx.quadraticCurveTo(x - 4, y + 4, x - 22, y + 1); ctx.stroke();
-    ctx.strokeStyle = "#2a6ebb"; ctx.lineWidth = 6;
-    ctx.beginPath(); ctx.moveTo(x + 4, y + 1); ctx.quadraticCurveTo(x - 6, y + 4, x - 20, y + 1); ctx.stroke();
+    ctx.strokeStyle = "#f2f2f2"; ctx.lineWidth = 5;
+    ctx.beginPath(); ctx.moveTo(x + 9, y - 2); ctx.lineTo(x + 44, y - 64); ctx.stroke();
+    ctx.strokeStyle = "#e3242b"; ctx.lineWidth = 6;
+    ctx.beginPath(); ctx.moveTo(x + 38, y - 54); ctx.lineTo(x + 46, y - 68); ctx.stroke();
+    ctx.strokeStyle = "#f2f2f2"; ctx.lineWidth = 7;
+    ctx.beginPath(); ctx.moveTo(x + 10, y - 2); ctx.quadraticCurveTo(x - 3, y + 4, x - 18, y + 1); ctx.stroke();
+    ctx.strokeStyle = "#2a6ebb"; ctx.lineWidth = 5;
+    ctx.beginPath(); ctx.moveTo(x + 3, y + 1); ctx.quadraticCurveTo(x - 5, y + 4, x - 16, y + 1); ctx.stroke();
     ctx.restore();
   };
   function draw() {
     ctx.clearRect(0, 0, w, h);
-    const g = ctx.createRadialGradient(puck.x, puck.y, 0, puck.x, puck.y, 130);
-    g.addColorStop(0, "rgba(160, 200, 255, 0.14)"); g.addColorStop(1, "rgba(160, 200, 255, 0)");
-    ctx.fillStyle = g; ctx.fillRect(puck.x - 130, puck.y - 130, 260, 260);
+    drawGoal(-1); drawGoal(1);
+    if (celebrate) {
+      const g = goalSegs(celebrate.side), a = celebrate.life;
+      const glow = ctx.createRadialGradient(g.gx, Y(150), 0, g.gx, Y(150), 220 * S);
+      glow.addColorStop(0, `rgba(227, 36, 43, ${0.45 * a})`); glow.addColorStop(1, "rgba(227, 36, 43, 0)");
+      ctx.fillStyle = glow; ctx.fillRect(0, 0, w, h);
+    }
+    const gl = ctx.createRadialGradient(puck.x, puck.y, 0, puck.x, puck.y, 110);
+    gl.addColorStop(0, "rgba(160, 200, 255, 0.13)"); gl.addColorStop(1, "rgba(160, 200, 255, 0)");
+    ctx.fillStyle = gl; ctx.fillRect(puck.x - 110, puck.y - 110, 220, 220);
     ctx.lineCap = "round";
     for (let i = 1; i < trail.length; i++) {
       const p0 = trail[i - 1], p1 = trail[i];
-      ctx.strokeStyle = `rgba(220, 235, 255, ${p1.life * 0.3})`; ctx.lineWidth = 2 + p1.life * 6;
+      ctx.strokeStyle = `rgba(220, 235, 255, ${p1.life * 0.3})`; ctx.lineWidth = 2 + p1.life * 5;
       ctx.beginPath(); ctx.moveTo(p0.x, p0.y); ctx.lineTo(p1.x, p1.y); ctx.stroke();
     }
     drawPuck();
     if (inside) drawStick();
+    if (celebrate) {
+      const a = Math.min(0.85, celebrate.life * 1.5);
+      ctx.save(); ctx.globalAlpha = a; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      ctx.font = `400 ${Math.round(64 * S)}px Anton, Impact, sans-serif`;
+      ctx.fillStyle = "#e3242b"; ctx.fillText("TOR!", X(300), Y(150) + 4);
+      ctx.fillStyle = "#fff"; ctx.fillText("TOR!", X(300), Y(150));
+      ctx.restore();
+    }
   }
-  const step = () => {
+  function step() {
     stick.vx = stick.x - stick.px; stick.vy = stick.y - stick.py;
     stick.px = stick.x; stick.py = stick.y;
-    // Schläger trifft Puck
-    const dx = puck.x - stick.x, dy = puck.y - stick.y, d = Math.hypot(dx, dy);
-    if (inside && d < R + STICK && d > 0) {
-      const nx = dx / d, ny = dy / d;
-      puck.x = stick.x + nx * (R + STICK); puck.y = stick.y + ny * (R + STICK);
-      const push = Math.max(0, stick.vx * nx + stick.vy * ny);
-      puck.vx += nx * (push * 1.15 + 1.5) + stick.vx * 0.25;
-      puck.vy += ny * (push * 1.15 + 1.5) + stick.vy * 0.25;
+    // Puck fällt beim Laden auf den Mittelpunkt
+    if (puck.z > 0 || puck.vz) {
+      puck.vz -= 0.9; puck.z += puck.vz;
+      if (puck.z <= 0) { puck.z = 0; puck.vz = Math.abs(puck.vz) > 4 ? -puck.vz * 0.35 : 0; if (!puck.vz) puck.live = true; }
     }
-    const sp = Math.hypot(puck.vx, puck.vy);
-    if (sp > MAX) { puck.vx *= MAX / sp; puck.vy *= MAX / sp; }
-    puck.x += puck.vx; puck.y += puck.vy;
-    puck.vx *= FRICTION; puck.vy *= FRICTION;
-    // Bande: abprallen
-    const minX = R + 16, maxX = w - R - 16, minY = R + 4, maxY = h - R - 4;
-    if (puck.x < minX) { puck.x = minX; puck.vx = Math.abs(puck.vx) * 0.8; }
-    if (puck.x > maxX) { puck.x = maxX; puck.vx = -Math.abs(puck.vx) * 0.8; }
-    if (puck.y < minY) { puck.y = minY; puck.vy = Math.abs(puck.vy) * 0.8; }
-    if (puck.y > maxY) { puck.y = maxY; puck.vy = -Math.abs(puck.vy) * 0.8; }
+    if (puck.live && !celebrate) {
+      const dx = puck.x - stick.x, dy = puck.y - stick.y, d = Math.hypot(dx, dy);
+      if (inside && d < R + STICK && d > 0) {
+        const nx = dx / d, ny = dy / d;
+        puck.x = stick.x + nx * (R + STICK); puck.y = stick.y + ny * (R + STICK);
+        const push = Math.max(0, stick.vx * nx + stick.vy * ny);
+        puck.vx += nx * (push * 1.1 + 1.2) + stick.vx * 0.25;
+        puck.vy += ny * (push * 1.1 + 1.2) + stick.vy * 0.25;
+      }
+      const sp = Math.hypot(puck.vx, puck.vy);
+      if (sp > MAX) { puck.vx *= MAX / sp; puck.vy *= MAX / sp; }
+      const prevX = puck.x;
+      puck.x += puck.vx; puck.y += puck.vy;
+      puck.vx *= FRICTION; puck.vy *= FRICTION;
+      // Tor? Puck überquert die Torlinie zwischen den Pfosten
+      for (const side of [-1, 1]) {
+        const g = goalSegs(side);
+        const crossed = side < 0 ? prevX >= g.gx && puck.x < g.gx : prevX <= g.gx && puck.x > g.gx;
+        if (crossed && puck.y > g.top + R * 0.5 && puck.y < g.bot - R * 0.5) {
+          celebrate = { side, life: 1 }; puck.vx *= 0.2; puck.vy *= 0.2;
+          clearTimeout(resetTimer); resetTimer = setTimeout(() => { celebrate = null; drop(); }, 1600);
+        }
+        for (const seg of g.segs) { const n = hitSeg(puck, R, seg); if (n) bounce(n, 0.6); }
+      }
+      const n = keepIn(puck, R); if (n) bounce(n);
+    } else if (celebrate) {
+      puck.x += puck.vx; puck.y += puck.vy; puck.vx *= 0.9; puck.vy *= 0.9;
+      celebrate.life = Math.max(0, celebrate.life - 0.012);
+    }
     const moving = Math.hypot(puck.vx, puck.vy) > 0.05;
     if (!moving) { puck.vx = 0; puck.vy = 0; }
     if (moving) trail.push({ x: puck.x, y: puck.y, life: 1 });
     trail.forEach((t) => (t.life -= 0.035));
     while (trail.length && trail[0].life <= 0) trail.shift();
     draw();
-    raf = inside || moving || trail.length ? requestAnimationFrame(step) : 0;
-  };
-  const start = () => { if (!raf) raf = requestAnimationFrame(step); };
+    raf = inside || moving || trail.length || celebrate || puck.z > 0 || puck.vz ? requestAnimationFrame(step) : 0;
+  }
+  function start() { if (!raf) raf = requestAnimationFrame(step); }
+  const onRink = (x, y) => { const o = { x, y }; keepIn(o, 0); return Math.hypot(o.x - x, o.y - y) < 1; };
   hero.addEventListener("pointermove", (e) => {
     const r = hero.getBoundingClientRect();
-    stick.x = e.clientX - r.left; stick.y = e.clientY - r.top;
-    if (!inside) { inside = true; stick.px = stick.x; stick.py = stick.y; hero.classList.add("is-skating"); }
+    const mx = e.clientX - r.left, my = e.clientY - r.top;
+    const now = onRink(mx, my);
+    stick.x = mx; stick.y = my; keepIn(stick, 8);
+    // Der Schläger bleibt an der Bande, auch wenn die Maus das Feld verlässt
+    if (!inside) { stick.px = stick.x; stick.py = stick.y; }
+    inside = true; hero.classList.toggle("is-skating", now);
     start();
   });
   hero.addEventListener("pointerleave", () => { inside = false; hero.classList.remove("is-skating"); start(); });
