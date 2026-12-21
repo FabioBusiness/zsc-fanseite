@@ -540,8 +540,8 @@ tr:last-child td { border-bottom: 0; }
 /* Ära-Logos im Hintergrund des Zeitstrahls */
 .road__eras { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
 .road__era { position: absolute; transform: translate(-50%, -50%); width: 260px; display: grid; place-items: center; }
-.era--logo { width: 220px; max-height: 240px; object-fit: contain; opacity: 0.07; }
-.era__year { margin-top: 10px; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255, 255, 255, 0.12); }
+.era--logo { width: 220px; max-height: 240px; object-fit: contain; opacity: 0.11; }
+.era__year { margin-top: 10px; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255, 255, 255, 0.18); }
 .era--old { display: grid; justify-items: center; color: transparent; -webkit-text-stroke: 2px rgba(255, 255, 255, 0.09); }
 .era--old b { font: 400 9rem/0.85 var(--display); letter-spacing: 0.02em; }
 .era--old small { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.25em; text-transform: uppercase; color: rgba(255, 255, 255, 0.08); -webkit-text-stroke: 0; margin-top: 8px; }
