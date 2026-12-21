@@ -206,15 +206,20 @@
         <svg class="road__svg" id="road-svg" aria-hidden="true">
           <defs>
             <linearGradient id="beam-grad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1000">
-              <stop offset="0" stop-color="#2a6ebb"/><stop offset="1" stop-color="#e3242b"/>
+              <stop offset="0" stop-color="#4f9bff"/><stop offset="0.55" stop-color="#8f6bff"/><stop offset="1" stop-color="#ff3b44"/>
             </linearGradient>
-            <filter id="beam-glow" x="-50%" y="-10%" width="200%" height="120%"><feGaussianBlur stdDeviation="7"/></filter>
+            <filter id="fog-xl" class="fog-filter" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="34"/></filter>
+            <filter id="fog-l" class="fog-filter" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="14"/></filter>
+            <filter id="fog-s" class="fog-filter" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="3"/></filter>
+            <radialGradient id="spot-grad"><stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+            <mask id="spot" maskUnits="userSpaceOnUse" x="-2000" y="-2000" width="8000" height="12000"><circle id="spot-c" r="0" fill="url(#spot-grad)"/></mask>
           </defs>
-          <path class="road__base" id="road-base"/>
-          <path class="road__lane" id="road-lane"/>
-          <path class="road__glow" id="road-glow" stroke="url(#beam-grad)" filter="url(#beam-glow)"/>
-          <path class="road__beam" id="road-beam" stroke="url(#beam-grad)"/>
-          <circle class="road__head" id="road-head" r="7"/>
+          <path class="fog fog--haze" id="fog-haze" stroke="url(#beam-grad)" filter="url(#fog-xl)"/>
+          <path class="fog fog--lit" id="fog-lit" stroke="url(#beam-grad)" filter="url(#fog-l)"/>
+          <path class="fog fog--core" id="fog-core" stroke="url(#beam-grad)"/>
+          <path class="fog fog--flow" id="fog-flow"/>
+          <g mask="url(#spot)"><path class="fog fog--hot" id="fog-hot" filter="url(#fog-l)"/><path class="fog fog--hotcore" id="fog-hotcore" filter="url(#fog-s)"/></g>
+          <circle class="road__head" id="road-head" r="6"/>
         </svg>
         <ol class="road__stops" id="history-line"></ol>
         <div class="road__tip" id="road-tip" role="tooltip" hidden></div>

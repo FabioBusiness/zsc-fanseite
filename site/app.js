@@ -739,16 +739,28 @@ const KIND_LABEL = { title: "Meistertitel", cup: "Internationaler Titel", arena:
 
 const TROPHY = `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.3A5 5 0 0 1 13 14.9V17h3v2H8v-2h3v-2.1A5 5 0 0 1 8.3 12H8a4 4 0 0 1-4-4V5h3V3Zm0 4H6v1a2 2 0 0 0 1.2 1.8A5 5 0 0 1 7 9V7Zm10 0v2c0 .3 0 .5-.1.8A2 2 0 0 0 18 8V7h-1ZM6 20h12v2H6v-2Z"/></svg>`;
 const isTrophy = (e) => e.kind === "title" || e.kind === "cup";
+// Mini-Versionen der Schweizer Meisterpokale je nach Epoche (vereinfachte Nachzeichnungen)
+const CUP_SILVER = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 3.5h13V7a6.5 6.5 0 0 1-13 0Z" fill="#dfe3e8" stroke="#8d96a1" stroke-width=".8"/><path d="M5.6 5H3.8a2.6 2.6 0 0 0 2.6 4.2M18.4 5h1.8a2.6 2.6 0 0 1-2.6 4.2" fill="none" stroke="#dfe3e8" stroke-width="1.3"/><path d="M10.8 13.4h2.4v3.2h-2.4z" fill="#b9c0c8"/><path d="M8 16.6h8v1.8H8zM6.8 18.4h10.4V21H6.8z" fill="#dfe3e8" stroke="#8d96a1" stroke-width=".6"/><path d="M8 5.2c.3 2.6 1.4 4.4 3 5" fill="none" stroke="#fff" stroke-width=".8" opacity=".8"/></svg>`;
+const CUP_CONE = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 3h15l-5.6 13.5h-3.8Z" fill="#2a6ebb" stroke="#9cc3f0" stroke-width=".7"/><path d="M6 6.5H3.6M18 6.5h2.4" stroke="#c9d1db" stroke-width="1.4" stroke-linecap="round"/><path d="M8.5 16.5h7v1.7h-7zM7 18.2h10V21H7z" fill="#c9d1db"/><path d="M7.5 4.6l3.6 9" stroke="#fff" stroke-width=".8" opacity=".6"/></svg>`;
+const CUP_CRYSTAL = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8 17.4 7l-1.6 9.4H8.2L6.6 7Z" fill="#f2cf1d" stroke="#a88a00" stroke-width=".7"/><path d="M12 1.8 10.4 7.6 12 16.4l1.6-8.8Z" fill="#ffe873"/><path d="M6.6 7l3.8.6M17.4 7l-3.8.6M10.4 7.6 8.2 16.4M13.6 7.6l2.2 8.8" stroke="#a88a00" stroke-width=".5" fill="none"/><path d="M9.2 16.4h5.6v1.6H9.2zM7.4 18h9.2v3H7.4z" fill="#3a3d44"/></svg>`;
+function trophyFor(e) {
+  if (e.kind === "cup") return TROPHY;
+  const y = parseInt(e.year, 10);
+  return y < 1992 ? CUP_SILVER : y < 2008 ? CUP_CONE : CUP_CRYSTAL;
+}
 
 // Geschwungene Strasse mit Lichtstrahl, der beim Scrollen nach unten wandert
 function renderHistory() {
   const road = $("#road"), stops = $("#history-line"), tip = $("#road-tip");
   if (!road || !stops) return;
-  const svg = $("#road-svg"), base = $("#road-base"), lane = $("#road-lane"), glow = $("#road-glow"), beam = $("#road-beam"), head = $("#road-head");
+  const svg = $("#road-svg"), head = $("#road-head"), spot = $("#spot-c");
+  const haze = $("#fog-haze"), glow = $("#fog-lit"), beam = $("#fog-core"), flow = $("#fog-flow"), hot = $("#fog-hot"), hotcore = $("#fog-hotcore");
+  // Unregelmässige Ausschläge (-1 = ganz links, 1 = ganz rechts), damit die Welle natürlich wirkt
+  const SWAY = [0.05, 0.62, -0.38, 0.18, -0.74, 0.46, -0.12, 0.8, -0.55, 0.3, -0.85, 0.08, 0.7, -0.42, 0.52, -0.68, 0.25, -0.3, 0.6, 0.0];
   const GAP = 170, TOP = 90;
   stops.innerHTML = HISTORY.map((e, i) => `
     <li class="stop stop--${e.kind} ${i % 2 ? "stop--r" : "stop--l"}" data-i="${i}">
-      <a class="stop__node" href="#zsc-${i}" aria-label="${esc(e.year)}: ${esc(e.title)}">${isTrophy(e) ? `<span class="stop__cup">${TROPHY}</span>` : `<span class="stop__dot"></span>`}</a>
+      <a class="stop__node" href="#zsc-${i}" aria-label="${esc(e.year)}: ${esc(e.title)}">${isTrophy(e) ? `<span class="stop__cup">${trophyFor(e)}</span>` : `<span class="stop__dot"></span>`}</a>
       <a class="stop__label" href="#zsc-${i}" tabindex="-1"><span class="stop__year">${esc(e.year)}</span><span class="stop__title">${esc(e.title)}</span></a>
     </li>`).join("");
   let pts = [], len = 0;
@@ -758,23 +770,28 @@ function renderHistory() {
     // Auf schmalen Bildschirmen schlängelt sich die Strasse am linken Rand, die Texte stehen rechts
     const narrow = w < 700;
     road.classList.toggle("road--narrow", narrow);
-    const amp = narrow ? 22 : Math.min(w * 0.22, 260), cx = narrow ? 52 : w / 2;
-    pts = HISTORY.map((_, i) => ({ x: cx + (i % 2 ? amp : -amp) * (i === 0 ? 0.0 : 1), y: TOP + i * GAP }));
+    const amp = narrow ? 22 : Math.min(w * 0.36, 420), cx = narrow ? 52 : w / 2;
+    pts = HISTORY.map((_, i) => ({ x: cx + SWAY[i % SWAY.length] * amp, y: TOP + i * GAP + (narrow ? 0 : Math.sin(i * 1.7) * 18) }));
     const h = TOP * 2 + (HISTORY.length - 1) * GAP;
     road.style.height = h + "px";
     svg.setAttribute("viewBox", `0 0 ${w} ${h}`); svg.setAttribute("width", w); svg.setAttribute("height", h);
     $("#beam-grad").setAttribute("y2", h);
-    // weiche Kurve durch alle Stationen
-    let d = `M ${cx} 0 C ${cx} ${TOP * 0.6}, ${pts[0].x} ${pts[0].y - TOP * 0.4}, ${pts[0].x} ${pts[0].y}`;
-    for (let i = 1; i < pts.length; i++) {
-      const p0 = pts[i - 1], p1 = pts[i], my = (p1.y - p0.y) * 0.55;
-      d += ` C ${p0.x} ${p0.y + my}, ${p1.x} ${p1.y - my}, ${p1.x} ${p1.y}`;
+    // Filterbereich über die ganze Fläche, sonst wird der Nebel an der Kurve abgeschnitten
+    svg.querySelectorAll(".fog-filter").forEach((f) => { f.setAttribute("x", -200); f.setAttribute("y", -200); f.setAttribute("width", w + 400); f.setAttribute("height", h + 400); });
+    // Catmull-Rom-Kurve durch alle Stationen: weicher, natürlicher Fluss
+    const all = [{ x: cx, y: -40 }, ...pts, { x: cx, y: h + 40 }];
+    let d = `M ${all[0].x} ${all[0].y}`;
+    for (let i = 0; i < all.length - 1; i++) {
+      const p0 = all[i - 1] || all[i], p1 = all[i], p2 = all[i + 1], p3 = all[i + 2] || p2, t = 0.5 / 3 * 2;
+      d += ` C ${p1.x + (p2.x - p0.x) * t / 2} ${p1.y + (p2.y - p0.y) * t / 2}, ${p2.x - (p3.x - p1.x) * t / 2} ${p2.y - (p3.y - p1.y) * t / 2}, ${p2.x} ${p2.y}`;
     }
-    const last = pts[pts.length - 1];
-    d += ` C ${last.x} ${last.y + TOP * 0.5}, ${cx} ${h - TOP * 0.5}, ${cx} ${h}`;
-    [base, lane, glow, beam].forEach((p) => p.setAttribute("d", d));
+    [haze, glow, beam, flow, hot, hotcore].forEach((p) => p.setAttribute("d", d));
     len = beam.getTotalLength();
     [glow, beam].forEach((p) => { p.style.strokeDasharray = `${len} ${len}`; });
+    stops.querySelectorAll(".stop").forEach((li, i) => {
+      const left = pts[i].x < cx - 10 && !narrow;
+      li.classList.toggle("stop--l", left); li.classList.toggle("stop--r", !left);
+    });
     stops.querySelectorAll(".stop").forEach((li, i) => { li.style.left = pts[i].x + "px"; li.style.top = pts[i].y + "px"; });
     onScroll();
   };
@@ -791,6 +808,13 @@ function renderHistory() {
     stops.querySelectorAll(".stop").forEach((li, i) => li.classList.toggle("is-lit", pts[i] && pts[i].y <= y + 4));
   }
   addEventListener("scroll", onScroll, { passive: true });
+  // Der Nebel schimmert dort heller, wo die Maus ist
+  road.addEventListener("pointermove", (ev) => {
+    if (ev.pointerType !== "mouse") return;
+    const r = road.getBoundingClientRect();
+    spot.setAttribute("cx", ev.clientX - r.left); spot.setAttribute("cy", ev.clientY - r.top); spot.setAttribute("r", 260);
+  });
+  road.addEventListener("pointerleave", () => spot.setAttribute("r", 0));
   addEventListener("roadresize", layout);
   new ResizeObserver(layout).observe(road);
   layout();
@@ -816,7 +840,7 @@ function showStation(i) {
   $("#station-hero").className = `club-hero station-hero station--${e.kind}`;
   $("#station-hero").innerHTML = `
     <div class="wrap station-hero__in">
-      ${isTrophy(e) ? `<span class="station-hero__cup">${TROPHY}</span>` : ""}
+      ${isTrophy(e) ? `<span class="station-hero__cup">${trophyFor(e)}</span>` : ""}
       <p class="kicker">${esc(KIND_LABEL[e.kind])}</p>
       <p class="station-hero__year">${esc(e.year)}</p>
       <h2>${esc(e.title)}</h2>
