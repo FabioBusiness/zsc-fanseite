@@ -473,12 +473,6 @@
    "desc": "The back straight of the Swiss Life Arena during a National League match between the ZSC Lions and SC Bern."
   }
  },
- "Category:ZSC Lions players": {
-  "error": "HTTP Error 429: Too Many Requests"
- },
- "Category:Swiss Life Arena": {
-  "error": "HTTP Error 429: Too Many Requests"
- },
  "Category:ZSC Lions vs. Genève-Servette HC, 25th October 2014": {
   "File:Jonas Siegenthaler 2014.JPG": {
    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Jonas_Siegenthaler_2014.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -1014,42 +1008,2114 @@
   }
  },
  "Category:Hallenstadion": {
-  "error": "HTTP Error 429: Too Many Requests"
+  "File:1966 Hallenstation Zürich Radrennbahn.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/1966_Hallenstation_Z%C3%BCrich_Radrennbahn.jpg/1280px-1966_Hallenstation_Z%C3%BCrich_Radrennbahn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1966_Hallenstation_Z%C3%BCrich_Radrennbahn.jpg",
+   "artist": "Comet Photo AG (Zürich)",
+   "license": "CC BY-SA 4.0",
+   "date": "1970-02-07 22:14:09",
+   "desc": "Hallenstadion Zürich Radrennbahn ab 1939 und Eisfeld ab 1950 im Jahr 1966"
+  },
+  "File:2019 Poster advertisement for Slipknot and Behemoth live concert in Hallenstadion Zürich Ank Kumar , Infosys Limited.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/2019_Poster_advertisement_for_Slipknot_and_Behemoth_live_concert_in_Hallenstadion_Z%C3%BCrich_Ank_Kumar_%2C_Infosys_Limited.jpg/1280px-2019_Poster_advertisement_for_Slipknot_and_Behemoth_live_concert_in_Hallenstadion_Z%C3%BCrich_Ank_Kumar_%2C_Infosys_Limited.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2019_Poster_advertisement_for_Slipknot_and_Behemoth_live_concert_in_Hallenstadion_Z%C3%BCrich_Ank_Kumar_,_Infosys_Limited.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Ank_gsx\" title=\"User:Ank gsx\">Ank Kumar </a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2019-12-27 20:09:10",
+   "desc": "A 2019 poster advertisement for Slipknot and Behemoth live concert in Hallenstadion Zürich, Switzerland.\nSlipknot is an American heavy metal band."
+  },
+  "File:Adams Bryan 2022.png": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Adams_Bryan_2022.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Adams_Bryan_2022.png",
+   "artist": "© <a href=\"//commons.wikimedia.org/wiki/User:Luigi936\" title=\"User:Luigi936\">Luigi936</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-02-05",
+   "desc": "Bryan Adams during the So Happy It Hurts Tour 2022 at the Hallenstadion in Zurich."
+  },
+  "File:Anastacia - Hallenstadion 10.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Anastacia_-_Hallenstadion_10.jpg/1280px-Anastacia_-_Hallenstadion_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Anastacia_-_Hallenstadion_10.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/25641775@N05\">Winkelbohrer</a> from Schweiz",
+   "license": "CC BY-SA 2.0",
+   "date": "2010-03-07 15:33",
+   "desc": "Anastacia, Aliona Savchenko and Robin Szolkowy at Hallenstadion."
+  },
+  "File:Anastacia - Hallenstadion 11.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Anastacia_-_Hallenstadion_11.jpg/1280px-Anastacia_-_Hallenstadion_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Anastacia_-_Hallenstadion_11.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/25641775@N05\">Winkelbohrer</a> from Schweiz",
+   "license": "CC BY-SA 2.0",
+   "date": "2010-03-07 15:34",
+   "desc": "Anastacia live at Hallenstadion."
+  },
+  "File:Anastacia - Hallenstadion 12.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Anastacia_-_Hallenstadion_12.jpg/1280px-Anastacia_-_Hallenstadion_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Anastacia_-_Hallenstadion_12.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/25641775@N05\">Winkelbohrer</a> from Schweiz",
+   "license": "CC BY-SA 2.0",
+   "date": "2010-03-07 15:44",
+   "desc": "Anastacia and Stéphane Lambiel at Hallenstadion."
+  },
+  "File:Anastacia - Hallenstadion 13.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Anastacia_-_Hallenstadion_13.jpg/1280px-Anastacia_-_Hallenstadion_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Anastacia_-_Hallenstadion_13.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/25641775@N05\">Winkelbohrer</a> from Schweiz",
+   "license": "CC BY-SA 2.0",
+   "date": "2010-03-07 15:13",
+   "desc": "Anastacia live at Hallenstadion."
+  },
+  "File:Anastacia - Hallenstadion 14.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Anastacia_-_Hallenstadion_14.jpg/1280px-Anastacia_-_Hallenstadion_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Anastacia_-_Hallenstadion_14.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/25641775@N05\">Winkelbohrer</a> from Schweiz",
+   "license": "CC BY-SA 2.0",
+   "date": "2010-03-07 15:19",
+   "desc": "Anastacia and Sasha Cohen at Hallenstadion."
+  },
+  "File:Anastacia - Hallenstadion 15.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Anastacia_-_Hallenstadion_15.jpg/1280px-Anastacia_-_Hallenstadion_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Anastacia_-_Hallenstadion_15.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/25641775@N05\">Winkelbohrer</a> from Schweiz",
+   "license": "CC BY-SA 2.0",
+   "date": "2010-03-07 15:26",
+   "desc": "Anastacia and Stéphane Lambiel at Hallenstadion."
+  },
+  "File:Anastacia - Hallenstadion 2.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Anastacia_-_Hallenstadion_2.jpg/1280px-Anastacia_-_Hallenstadion_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Anastacia_-_Hallenstadion_2.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/25641775@N05\">Winkelbohrer</a> from Schweiz",
+   "license": "CC BY-SA 2.0",
+   "date": "2010-03-07 15:28",
+   "desc": "Anastacia live at Hallenstadion."
+  },
+  "File:Anastacia - Hallenstadion 3.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Anastacia_-_Hallenstadion_3.jpg/1280px-Anastacia_-_Hallenstadion_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Anastacia_-_Hallenstadion_3.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/25641775@N05\">Winkelbohrer</a> from Schweiz",
+   "license": "CC BY-SA 2.0",
+   "date": "2010-03-07 15:10",
+   "desc": "Anastacia live at Hallenstadion."
+  },
+  "File:Anastacia - Hallenstadion 4.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Anastacia_-_Hallenstadion_4.jpg/1280px-Anastacia_-_Hallenstadion_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Anastacia_-_Hallenstadion_4.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/25641775@N05\">Winkelbohrer</a> from Schweiz",
+   "license": "CC BY-SA 2.0",
+   "date": "2010-03-07 15:41",
+   "desc": "Anastacia live at Hallenstadion."
+  },
+  "File:Anastacia - Hallenstadion 5.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Anastacia_-_Hallenstadion_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Anastacia_-_Hallenstadion_5.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/25641775@N05\">Winkelbohrer</a> from Schweiz",
+   "license": "CC BY-SA 2.0",
+   "date": "2010-03-07 15:40",
+   "desc": "Anastacia live at Hallenstadion."
+  },
+  "File:Anastacia - Hallenstadion 6 cropped.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Anastacia_-_Hallenstadion_6_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Anastacia_-_Hallenstadion_6_cropped.jpg",
+   "artist": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:Anastacia_-_Hallenstadion_6.jpg\" title=\"File:Anastacia - Hallenstadion 6.jpg\">Anastacia_-_Hallenstadion_6.jpg</a>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/25641775@N05\">Winkelbohrer</a> from Schweiz</li>\n<li>derivative work: <a href=\"//commons.wikimedia.org/wiki/User:Truu\" title=\"User:Truu\">Truu</a> (<a href=\"//commons.wikimedia.org/wiki/User_talk:Truu\" title=\"User talk:Truu\"><span class=\"signature-talk\">talk</span></a>)</li></ul>",
+   "license": "CC BY-SA 2.0",
+   "date": "2011-09-06 14:21",
+   "desc": "Anastacia live at Hallenstadion."
+  },
+  "File:Anastacia - Hallenstadion 6.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Anastacia_-_Hallenstadion_6.jpg/1280px-Anastacia_-_Hallenstadion_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Anastacia_-_Hallenstadion_6.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/25641775@N05\">Winkelbohrer</a> from Schweiz",
+   "license": "CC BY-SA 2.0",
+   "date": "2010-03-07 15:44",
+   "desc": "Anastacia live at Hallenstadion."
+  },
+  "File:Anastacia - Hallenstadion 7.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Anastacia_-_Hallenstadion_7.jpg/1280px-Anastacia_-_Hallenstadion_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Anastacia_-_Hallenstadion_7.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/25641775@N05\">Winkelbohrer</a> from Schweiz",
+   "license": "CC BY-SA 2.0",
+   "date": "2010-03-07 15:06",
+   "desc": "Anastacia and Shae-Lynn Bourne at Hallenstadion."
+  },
+  "File:Anastacia - Hallenstadion 8.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Anastacia_-_Hallenstadion_8.jpg/1280px-Anastacia_-_Hallenstadion_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Anastacia_-_Hallenstadion_8.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/25641775@N05\">Winkelbohrer</a> from Schweiz",
+   "license": "CC BY-SA 2.0",
+   "date": "2010-03-07 15:21",
+   "desc": "Anastacia and Sasha Cohen at Hallenstadion."
+  },
+  "File:Anastacia - Hallenstadion 9.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Anastacia_-_Hallenstadion_9.jpg/1280px-Anastacia_-_Hallenstadion_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Anastacia_-_Hallenstadion_9.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/25641775@N05\">Winkelbohrer</a> from Schweiz",
+   "license": "CC BY-SA 2.0",
+   "date": "2010-03-07 15:24",
+   "desc": "Anastacia and Stéphane Lambiel at Hallenstadion."
+  },
+  "File:Anastacia - Hallenstadion.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Anastacia_-_Hallenstadion.jpg/1280px-Anastacia_-_Hallenstadion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Anastacia_-_Hallenstadion.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/25641775@N05\">Winkelbohrer</a> from Schweiz",
+   "license": "CC BY-SA 2.0",
+   "date": "2010-03-07 15:03",
+   "desc": "Anastacia live at Hallenstadion."
+  },
+  "File:B.A. 2022.png": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/B.A._2022.png/1280px-B.A._2022.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:B.A._2022.png",
+   "artist": "© <a href=\"//commons.wikimedia.org/wiki/User:Luigi936\" title=\"User:Luigi936\">Luigi936</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-02-05",
+   "desc": "Bryan Adams during the So Happy It Hurts Tour 2022 at the Hallenstadion in Zurich."
+  },
+  "File:Beyoncé I Am... Tour in Zurich.JPG": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Beyonc%C3%A9_I_Am..._Tour_in_Zurich.JPG/1280px-Beyonc%C3%A9_I_Am..._Tour_in_Zurich.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Beyonc%C3%A9_I_Am..._Tour_in_Zurich.JPG",
+   "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Noble_Monrose&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Noble Monrose (page does not exist)\">Noble Monrose</a>",
+   "license": "CC BY-SA 3.0",
+   "date": "2009-05-16",
+   "desc": "Beyoncé at the beginning of her concert in Zurich at Hallenstadion."
+  },
+  "File:Bryan Adams 2022.png": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Bryan_Adams_2022.png/1280px-Bryan_Adams_2022.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bryan_Adams_2022.png",
+   "artist": "© <a href=\"//commons.wikimedia.org/wiki/User:Luigi936\" title=\"User:Luigi936\">Luigi936</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-02-05",
+   "desc": "Bryan Adams in concert at the Hallenstadion Zürich"
+  },
+  "File:Choreography (5154716790).jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/78/Choreography_%285154716790%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Choreography_(5154716790).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/38323244@N00\">_becaro_</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2010-11-06 20:43",
+   "desc": "ZSC Lions. 80th anniversary  choreography"
+  },
+  "File:Coldplay concert Zurich.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Coldplay_concert_Zurich.jpg/1280px-Coldplay_concert_Zurich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Coldplay_concert_Zurich.jpg",
+   "artist": "<a href=\"https://de.wikipedia.org/wiki/Benutzer:Nru\" class=\"extiw\" title=\"de:Benutzer:Nru\">Nathan Rüfli</a> (<a rel=\"nofollow\" class=\"external free\" href=\"http://www.nru.ch.vu\">http://www.nru.ch.vu</a>)",
+   "license": "CC BY-SA 2.0",
+   "date": "2005-11-12",
+   "desc": "Coldplay-Konzert Hallenstadion Zürich 2005"
+  },
+  "File:Dalai Lama a Zurick1.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Dalai_Lama_a_Zurick1.jpg/1280px-Dalai_Lama_a_Zurick1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Dalai_Lama_a_Zurick1.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Antoinetav\" title=\"User:Antoinetav\">Antoine Taveneaux</a>",
+   "license": "CC BY-SA 3.0",
+   "date": "2010-04-11",
+   "desc": "The Dalai Lama in Zurich Hallenstadion"
+  },
+  "File:Dalai Lama a Zurick10.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Dalai_Lama_a_Zurick10.jpg/1280px-Dalai_Lama_a_Zurick10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Dalai_Lama_a_Zurick10.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Antoinetav\" title=\"User:Antoinetav\">Antoine Taveneaux</a>",
+   "license": "CC BY-SA 3.0",
+   "date": "2010-04-11",
+   "desc": "The Dalai Lama in Zurich Hallenstadion"
+  },
+  "File:Dalai Lama a Zurick11.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Dalai_Lama_a_Zurick11.jpg/1280px-Dalai_Lama_a_Zurick11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Dalai_Lama_a_Zurick11.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Antoinetav\" title=\"User:Antoinetav\">Antoine Taveneaux</a>",
+   "license": "CC BY-SA 3.0",
+   "date": "2010-04-11",
+   "desc": "The Dalai Lama in Zurich Hallenstadion"
+  },
+  "File:Dalai Lama a Zurick12.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Dalai_Lama_a_Zurick12.jpg/1280px-Dalai_Lama_a_Zurick12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Dalai_Lama_a_Zurick12.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Antoinetav\" title=\"User:Antoinetav\">Antoine Taveneaux</a>",
+   "license": "CC BY-SA 3.0",
+   "date": "2010-04-11",
+   "desc": "The Dalai Lama in Zurich Hallenstadion"
+  },
+  "File:Dalai Lama a Zurick2.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Dalai_Lama_a_Zurick2.jpg/1280px-Dalai_Lama_a_Zurick2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Dalai_Lama_a_Zurick2.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Antoinetav\" title=\"User:Antoinetav\">Antoine Taveneaux</a>",
+   "license": "CC BY-SA 3.0",
+   "date": "2010-04-11",
+   "desc": "The Dalai Lama in Zurich Hallenstadion"
+  },
+  "File:Dalai Lama a Zurick3.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Dalai_Lama_a_Zurick3.jpg/1280px-Dalai_Lama_a_Zurick3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Dalai_Lama_a_Zurick3.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Antoinetav\" title=\"User:Antoinetav\">Antoine Taveneaux</a>",
+   "license": "CC BY-SA 3.0",
+   "date": "2010-04-11",
+   "desc": "The Dalai Lama in Zurich Hallenstadion"
+  },
+  "File:Dalai Lama a Zurick4.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Dalai_Lama_a_Zurick4.jpg/1280px-Dalai_Lama_a_Zurick4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Dalai_Lama_a_Zurick4.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Antoinetav\" title=\"User:Antoinetav\">Antoine Taveneaux</a>",
+   "license": "CC BY-SA 3.0",
+   "date": "2010-04-11",
+   "desc": "The Dalai Lama in Zurich Hallenstadion"
+  },
+  "File:Dalai Lama a Zurick6.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Dalai_Lama_a_Zurick6.jpg/1280px-Dalai_Lama_a_Zurick6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Dalai_Lama_a_Zurick6.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Antoinetav\" title=\"User:Antoinetav\">Antoine Taveneaux</a>",
+   "license": "CC BY-SA 3.0",
+   "date": "2010-04-11",
+   "desc": "The Dalai Lama in Zurich Hallenstadion"
+  },
+  "File:Dalai Lama a Zurick9.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Dalai_Lama_a_Zurick9.jpg/1280px-Dalai_Lama_a_Zurick9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Dalai_Lama_a_Zurick9.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Antoinetav\" title=\"User:Antoinetav\">Antoine Taveneaux</a>",
+   "license": "CC BY-SA 3.0",
+   "date": "2010-04-11",
+   "desc": "The Dalai Lama in Zurich Hallenstadion"
+  },
+  "File:David Garrett-01.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/David_Garrett-01.jpg/1280px-David_Garrett-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Garrett-01.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/25641775@N05\">Winkelbohrer</a> from Schweiz",
+   "license": "CC BY-SA 2.0",
+   "date": "2010-03-07 13:48",
+   "desc": "David Garrett"
+  },
+  "File:David Garrett-02.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/David_Garrett-02.jpg/1280px-David_Garrett-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Garrett-02.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/25641775@N05\">Winkelbohrer</a> from Schweiz",
+   "license": "CC BY-SA 2.0",
+   "date": "2010-03-07 13:08",
+   "desc": "David Garrett Live"
+  },
+  "File:David Garrett-03.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/David_Garrett-03.jpg/1280px-David_Garrett-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Garrett-03.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/25641775@N05\">Winkelbohrer</a> from Schweiz",
+   "license": "CC BY-SA 2.0",
+   "date": "2010-03-07 14:11",
+   "desc": "David Garrett on Stage mit seiner Geige"
+  },
+  "File:ETH-BIB-Zürich, Offene Radrennbahn, Hallenstadion-LBS H1-022287.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/ETH-BIB-Z%C3%BCrich%2C_Offene_Radrennbahn%2C_Hallenstadion-LBS_H1-022287.tif/lossy-page1-1280px-ETH-BIB-Z%C3%BCrich%2C_Offene_Radrennbahn%2C_Hallenstadion-LBS_H1-022287.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Z%C3%BCrich,_Offene_Radrennbahn,_Hallenstadion-LBS_H1-022287.tif",
+   "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q51777707\" class=\"extiw\" title=\"d:Q51777707\"><span title=\"Swiss photographer (1910-1996)\">Werner Friedli</span></a></bdi>",
+   "license": "CC BY-SA 4.0",
+   "date": "1958<div style=\"display: none;\">date QS:P571,+1958-00-00T00:00:00Z/9</div>",
+   "desc": "<div class=\"description\">\nTiefgeflogen</div>"
+  },
+  "File:ETH-BIB-Zürich-Oerlikon, Hallenstadion, Rennbahn-LBS H1-021113.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/ETH-BIB-Z%C3%BCrich-Oerlikon%2C_Hallenstadion%2C_Rennbahn-LBS_H1-021113.tif/lossy-page1-1280px-ETH-BIB-Z%C3%BCrich-Oerlikon%2C_Hallenstadion%2C_Rennbahn-LBS_H1-021113.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Z%C3%BCrich-Oerlikon,_Hallenstadion,_Rennbahn-LBS_H1-021113.tif",
+   "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q51777707\" class=\"extiw\" title=\"d:Q51777707\"><span title=\"Swiss photographer (1910-1996)\">Werner Friedli</span></a></bdi>",
+   "license": "CC BY-SA 4.0",
+   "date": "Taken on 12 May 1958",
+   "desc": "<div class=\"description\">\nTiefgeflogen</div>"
+  },
+  "File:ETH-BIB-Zürich-Oerlikon, Hallenstadion, Züspagebäude-LBS H1-023642.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/ETH-BIB-Z%C3%BCrich-Oerlikon%2C_Hallenstadion%2C_Z%C3%BCspageb%C3%A4ude-LBS_H1-023642.tif/lossy-page1-1280px-ETH-BIB-Z%C3%BCrich-Oerlikon%2C_Hallenstadion%2C_Z%C3%BCspageb%C3%A4ude-LBS_H1-023642.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Z%C3%BCrich-Oerlikon,_Hallenstadion,_Z%C3%BCspageb%C3%A4ude-LBS_H1-023642.tif",
+   "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q51777707\" class=\"extiw\" title=\"d:Q51777707\"><span title=\"Swiss photographer (1910-1996)\">Werner Friedli</span></a></bdi>",
+   "license": "CC BY-SA 4.0",
+   "date": "26 June 1963<div style=\"display: none;\">date QS:P571,+1963-06-26T00:00:00Z/11</div>",
+   "desc": "<div class=\"description\">\nTiefgeflogen</div>"
+  },
+  "File:ETH-BIB-Zürich-Oerlikon, Hallenstadion-LBS H1-008708.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/ETH-BIB-Z%C3%BCrich-Oerlikon%2C_Hallenstadion-LBS_H1-008708.tif/lossy-page1-1280px-ETH-BIB-Z%C3%BCrich-Oerlikon%2C_Hallenstadion-LBS_H1-008708.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Z%C3%BCrich-Oerlikon,_Hallenstadion-LBS_H1-008708.tif",
+   "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q51777707\" class=\"extiw\" title=\"d:Q51777707\"><span title=\"Swiss photographer (1910-1996)\">Werner Friedli</span></a></bdi>",
+   "license": "CC BY-SA 4.0",
+   "date": "1945<div style=\"display: none;\">date QS:P571,+1945-00-00T00:00:00Z/9</div>",
+   "desc": "<div class=\"description\">\nTiefgeflogen</div>"
+  },
+  "File:ETH-BIB-Zürich-Oerlikon, Hallenstadion-LBS H1-014948.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/ETH-BIB-Z%C3%BCrich-Oerlikon%2C_Hallenstadion-LBS_H1-014948.tif/lossy-page1-1280px-ETH-BIB-Z%C3%BCrich-Oerlikon%2C_Hallenstadion-LBS_H1-014948.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Z%C3%BCrich-Oerlikon,_Hallenstadion-LBS_H1-014948.tif",
+   "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q51777707\" class=\"extiw\" title=\"d:Q51777707\"><span title=\"Swiss photographer (1910-1996)\">Werner Friedli</span></a></bdi>",
+   "license": "CC BY-SA 4.0",
+   "date": "19 May 1953<div style=\"display: none;\">date QS:P571,+1953-05-19T00:00:00Z/11</div>",
+   "desc": "<div class=\"description\">\nTiefgeflogen</div>"
+  },
+  "File:ETH-BIB-Zürich-Oerlikon, Hallenstadion-LBS H1-023754.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/ETH-BIB-Z%C3%BCrich-Oerlikon%2C_Hallenstadion-LBS_H1-023754.tif/lossy-page1-1280px-ETH-BIB-Z%C3%BCrich-Oerlikon%2C_Hallenstadion-LBS_H1-023754.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Z%C3%BCrich-Oerlikon,_Hallenstadion-LBS_H1-023754.tif",
+   "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q51777707\" class=\"extiw\" title=\"d:Q51777707\"><span title=\"Swiss photographer (1910-1996)\">Werner Friedli</span></a></bdi>",
+   "license": "CC BY-SA 4.0",
+   "date": "26 June 1963<div style=\"display: none;\">date QS:P571,+1963-06-26T00:00:00Z/11</div>",
+   "desc": "<div class=\"description\">\nTiefgeflogen</div>"
+  },
+  "File:ETH-BIB-Zürich-Oerlikon, Hallenstadion-LBS H1-026583.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/ETH-BIB-Z%C3%BCrich-Oerlikon%2C_Hallenstadion-LBS_H1-026583.tif/lossy-page1-1280px-ETH-BIB-Z%C3%BCrich-Oerlikon%2C_Hallenstadion-LBS_H1-026583.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Z%C3%BCrich-Oerlikon,_Hallenstadion-LBS_H1-026583.tif",
+   "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q51777707\" class=\"extiw\" title=\"d:Q51777707\"><span title=\"Swiss photographer (1910-1996)\">Werner Friedli</span></a></bdi>",
+   "license": "CC BY-SA 4.0",
+   "date": "16 August 1966<div style=\"display: none;\">date QS:P571,+1966-08-16T00:00:00Z/11</div>",
+   "desc": ""
+  },
+  "File:ETH-BIB-Zürich-Oerlikon, Hallenstadion-LBS H1-026584.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/ETH-BIB-Z%C3%BCrich-Oerlikon%2C_Hallenstadion-LBS_H1-026584.tif/lossy-page1-1280px-ETH-BIB-Z%C3%BCrich-Oerlikon%2C_Hallenstadion-LBS_H1-026584.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Z%C3%BCrich-Oerlikon,_Hallenstadion-LBS_H1-026584.tif",
+   "artist": "<bdi><a href=\"https://www.wikidata.org/wiki/Q51777707\" class=\"extiw\" title=\"d:Q51777707\"><span title=\"Swiss photographer (1910-1996)\">Werner Friedli</span></a></bdi>",
+   "license": "CC BY-SA 4.0",
+   "date": "16 August 1966<div style=\"display: none;\">date QS:P571,+1966-08-16T00:00:00Z/11</div>",
+   "desc": ""
+  },
+  "File:Greenbeats Percussion Entertainment.png": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Greenbeats_Percussion_Entertainment.png/1280px-Greenbeats_Percussion_Entertainment.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Greenbeats_Percussion_Entertainment.png",
+   "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:BW1955&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:BW1955 (page does not exist)\">BW1955</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2017-06-08",
+   "desc": "Die Band greenbeats bei einem Auftritt im Hallenstadion Zürich. Dieses Konzert fand im Rahmen der DJ Bobo Welttournee 2017 statt."
+  },
+  "File:Hallenstadion - Wallisellenstrasse 2011-03-15 15-21-06 ShiftN.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Hallenstadion_-_Wallisellenstrasse_2011-03-15_15-21-06_ShiftN.jpg/1280px-Hallenstadion_-_Wallisellenstrasse_2011-03-15_15-21-06_ShiftN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hallenstadion_-_Wallisellenstrasse_2011-03-15_15-21-06_ShiftN.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Roland_zh\" title=\"User:Roland zh\">Roland zh</a>",
+   "license": "CC BY-SA 3.0",
+   "date": "2011-03-15",
+   "desc": "<a href=\"//commons.wikimedia.org/wiki/Category:Hallenstadion\" title=\"Category:Hallenstadion\"><i>Hallenstadion</i></a> - <a href=\"//commons.wikimedia.org/wiki/Category:Messe_Z%C3%BCrich\" title=\"Category:Messe Zürich\"><i>Messe Zürich</i></a> in <a href=\"//commons.wikimedia.org/wiki/Category:Oerlikon\" "
+  },
+  "File:Hallenstadion - Wallisellenstrasse 2011-03-15 15-22-44 ShiftN.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Hallenstadion_-_Wallisellenstrasse_2011-03-15_15-22-44_ShiftN.jpg/1280px-Hallenstadion_-_Wallisellenstrasse_2011-03-15_15-22-44_ShiftN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hallenstadion_-_Wallisellenstrasse_2011-03-15_15-22-44_ShiftN.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Roland_zh\" title=\"User:Roland zh\">Roland zh</a>",
+   "license": "CC BY-SA 3.0",
+   "date": "2011-03-15",
+   "desc": "<a href=\"//commons.wikimedia.org/wiki/Category:Hallenstadion\" title=\"Category:Hallenstadion\"><i>Hallenstadion</i></a> - <a href=\"//commons.wikimedia.org/wiki/Category:Messe_Z%C3%BCrich\" title=\"Category:Messe Zürich\"><i>Messe Zürich</i></a> in <a href=\"//commons.wikimedia.org/wiki/Category:Oerlikon\" "
+  },
+  "File:Hallenstadion in Zurich Switzerland during the 2026 Swiss Cup artistic gymnastics competition.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Hallenstadion_in_Zurich_Switzerland_during_the_2026_Swiss_Cup_artistic_gymnastics_competition.jpg/1280px-Hallenstadion_in_Zurich_Switzerland_during_the_2026_Swiss_Cup_artistic_gymnastics_competition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hallenstadion_in_Zurich_Switzerland_during_the_2026_Swiss_Cup_artistic_gymnastics_competition.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Quejaytee\" title=\"User:Quejaytee\">Quejaytee</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2026-11-07 16:04:52",
+   "desc": "Hallenstadion in Zurich Switzerland during the 2026 Swiss Cup artistic gymnastics competition"
+  },
+  "File:Hallenstadion Raumproblem durch die Rennbahn.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Hallenstadion_Raumproblem_durch_die_Rennbahn.jpg/1280px-Hallenstadion_Raumproblem_durch_die_Rennbahn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hallenstadion_Raumproblem_durch_die_Rennbahn.jpg",
+   "artist": "Sonderegger, Christof",
+   "license": "CC BY-SA 4.0",
+   "date": "1970-02-13 05:40:02",
+   "desc": "The racecourse was a lot of lost space when the Hallenstadion was being used as a concert hall or on other eventsl"
+  },
+  "File:Hallenstadion und Air Gate Towers - panoramio.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Hallenstadion_und_Air_Gate_Towers_-_panoramio.jpg/1280px-Hallenstadion_und_Air_Gate_Towers_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hallenstadion_und_Air_Gate_Towers_-_panoramio.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161014090804/http://www.panoramio.com/user/1644129?with_photo_id=22493499\">Wa18</a>",
+   "license": "CC BY 3.0",
+   "date": "Taken on 16 May 2009",
+   "desc": "Hallenstadion und Air Gate Towers"
+  }
  },
- "Category:Dolder Kunsteisbahn": {
-  "error": "HTTP Error 429: Too Many Requests"
+ "Category:Bob Marley and the Wailing Wailers in Zürich in 1980": {
+  "File:6afroamericanos.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4c/6afroamericanos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:6afroamericanos.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Roblespepe\" title=\"User:Roblespepe\">Roblespepe</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2007",
+   "desc": "Seis afroamericanos: <a href=\"https://es.wikipedia.org/wiki/Martin_Luther_King\" class=\"extiw\" title=\"es:Martin Luther King\">Martin Luther King</a> (USA), <a href=\"https://es.wikipedia.org/wiki/Pel%C3%A9\" class=\"extiw\" title=\"es:Pelé\">Pelé</a> (Brasil), <a href=\"https://es.wikipedia.org/wiki/Edgar_Re"
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0001-0001.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0001-0001.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0001-0001.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0001-0001.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0001-0002.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0001-0002.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0001-0002.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0001-0002.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0001-0003.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0001-0003.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0001-0003.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0001-0003.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0001-0004.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0001-0004.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0001-0004.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0001-0004.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0001-0005.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0001-0005.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0001-0005.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0001-0005.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0001-0006.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0001-0006.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0001-0006.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0001-0006.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0001-0007.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0001-0007.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0001-0007.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0001-0007.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0002-0001.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0002-0001.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0002-0001.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0002-0001.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0003-0001.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0003-0001.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0003-0001.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0003-0001.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0003-0002.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0003-0002.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0003-0002.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0003-0002.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0003-0003.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0003-0003.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0003-0003.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0003-0003.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0003-0004.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0003-0004.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0003-0004.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0003-0004.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0003-0005.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0003-0005.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0003-0005.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0003-0005.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0003-0006.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0003-0006.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0003-0006.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0003-0006.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0003-0007.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0003-0007.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0003-0007.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0003-0007.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0004-0001.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0004-0001.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0004-0001.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0004-0001.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0004-0002.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0004-0002.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0004-0002.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0004-0002.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0004-0003.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0004-0003.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0004-0003.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0004-0003.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0004-0004.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0004-0004.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0004-0004.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0004-0004.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0004-0005 (cropped).tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0004-0005_%28cropped%29.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0004-0005_%28cropped%29.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0004-0005_(cropped).tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0004-0005.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0004-0005.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0004-0005.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0004-0005.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0005-0001.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0005-0001.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0005-0001.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0005-0001.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0005-0002.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0005-0002.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0005-0002.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0005-0002.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0005-0003.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0005-0003.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0005-0003.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0005-0003.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0005-0004.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0005-0004.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0005-0004.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0005-0004.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0005-0005.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0005-0005.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0005-0005.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0005-0005.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0005-0006.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0005-0006.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0005-0006.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0005-0006.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0006-0001.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0006-0001.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0006-0001.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0006-0001.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  },
+  "File:Bob Marley & The Wailing Wailers Zürich Com L29-0351-0006-0002.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0006-0002.tif/lossy-page1-1280px-Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0006-0002.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bob_Marley_%26_The_Wailing_Wailers_Z%C3%BCrich_Com_L29-0351-0006-0002.tif",
+   "artist": "<div class=\"fn value\">\nPatrick Lüthy</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "May 1980<div style=\"display: none;\">date QS:P571,+1980-05-00T00:00:00Z/10</div>",
+   "desc": "Bob Marley &amp; The Wailing Wailers, Zürich, Hallenstadion, Konzert. Erstes Konzert von Bob Marley in der Schweiz, 10'000 Besucherinnen und Besucher."
+  }
  },
- "Category:Kunsteisbahn Dolder": {
-  "error": "HTTP Error 429: Too Many Requests"
+ "Category:Rebel Heart Tour (Zürich)": {
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23491263684).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491263684%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491263684%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23491263684).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-13 00:44",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23491264164).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491264164%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491264164%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23491264164).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-13 00:44",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23491265024).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491265024%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491265024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23491265024).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-13 00:44",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23491268194).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491268194%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491268194%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23491268194).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-13 00:38",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23491277534).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491277534%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491277534%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23491277534).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-13 00:14",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23491277854).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491277854%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491277854%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23491277854).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-13 00:14",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23491279914).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491279914%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491279914%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23491279914).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-13 00:07",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23491282044).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491282044%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491282044%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23491282044).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-12 23:58",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23491285984).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491285984%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491285984%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23491285984).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-12 23:49",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23491288534).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491288534%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491288534%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23491288534).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-12 23:47",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23491290834).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491290834%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491290834%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23491290834).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-12 23:44",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23491292534).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491292534%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491292534%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23491292534).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-12 23:43",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23491303254).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491303254%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491303254%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23491303254).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-12 23:22",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23491305924).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491305924%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491305924%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23491305924).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-12 23:17",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23491308154).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491308154%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491308154%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23491308154).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-12 23:15",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23491308844).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491308844%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491308844%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23491308844).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-12 23:14",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23491315184).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491315184%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491315184%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23491315184).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-12 23:04",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23491324464).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491324464%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491324464%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23491324464).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-12 22:51",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23491328264).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491328264%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491328264%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23491328264).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-12 22:41",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23491331244).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491331244%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491331244%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23491331244).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-12 22:35",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23491331404).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491331404%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823491331404%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23491331404).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-12 22:35",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23492690573).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823492690573%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823492690573%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23492690573).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-13 00:46",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23492691873).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823492691873%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823492691873%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23492691873).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-13 00:45",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23492697043).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823492697043%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823492697043%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23492697043).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-13 00:43",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23492697983).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823492697983%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823492697983%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23492697983).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-13 00:37",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23492700293).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823492700293%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823492700293%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23492700293).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-13 00:32",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23492700983).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823492700983%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823492700983%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23492700983).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-13 00:27",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23492705283).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823492705283%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823492705283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23492705283).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-13 00:17",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23492706883).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823492706883%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823492706883%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23492706883).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-13 00:14",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  },
+  "File:Madonna - Rebel Heart Tour 2015 - Zurich (23492710623).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823492710623%29.jpg/1280px-Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_%2823492710623%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Madonna_-_Rebel_Heart_Tour_2015_-_Zurich_(23492710623).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9378107@N04\">chrisweger</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-12-13 00:00",
+   "desc": "Madonna - Rebel Heart Tour 2015 - Zurich"
+  }
  },
+ "Category:Sechstagerennen Zürich": {
+  "File:Antonio Tauler Sixdays Zürich 2008.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/73/Antonio_Tauler_Sixdays_Z%C3%BCrich_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonio_Tauler_Sixdays_Z%C3%BCrich_2008.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/66535111@N00\">tetedelacourse</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2007-12-31 02:12",
+   "desc": "Toni Tauler, Sixdays Zürich 2007-2008"
+  },
+  "File:Danny Stam Sixdays Zürich 2007-2008.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Danny_Stam_Sixdays_Z%C3%BCrich_2007-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Danny_Stam_Sixdays_Z%C3%BCrich_2007-2008.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/66535111@N00\">tetedelacourse</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2007-12-31 02:18",
+   "desc": "Danny Stam, Sixdays Zürich 2007-2008"
+  },
+  "File:Grégory Rast Sixdays Zürich 2007-2008.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Gr%C3%A9gory_Rast_Sixdays_Z%C3%BCrich_2007-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Gr%C3%A9gory_Rast_Sixdays_Z%C3%BCrich_2007-2008.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/66535111@N00\">tetedelacourse</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2007-12-31 02:17",
+   "desc": "Grégory Rast, Sixdays Zürich 2007-2008"
+  },
+  "File:Iljo Keisse Robert Bartko Sixdays Zürich 2007-2008.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Iljo_Keisse_Robert_Bartko_Sixdays_Z%C3%BCrich_2007-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Iljo_Keisse_Robert_Bartko_Sixdays_Z%C3%BCrich_2007-2008.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/66535111@N00\">tetedelacourse</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2007-12-31 02:13",
+   "desc": "Iljo Keisse &amp; Robert Bartko, Sixdays Zürich 2007-2008"
+  },
+  "File:Iljo Keisse Sixdays Zürich 2007-2008.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/76/Iljo_Keisse_Sixdays_Z%C3%BCrich_2007-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Iljo_Keisse_Sixdays_Z%C3%BCrich_2007-2008.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/66535111@N00\">tetedelacourse</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2007-12-31 02:13",
+   "desc": "Iljo Keisse, Sixdays Zürich 2007-2008"
+  },
+  "File:Marvulli - Zürich Sixdays 2009.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/49/Marvulli_-_Z%C3%BCrich_Sixdays_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Marvulli_-_Z%C3%BCrich_Sixdays_2009.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/38323244@N00\">_becaro_</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2009-12-20 18:32",
+   "desc": "Franco Marvulli. Bycicle racer. Olympic Silver Medallist, World Champion. In Zürich 2009, he won his 28. sixday race."
+  },
+  "File:Rafał Ratajczyk Sixdays Zürich 2007-2008 (cropped).jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Rafa%C5%82_Ratajczyk_Sixdays_Z%C3%BCrich_2007-2008_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafa%C5%82_Ratajczyk_Sixdays_Z%C3%BCrich_2007-2008_(cropped).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/66535111@N00\">tetedelacourse</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2007-08-12 02:19",
+   "desc": "Rafał Ratajczyk, Sixdays Zürich 2007-2008"
+  },
+  "File:Rafał Ratajczyk Sixdays Zürich 2007-2008.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/07/Rafa%C5%82_Ratajczyk_Sixdays_Z%C3%BCrich_2007-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafa%C5%82_Ratajczyk_Sixdays_Z%C3%BCrich_2007-2008.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/66535111@N00\">tetedelacourse</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2007-08-12 02:19",
+   "desc": "Rafał Ratajczyk, Sixdays Zürich 2007-2008"
+  },
+  "File:Sechstagerennen 1966.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Sechstagerennen_1966.jpg/1280px-Sechstagerennen_1966.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Sechstagerennen_1966.jpg",
+   "artist": "Comet Photo AG (Zürich)",
+   "license": "CC BY-SA 4.0",
+   "date": "1970-02-13 05:40:01",
+   "desc": "Six Days at  Zurich Hallenstadion"
+  },
+  "File:Sechstagerennen Zürich 1966 Com LC0028-012.tif": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Sechstagerennen_Z%C3%BCrich_1966_Com_LC0028-012.tif/lossy-page1-1280px-Sechstagerennen_Z%C3%BCrich_1966_Com_LC0028-012.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Sechstagerennen_Z%C3%BCrich_1966_Com_LC0028-012.tif",
+   "artist": "<div class=\"fn value\">\nComet Photo AG (Zürich)</div>",
+   "license": "CC BY-SA 4.0",
+   "date": "1966<div style=\"display: none;\">date QS:P571,+1966-00-00T00:00:00Z/9</div>",
+   "desc": "Sechstagerennen im Hallenstadion Zürich-Oerlikon, 1966. Ruedi Walter am Verpflegungsstand und dahinter Inigo Gallo"
+  },
+  "File:Sixdays Zürich 2007-2008.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Sixdays_Z%C3%BCrich_2007-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Sixdays_Z%C3%BCrich_2007-2008.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/66535111@N00\">tetedelacourse</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2007-12-31 02:27",
+   "desc": "Sixdays Zürich 2007-2008"
+  },
+  "File:Sixdays Zürich-62.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/14/Sixdays_Z%C3%BCrich-62.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Sixdays_Z%C3%BCrich-62.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/66535111@N00\">tetedelacourse</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2007-12-31 02:29:37",
+   "desc": "Bruno Risi während des Zürcher Sechstagerennens 2007."
+  },
+  "File:Sixdays Zürich-75.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Sixdays_Z%C3%BCrich-75.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Sixdays_Z%C3%BCrich-75.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/66535111@N00\">tetedelacourse</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2007-12-31 02:33",
+   "desc": "Sixdays Zürich 2007"
+  },
+  "File:Sixdays Zürich-76.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Sixdays_Z%C3%BCrich-76.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Sixdays_Z%C3%BCrich-76.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/66535111@N00\">tetedelacourse</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2007-12-31 02:33",
+   "desc": "Sixdays Zürich-76"
+  },
+  "File:Stefan Löffler, Sixdays Zürich 2007-2008.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/34/Stefan_L%C3%B6ffler%2C_Sixdays_Z%C3%BCrich_2007-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Stefan_L%C3%B6ffler,_Sixdays_Z%C3%BCrich_2007-2008.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/66535111@N00\">tetedelacourse</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2007-12-31 02:27",
+   "desc": "Stefan Löffler, Sixdays Zürich 2007-2008"
+  },
+  "File:Toni Tauler Sixdays Zürich 2007-2008.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Toni_Tauler_Sixdays_Z%C3%BCrich_2007-2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Toni_Tauler_Sixdays_Z%C3%BCrich_2007-2008.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/66535111@N00\">tetedelacourse</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2007-12-31 02:12",
+   "desc": "Toni Tauler, Sixdays Zürich 2007-2008"
+  }
+ },
+ "Category:Swiss Life Arena": {
+  "File:IIHF World Championships 2026 in Zürich 23 09 15 145000.jpeg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_15_145000.jpeg/1280px-IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_15_145000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_15_145000.jpeg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2026-05-22 22:35:42",
+   "desc": "<p>IIHF World Championships 2026: Great Britain vs Finland at Swiss Life Arena in Zürich\n</p>\n<table class=\"wikitable\" style=\"margin:0; padding:0; width:100%;\">\n<tbody><tr><td width=\"50px\" style=\"border:0px;\"><div class=\"wpImageAnnotatorControl wpImageAnnotatorOff\"><span typeof=\"mw:File\"><span><img "
+  },
+  "File:IIHF World Championships 2026 in Zürich 23 09 18 251000.jpeg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_18_251000.jpeg/1280px-IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_18_251000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_18_251000.jpeg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2026-05-22 20:19:21",
+   "desc": "<p>IIHF World Championships 2026: Great Britain vs Finland at Swiss Life Arena in Zürich\n</p>\n<table class=\"wikitable\" style=\"margin:0; padding:0; width:100%;\">\n<tbody><tr><td width=\"50px\" style=\"border:0px;\"><div class=\"wpImageAnnotatorControl wpImageAnnotatorOff\"><span typeof=\"mw:File\"><span><img "
+  },
+  "File:IIHF World Championships 2026 in Zürich 23 09 20 540000.jpeg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_20_540000.jpeg/1280px-IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_20_540000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_20_540000.jpeg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2026-05-22 20:17:43",
+   "desc": "IIHF World Championships 2026: Great Britain vs Finland at Swiss Life Arena in Zürich"
+  },
+  "File:IIHF World Championships 2026 in Zürich 23 09 22 951000.jpeg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_22_951000.jpeg/1280px-IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_22_951000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_22_951000.jpeg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2026-05-22 20:02:29",
+   "desc": "IIHF World Championships 2026 Great Britain vs Finland at Swiss Life Arena in Zürich"
+  },
+  "File:IIHF World Championships 2026 in Zürich 23 09 25 668000.jpeg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_25_668000.jpeg/1280px-IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_25_668000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_25_668000.jpeg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2026-05-22 19:55:53",
+   "desc": "IIHF World Championships 2026 – entrance to the arena before the game Great Britain vs Finland at Swiss Life Arena in Zürich"
+  },
+  "File:IIHF World Championships 2026 in Zürich 23 09 27 739000.jpeg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_27_739000.jpeg/1280px-IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_27_739000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_27_739000.jpeg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2026-05-22 19:51:05",
+   "desc": "IIHF World Championships 2026 – road from the fan zone to Swiss Life Arena in Zürich"
+  },
+  "File:IIHF World Championships 2026 in Zürich 23 09 30 505000.jpeg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_30_505000.jpeg/1280px-IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_30_505000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_30_505000.jpeg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2026-05-22 19:50:47",
+   "desc": "IIHF World Championships 2026 – road from the fan zone to Swiss Life Arena in Zürich"
+  },
+  "File:IIHF World Championships 2026 in Zürich 23 09 33 177000.jpeg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_33_177000.jpeg/1280px-IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_33_177000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_33_177000.jpeg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2026-05-22 18:46:17",
+   "desc": "IIHF World Championships 2026 – entrance to the arena before the game Great Britain vs Finland at Swiss Life Arena in Zürich"
+  },
+  "File:IIHF World Championships 2026 in Zürich 23 09 35 293000.jpeg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_35_293000.jpeg/1280px-IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_35_293000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:IIHF_World_Championships_2026_in_Z%C3%BCrich_23_09_35_293000.jpeg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2026-05-22 18:46:14",
+   "desc": "IIHF World Championships 2026 – entrance to the arena before the game Great Britain vs Finland at Swiss Life Arena in Zürich"
+  },
+  "File:SWISS ARENA 20221002 16987.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/SWISS_ARENA_20221002_16987.jpg/1280px-SWISS_ARENA_20221002_16987.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:SWISS_ARENA_20221002_16987.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Zsclions.ch&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Zsclions.ch (page does not exist)\">Zsclions.ch</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-10-02 14:29:19",
+   "desc": "Rundgang durch die neue Swiss Arena der ZSC Lios, am Sonntag, 02. Oktober 2022, in Zuerich. (Melanie Duchene)"
+  },
+  "File:Swiss Life Arena 2022 13 51 48 016000.jpeg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Swiss_Life_Arena_2022_13_51_48_016000.jpeg/1280px-Swiss_Life_Arena_2022_13_51_48_016000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_2022_13_51_48_016000.jpeg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-06 12:24:37",
+   "desc": "Swiss Life Arena completed 2022 Südwest-Seite"
+  },
+  "File:Swiss Life Arena 2022.11.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Swiss_Life_Arena_2022.11.jpg/1280px-Swiss_Life_Arena_2022.11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_2022.11.jpg",
+   "artist": "<a href=\"https://de.wikipedia.org/wiki/Benutzer:Tschubby\" class=\"extiw\" title=\"de:Benutzer:Tschubby\">Tschubby</a>",
+   "license": "CC BY-SA 3.0",
+   "date": "2022-11-23",
+   "desc": "Swiss Life Arena"
+  },
+  "File:Swiss Life Arena 2022.jpeg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Swiss_Life_Arena_2022.jpeg/1280px-Swiss_Life_Arena_2022.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_2022.jpeg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-06 12:25:09",
+   "desc": "Swiss Life Arena completed 2022 Südwest-Seite"
+  },
+  "File:Swiss Life Arena Altstetten.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Swiss_Life_Arena_Altstetten.jpg/1280px-Swiss_Life_Arena_Altstetten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_Altstetten.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Paebi\" title=\"User:Paebi\">Paebi</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-08-11",
+   "desc": "Swiss Life Arena, Zürich-Altstetten, Schweiz"
+  },
+  "File:Swiss Life Arena Baustelle Oktober 2021 00 03 21 188000 (cropped).jpeg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Swiss_Life_Arena_Baustelle_Oktober_2021_00_03_21_188000_%28cropped%29.jpeg/1280px-Swiss_Life_Arena_Baustelle_Oktober_2021_00_03_21_188000_%28cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_Baustelle_Oktober_2021_00_03_21_188000_(cropped).jpeg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2021-10-16 15:33:03",
+   "desc": "EnSwiss Life Arena, new hockey arena in Zurich, under construction in October 2021"
+  },
+  "File:Swiss Life Arena Baustelle Oktober 2021 00 03 21 188000.jpeg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Swiss_Life_Arena_Baustelle_Oktober_2021_00_03_21_188000.jpeg/1280px-Swiss_Life_Arena_Baustelle_Oktober_2021_00_03_21_188000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_Baustelle_Oktober_2021_00_03_21_188000.jpeg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2021-10-16 15:33:03",
+   "desc": "EnSwiss Life Arena, new hockey arena in Zurich, under construction in October 2021"
+  },
+  "File:Swiss Life Arena Baustelle Oktober 2021.jpeg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Swiss_Life_Arena_Baustelle_Oktober_2021.jpeg/1280px-Swiss_Life_Arena_Baustelle_Oktober_2021.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_Baustelle_Oktober_2021.jpeg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2021-10-16 15:33:04",
+   "desc": "EnSwiss Life Arena, new hockey arena in Zurich, under construction in October 2021"
+  },
+  "File:Swiss Life Arena HAL 011662.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Swiss_Life_Arena_HAL_011662.jpg/1280px-Swiss_Life_Arena_HAL_011662.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_HAL_011662.jpg",
+   "artist": "<p>Bildcode:\nHAL_011662 \nTitel:\nVulkanstrasse 130 \nOrt:\nZürich \nStadtquartier:\nAltstetten \nDatierung:\n2020 \nFotografIn:\nHaller Juliet \nLizenz:\nCreative commons BY SA 4.0 \nNutzung:\nDownload und Nutzung frei \nBildnachweis:\nBaugeschichtliches Archiv und FotografIn, falls bekannt \nBaujahr_1:\n2015-2022 \nObjektname_1:\nEishockeystadion Swiss Life Arena \nArchitektIn_1:\nCaruso St John Architects, Zürich \nBauherrschaft_1:\n</p>\nZSC Lions Arena Immobilien AG",
+   "license": "CC BY-SA 4.0",
+   "date": "2020-09-16 16:06:51",
+   "desc": "Eishockeystadion Swiss Life Arena, Zürich-Altstetten, Schweiz"
+  },
+  "File:Swiss Life Arena HAL 011668.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Swiss_Life_Arena_HAL_011668.jpg/1280px-Swiss_Life_Arena_HAL_011668.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_HAL_011668.jpg",
+   "artist": "<p>Bildcode:\nHAL_011668 \nTitel:\nVulkanstrasse 130 \nOrt:\nZürich \nStadtquartier:\nAltstetten \nDatierung:\n2020 \nFotografIn:\nHaller Juliet \nLizenz:\nCreative commons BY SA 4.0 \nNutzung:\nDownload und Nutzung frei \nBildnachweis:\nBaugeschichtliches Archiv und FotografIn, falls bekannt \nBaujahr_1:\n2015-2022 \nObjektname_1:\nEishockeystadion Swiss Life Arena \nArchitektIn_1:\nCaruso St John Architects, Zürich \nBauherrschaft_1:\n</p>\nZSC Lions Arena Immobilien AG",
+   "license": "CC BY-SA 4.0",
+   "date": "2020-09-16 16:07:11",
+   "desc": "Eishockeystadion Swiss Life Arena, Zürich-Altstetten, Schweiz"
+  },
+  "File:Swiss Life Arena in Zurich Jan 2026 DSC01205.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Swiss_Life_Arena_in_Zurich_Jan_2026_DSC01205.jpg/1280px-Swiss_Life_Arena_in_Zurich_Jan_2026_DSC01205.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_in_Zurich_Jan_2026_DSC01205.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Skyscraper2010\" title=\"User:Skyscraper2010\">Peter Arnold</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2026-01-31 17:48:57",
+   "desc": "Swiss Life Arena in Zurich, Jan 2026 ."
+  },
+  "File:Swiss Life Arena in Zurich Jan 2026 DSC01210.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Swiss_Life_Arena_in_Zurich_Jan_2026_DSC01210.jpg/1280px-Swiss_Life_Arena_in_Zurich_Jan_2026_DSC01210.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_in_Zurich_Jan_2026_DSC01210.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Skyscraper2010\" title=\"User:Skyscraper2010\">Peter Arnold</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2026-01-31 17:49:45",
+   "desc": "Swiss Life Arena in Zurich, Jan 2026 . Venue of the 2026 IIHF Ice Hockey World Championship. The tournament will be played in Swiss Life Arena, Zurich and BCF Arena, Fribourg"
+  },
+  "File:Swiss Life Arena in Zurich Jan 2026 DSC01223.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Swiss_Life_Arena_in_Zurich_Jan_2026_DSC01223.jpg/1280px-Swiss_Life_Arena_in_Zurich_Jan_2026_DSC01223.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_in_Zurich_Jan_2026_DSC01223.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Skyscraper2010\" title=\"User:Skyscraper2010\">Peter Arnold</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2026-01-31 17:51:25",
+   "desc": "Swiss Life Arena in Zurich, Jan 2026 . Venue of the 2026 IIHF Ice Hockey World Championship."
+  },
+  "File:Swiss Life Arena in Zurich Jan 2026 DSC01982.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Swiss_Life_Arena_in_Zurich_Jan_2026_DSC01982.jpg/1280px-Swiss_Life_Arena_in_Zurich_Jan_2026_DSC01982.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_in_Zurich_Jan_2026_DSC01982.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Skyscraper2010\" title=\"User:Skyscraper2010\">Peter Arnold</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2026-01-31 20:09:27",
+   "desc": "Ice hockey in the Swiss National League: The ZSC Lions are playing against EV Zug on 31 January 2026 at the Swiss Life Arena."
+  },
+  "File:Swiss Life Arena in Zurich Jan 2026 DSC02106.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Swiss_Life_Arena_in_Zurich_Jan_2026_DSC02106.jpg/1280px-Swiss_Life_Arena_in_Zurich_Jan_2026_DSC02106.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_in_Zurich_Jan_2026_DSC02106.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Skyscraper2010\" title=\"User:Skyscraper2010\">Peter Arnold</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2026-01-31 21:11:55",
+   "desc": "Swiss Life Arena in Zurich, Jan 2026 . Venue of the 2026 IIHF Ice Hockey World Championship."
+  },
+  "File:Swiss Life Arena in Zurich Jan 2026 DSC02117.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Swiss_Life_Arena_in_Zurich_Jan_2026_DSC02117.jpg/1280px-Swiss_Life_Arena_in_Zurich_Jan_2026_DSC02117.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_in_Zurich_Jan_2026_DSC02117.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Skyscraper2010\" title=\"User:Skyscraper2010\">Skyscraper2010</a>",
+   "license": "CC0",
+   "date": "2026-01-31 21:13:37",
+   "desc": "Exterior view by night: Swiss Life Arena in Zurich, Jan 2026 . Venue of the 2026 IIHF Ice Hockey World Championship. The tournament will be played in Swiss Life Arena, Zurich and BCF Arena, Fribourg"
+  },
+  "File:Swiss Life Arena in Zurich Jan 2026 DSC02119.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Swiss_Life_Arena_in_Zurich_Jan_2026_DSC02119.jpg/1280px-Swiss_Life_Arena_in_Zurich_Jan_2026_DSC02119.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_in_Zurich_Jan_2026_DSC02119.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Skyscraper2010\" title=\"User:Skyscraper2010\">Skyscraper2010</a>",
+   "license": "CC0",
+   "date": "2026-01-31 21:15:56",
+   "desc": "Outside view of the arena by night: Swiss Life Arena in Zurich, Jan 2026 . Venue of the 2026 IIHF Ice Hockey World Championship. The tournament will be played in Swiss Life Arena, Zurich and BCF Arena, Fribourg"
+  },
+  "File:Swiss Life Arena in Zurich Jan 2026 DSC02160.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Swiss_Life_Arena_in_Zurich_Jan_2026_DSC02160.jpg/1280px-Swiss_Life_Arena_in_Zurich_Jan_2026_DSC02160.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_in_Zurich_Jan_2026_DSC02160.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Skyscraper2010\" title=\"User:Skyscraper2010\">Peter Arnold</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2026-01-31 21:22:56",
+   "desc": "The ZSC Lions are playing against EV Zug on 31 January 2026 at the Swiss Life Arena."
+  },
+  "File:Swiss Life Arena in Zurich Jan 2026 DSC03539.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Swiss_Life_Arena_in_Zurich_Jan_2026_DSC03539.jpg/1280px-Swiss_Life_Arena_in_Zurich_Jan_2026_DSC03539.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_in_Zurich_Jan_2026_DSC03539.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Skyscraper2010\" title=\"User:Skyscraper2010\">Skyscraper2010</a>",
+   "license": "CC0",
+   "date": "2026-01-31 20:39:10",
+   "desc": "Swiss Life Arena in Zurich, Jan 2026."
+  },
+  "File:Swiss Life Arena in Zurich Jan 2026 DSC03710.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Swiss_Life_Arena_in_Zurich_Jan_2026_DSC03710.jpg/1280px-Swiss_Life_Arena_in_Zurich_Jan_2026_DSC03710.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_in_Zurich_Jan_2026_DSC03710.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Skyscraper2010\" title=\"User:Skyscraper2010\">Skyscraper2010</a>",
+   "license": "CC0",
+   "date": "2026-01-31 20:45:51",
+   "desc": "Swiss Life Arena in Zurich: Venue of the 2026 IIHF Ice Hockey World Championship. The tournament will be played in Swiss Life Arena, Zurich and BCF Arena, Fribourg"
+  },
+  "File:Swiss-Life-Arena (Zurich, SUI) 2022.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Swiss-Life-Arena_%28Zurich%2C_SUI%29_2022.jpg/1280px-Swiss-Life-Arena_%28Zurich%2C_SUI%29_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss-Life-Arena_(Zurich,_SUI)_2022.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY 4.0",
+   "date": "2022-03-03",
+   "desc": "Swiss Life Arena in Zurich under construction"
+  },
+  "File:Swiss-Life-Arena-Mar2022.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Swiss-Life-Arena-Mar2022.jpg/1280px-Swiss-Life-Arena-Mar2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss-Life-Arena-Mar2022.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY 4.0",
+   "date": "2022-03-03",
+   "desc": "Swiss Life Arena in Zurich under construction"
+  },
+  "File:The back straight of the Swiss Life Arena during a National League match between the ZSC Lions and SC Bern.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/The_back_straight_of_the_Swiss_Life_Arena_during_a_National_League_match_between_the_ZSC_Lions_and_SC_Bern.jpg/1280px-The_back_straight_of_the_Swiss_Life_Arena_during_a_National_League_match_between_the_ZSC_Lions_and_SC_Bern.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:The_back_straight_of_the_Swiss_Life_Arena_during_a_National_League_match_between_the_ZSC_Lions_and_SC_Bern.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Vincenzo.togni&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Vincenzo.togni (page does not exist)\">Vincenzo.togni</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-12-02",
+   "desc": "The back straight of the Swiss Life Arena during a National League match between the ZSC Lions and SC Bern."
+  },
+  "File:Vulkanstrasse Zürich-Altstetten.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Vulkanstrasse_Z%C3%BCrich-Altstetten.jpg/1280px-Vulkanstrasse_Z%C3%BCrich-Altstetten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Vulkanstrasse_Z%C3%BCrich-Altstetten.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Paebi\" title=\"User:Paebi\">Paebi</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-08-13",
+   "desc": "Vulkanstrasse, Zürich-Altstetten, Schweiz"
+  }
+ },
+ "Category:IFF World Floorball Championship 2022 Men": {
+  "File:2022 Men's World Floorball Championships Countries.svg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/2022_Men%27s_World_Floorball_Championships_Countries.svg/1280px-2022_Men%27s_World_Floorball_Championships_Countries.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2022_Men%27s_World_Floorball_Championships_Countries.svg",
+   "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Prikryl&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Prikryl (page does not exist)\">Prikryl</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-06-03",
+   "desc": "Map of countries that will participate in 2022 Men's World Floorball Championships"
+  },
+  "File:AXA-Arena on a rainy November day.jpeg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/AXA-Arena_on_a_rainy_November_day.jpeg/1280px-AXA-Arena_on_a_rainy_November_day.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:AXA-Arena_on_a_rainy_November_day.jpeg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-09 15:22:23",
+   "desc": "AXA-Arena, sports hall in Winterthur, Switzerland, on a rainy November day – main entrance and central square of the campus – picture taken during IFF Floorball World Championships 2022"
+  },
+  "File:IFF Floorball Championship 2022 CZE vs LVA 16 18 13 821000.jpeg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/IFF_Floorball_Championship_2022_CZE_vs_LVA_16_18_13_821000.jpeg/1280px-IFF_Floorball_Championship_2022_CZE_vs_LVA_16_18_13_821000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:IFF_Floorball_Championship_2022_CZE_vs_LVA_16_18_13_821000.jpeg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-05 15:59:25",
+   "desc": "Zürich, Schweiz, November 2022"
+  },
+  "File:IFF Floorball Championship 2022 CZE vs LVA 16 18 17 326000.jpeg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/IFF_Floorball_Championship_2022_CZE_vs_LVA_16_18_17_326000.jpeg/1280px-IFF_Floorball_Championship_2022_CZE_vs_LVA_16_18_17_326000.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:IFF_Floorball_Championship_2022_CZE_vs_LVA_16_18_17_326000.jpeg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-05 15:59:22",
+   "desc": "Swiss Life Arenam, Zürich, Schweiz, November 2022 während der Unihockey-WM"
+  },
+  "File:IFF Floorball Championship 2022 CZE vs LVA.jpeg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/IFF_Floorball_Championship_2022_CZE_vs_LVA.jpeg/1280px-IFF_Floorball_Championship_2022_CZE_vs_LVA.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:IFF_Floorball_Championship_2022_CZE_vs_LVA.jpeg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-05 15:59:27",
+   "desc": "IFF Floorball World Championships 2022 at Swiss Life Arena, Zurich, Switzerland"
+  },
+  "File:Swiss Life Arena IFF Floorball Championship 2022 01.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Swiss_Life_Arena_IFF_Floorball_Championship_2022_01.jpg/1280px-Swiss_Life_Arena_IFF_Floorball_Championship_2022_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_IFF_Floorball_Championship_2022_01.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-06 13:31:01",
+   "desc": "Swiss Life Arena in Zurich during IFF Floorball Championships 2022"
+  },
+  "File:Swiss Life Arena IFF Floorball Championship 2022 02.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Swiss_Life_Arena_IFF_Floorball_Championship_2022_02.jpg/1280px-Swiss_Life_Arena_IFF_Floorball_Championship_2022_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_IFF_Floorball_Championship_2022_02.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-06 13:31:53",
+   "desc": "Swiss Life Arena in Zurich during IFF Floorball Championships 2022"
+  },
+  "File:Swiss Life Arena IFF Floorball Championship 2022 03.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Swiss_Life_Arena_IFF_Floorball_Championship_2022_03.jpg/1280px-Swiss_Life_Arena_IFF_Floorball_Championship_2022_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_IFF_Floorball_Championship_2022_03.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-06 13:32:06",
+   "desc": "Swiss Life Arena in Zurich during IFF Floorball Championships 2022"
+  },
+  "File:Swiss Life Arena IFF Floorball Championship 2022 04.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Swiss_Life_Arena_IFF_Floorball_Championship_2022_04.jpg/1280px-Swiss_Life_Arena_IFF_Floorball_Championship_2022_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_IFF_Floorball_Championship_2022_04.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-06 13:34:13",
+   "desc": "Swiss Life Arena in Zurich during IFF Floorball Championships 2022"
+  },
+  "File:Swiss Life Arena IFF Floorball Championship 2022 05.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Swiss_Life_Arena_IFF_Floorball_Championship_2022_05.jpg/1280px-Swiss_Life_Arena_IFF_Floorball_Championship_2022_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_IFF_Floorball_Championship_2022_05.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-06 13:34:20",
+   "desc": "Swiss Life Arena in Zurich during IFF Floorball Championships 2022"
+  },
+  "File:Swiss Life Arena IFF Floorball Championship 2022 06.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Swiss_Life_Arena_IFF_Floorball_Championship_2022_06.jpg/1280px-Swiss_Life_Arena_IFF_Floorball_Championship_2022_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_IFF_Floorball_Championship_2022_06.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-06 13:34:25",
+   "desc": "Swiss Life Arena in Zurich during IFF Floorball Championships 2022"
+  },
+  "File:Swiss Life Arena IFF Floorball Championship 2022 07.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Swiss_Life_Arena_IFF_Floorball_Championship_2022_07.jpg/1280px-Swiss_Life_Arena_IFF_Floorball_Championship_2022_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_Life_Arena_IFF_Floorball_Championship_2022_07.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-06 13:34:30",
+   "desc": "Swiss Life Arena in Zurich during IFF Floorball Championships 2022"
+  },
+  "File:Tlačová konferencia pred MS, 2.11.2022-29 (cropped).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Tla%C4%8Dov%C3%A1_konferencia_pred_MS%2C_2.11.2022-29_%28cropped%29.jpg/1280px-Tla%C4%8Dov%C3%A1_konferencia_pred_MS%2C_2.11.2022-29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Tla%C4%8Dov%C3%A1_konferencia_pred_MS,_2.11.2022-29_(cropped).jpg",
+   "artist": "Slovenský zväz florbalu",
+   "license": "CC BY 2.0",
+   "date": "2022-11-02",
+   "desc": "Radomir Mrazek Coach of Slovak Floorball National Team before WFC 2022"
+  },
+  "File:Tlačová konferencia pred MS, 2.11.2022-29.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Tla%C4%8Dov%C3%A1_konferencia_pred_MS%2C_2.11.2022-29.jpg/1280px-Tla%C4%8Dov%C3%A1_konferencia_pred_MS%2C_2.11.2022-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Tla%C4%8Dov%C3%A1_konferencia_pred_MS,_2.11.2022-29.jpg",
+   "artist": "Slovenský zväz florbalu",
+   "license": "CC BY 2.0",
+   "date": "2022-11-02",
+   "desc": "Radomir Mrazek Coach of Slovak Floorball National Team before WFC 2022"
+  },
+  "File:WFC2022 Czech Republic vs Latvia 08.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/WFC2022_Czech_Republic_vs_Latvia_08.jpg/1280px-WFC2022_Czech_Republic_vs_Latvia_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:WFC2022_Czech_Republic_vs_Latvia_08.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-05 13:59:09",
+   "desc": "IFF Floorball Championship 2022 Czech Republic vs Latvia"
+  },
+  "File:WFC2022 Czech Republic vs Latvia 17.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/WFC2022_Czech_Republic_vs_Latvia_17.jpg/1280px-WFC2022_Czech_Republic_vs_Latvia_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:WFC2022_Czech_Republic_vs_Latvia_17.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-05 14:04:06",
+   "desc": "IFF Floorball Championship 2022 Czech Republic vs Latvia"
+  },
+  "File:WFC2022 Czech Republic vs Latvia 18.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/WFC2022_Czech_Republic_vs_Latvia_18.jpg/1280px-WFC2022_Czech_Republic_vs_Latvia_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:WFC2022_Czech_Republic_vs_Latvia_18.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-05 14:04:27",
+   "desc": "IFF Floorball Championship 2022 Czech Republic vs Latvia"
+  },
+  "File:WFC2022 Czech Republic vs Latvia 93.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/WFC2022_Czech_Republic_vs_Latvia_93.jpg/1280px-WFC2022_Czech_Republic_vs_Latvia_93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:WFC2022_Czech_Republic_vs_Latvia_93.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-05 16:01:30",
+   "desc": "IFF Floorball Championship 2022 Czech Republic vs Latvia"
+  },
+  "File:WFC2022 Czech Republic vs Latvia 94.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/WFC2022_Czech_Republic_vs_Latvia_94.jpg/1280px-WFC2022_Czech_Republic_vs_Latvia_94.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:WFC2022_Czech_Republic_vs_Latvia_94.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-05 16:01:56",
+   "desc": "IFF Floorball Championship 2022 Czech Republic vs Latvia"
+  },
+  "File:WFC2022 Czech Republic vs Latvia B 01.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/WFC2022_Czech_Republic_vs_Latvia_B_01.jpg/1280px-WFC2022_Czech_Republic_vs_Latvia_B_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:WFC2022_Czech_Republic_vs_Latvia_B_01.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-05 16:01:45",
+   "desc": "IFF Floorball Championship 2022 Czech Republic vs Latvia"
+  },
+  "File:WFC2022 Finland vs Switzerland B 13.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/WFC2022_Finland_vs_Switzerland_B_13.jpg/1280px-WFC2022_Finland_vs_Switzerland_B_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:WFC2022_Finland_vs_Switzerland_B_13.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-06 14:51:08",
+   "desc": "IFF Floorball Championship 2022 Finland vs Switzerland"
+  },
+  "File:WFC2022 Finland vs Switzerland B 19.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/WFC2022_Finland_vs_Switzerland_B_19.jpg/1280px-WFC2022_Finland_vs_Switzerland_B_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:WFC2022_Finland_vs_Switzerland_B_19.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-06 14:52:35",
+   "desc": "IFF Floorball Championship 2022 Finland vs Switzerland"
+  },
+  "File:WFC2022 Latvia vs Germany 01.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/WFC2022_Latvia_vs_Germany_01.jpg/1280px-WFC2022_Latvia_vs_Germany_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:WFC2022_Latvia_vs_Germany_01.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-07 17:00:49",
+   "desc": "IFF Floorball Championship 2022 Latvia vs Germany"
+  },
+  "File:WFC2022 Slovakia vs Poland B 04.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/WFC2022_Slovakia_vs_Poland_B_04.jpg/1280px-WFC2022_Slovakia_vs_Poland_B_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:WFC2022_Slovakia_vs_Poland_B_04.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-09 16:08:26",
+   "desc": "IFF Floorball Championship 2022 Slovakia vs Poland"
+  },
+  "File:WFC2022 Switzerland vs Norway 08.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/WFC2022_Switzerland_vs_Norway_08.jpg/1280px-WFC2022_Switzerland_vs_Norway_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:WFC2022_Switzerland_vs_Norway_08.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Albinfo\" title=\"User:Albinfo\">Albinfo</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2022-11-05 17:43:04",
+   "desc": "IFF Floorball Championship 2022 Switzerland vs Norway"
+  }
+ },
+ "Category:Kunsteisbahn Dolder": {},
  "Category:Spengler Cup": {
-  "error": "HTTP Error 429: Too Many Requests"
+  "File:13. Internationale Sportnacht Davos 2015 (22793548209).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/13._Internationale_Sportnacht_Davos_2015_%2822793548209%29.jpg/1280px-13._Internationale_Sportnacht_Davos_2015_%2822793548209%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:13._Internationale_Sportnacht_Davos_2015_(22793548209).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/89644630@N04\">14. Internationale Sportnacht Davos</a> from Davos, Schweiz",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-11-20 21:25",
+   "desc": "<p>Davos, 20.11.2015. Sport, 13. Internationale Sportnacht Davos 2015. \nMarc Gianola uebernimmt per 1. Januar 2016 das OK-Praesidium des Davoser Spengler-Cups. Der ehemalige Internationale folgt auf Fredi Pargaetzi (li), der nach 26 Jahren zuruecktreten wird.\n</p>\nCopyright by:  foto-net / Kurt Scho"
+  },
+  "File:13. Internationale Sportnacht Davos 2015 (Marc Gianola).jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/41/13._Internationale_Sportnacht_Davos_2015_%28Marc_Gianola%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:13._Internationale_Sportnacht_Davos_2015_(Marc_Gianola).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/89644630@N04\">14. Internationale Sportnacht Davos</a> from Davos, Schweiz",
+   "license": "CC BY-SA 2.0",
+   "date": "2015-11-20 21:25",
+   "desc": "<p>Davos, 20.11.2015. Sport, 13. Internationale Sportnacht Davos 2015. \nMarc Gianola uebernimmt per 1. Januar 2016 das OK-Praesidium des Davoser Spengler-Cups. Der ehemalige Internationale folgt auf Fredi Pargaetzi (li), der nach 26 Jahren zuruecktreten wird.\n</p>\nCopyright by:  foto-net / Kurt Scho"
+  },
+  "File:Coppa Spengler.png": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Coppa_Spengler.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Coppa_Spengler.png",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Ele_piloni_krati\" title=\"User:Ele piloni krati\">Ele piloni krati</a>",
+   "license": "CC BY-SA 3.0",
+   "date": "11 October 2011 (upload date)",
+   "desc": "The Spengler cup"
+  },
+  "File:HC Davos vs Team Canada.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/HC_Davos_vs_Team_Canada.jpg/1280px-HC_Davos_vs_Team_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:HC_Davos_vs_Team_Canada.jpg",
+   "artist": "<p><a href=\"https://en.wikipedia.org/wiki/de:User:Abercio\" class=\"extiw\" title=\"w:de:User:Abercio\">Abercio</a> at <a href=\"https://en.wikipedia.org/wiki/de:\" class=\"extiw\" title=\"w:de:\">German Wikipedia</a><br>\n</p>\n(<span lang=\"en\" dir=\"ltr\">Original text: <i><bdi lang=\"\">Michael Petri</bdi></i></span>)",
+   "license": "CC BY-SA 2.0 de",
+   "date": "<p>15 January 2007 (original upload date)<br>\n</p>\n(<span lang=\"en\" dir=\"ltr\">Original text: <i><bdi lang=\"\">27. Dezember 2006</bdi></i></span>)",
+   "desc": "Spielsituation aus dem Spiel zwischen dem HC-Davos und Team Canada während des Spengler Cups 2006"
+  },
+  "File:HCD-Fans.JPG": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/HCD-Fans.JPG/1280px-HCD-Fans.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:HCD-Fans.JPG",
+   "artist": "<p><a href=\"https://en.wikipedia.org/wiki/de:User:Abercio\" class=\"extiw\" title=\"w:de:User:Abercio\">Abercio</a> at <a href=\"https://en.wikipedia.org/wiki/de:\" class=\"extiw\" title=\"w:de:\">German Wikipedia</a><br>\n</p>\n(<span lang=\"en\" dir=\"ltr\">Original text: <i><bdi lang=\"\">Michael Petri</bdi></i></span>)",
+   "license": "CC BY-SA 2.0 de",
+   "date": "<p>15 January 2007 (original upload date)<br>\n</p>\n(<span lang=\"en\" dir=\"ltr\">Original text: <i><bdi lang=\"\">26. Dezember 2006</bdi></i></span>)",
+   "desc": "Fans des HC Davos während dem Spengler Cup 2006"
+  },
+  "File:Innenaufnahme Vaillant Arena Davos.JPG": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Innenaufnahme_Vaillant_Arena_Davos.JPG/1280px-Innenaufnahme_Vaillant_Arena_Davos.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Innenaufnahme_Vaillant_Arena_Davos.JPG",
+   "artist": "<p><a href=\"https://en.wikipedia.org/wiki/de:User:Abercio\" class=\"extiw\" title=\"w:de:User:Abercio\">Abercio</a> at <a href=\"https://en.wikipedia.org/wiki/de:\" class=\"extiw\" title=\"w:de:\">German Wikipedia</a><br>\n</p>\n(<span lang=\"en\" dir=\"ltr\">Original text: <i><bdi lang=\"\">Michael Petri</bdi></i></span>)",
+   "license": "CC BY-SA 2.0 de",
+   "date": "<p>15 January 2007 (original upload date)<br>\n</p>\n(<span lang=\"en\" dir=\"ltr\">Original text: <i><bdi lang=\"\">26. Dezember 2006</bdi></i></span>)",
+   "desc": "Vaillant Arena Davos von der Westtribüne während dem Spengler Cup 2006"
+  },
+  "File:Logo Spengler Cup.svg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Logo_Spengler_Cup.svg/1280px-Logo_Spengler_Cup.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Logo_Spengler_Cup.svg",
+   "artist": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+   "license": "Public domain",
+   "date": "Unknown date",
+   "desc": "Логотип Кубка Шпенглера"
+  },
+  "File:Mora vs Chimik SpenglerCup2006.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Mora_vs_Chimik_SpenglerCup2006.jpg/1280px-Mora_vs_Chimik_SpenglerCup2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Mora_vs_Chimik_SpenglerCup2006.jpg",
+   "artist": "<a href=\"https://de.wikipedia.org/wiki/User:Abercio\" class=\"extiw\" title=\"de:User:Abercio\">Michael Petri</a>",
+   "license": "CC BY-SA 2.0 de",
+   "date": "2006-12-26",
+   "desc": "Spielszene während dem Spengler Cup 2006 zwischen Mora IK und Khimi"
+  },
+  "File:Nordavia Boeing 737-500; VP-BQI@ZRH;25.12.2012 682be (8307875966).jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Nordavia_Boeing_737-500%3B_VP-BQI%40ZRH%3B25.12.2012_682be_%288307875966%29.jpg/1280px-Nordavia_Boeing_737-500%3B_VP-BQI%40ZRH%3B25.12.2012_682be_%288307875966%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Nordavia_Boeing_737-500;_VP-BQI@ZRH;25.12.2012_682be_(8307875966).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/46423105@N03\">Aero Icarus</a> from Zürich, Switzerland",
+   "license": "CC BY-SA 2.0",
+   "date": "2012-12-25 11:43",
+   "desc": "<p>Arriving as AUL 9309 from Ufa. This lovely Baby Boeing brought the ice hockey team Salavat Ufa to Switzerland (participating in the 'Spengler Cup' held in Davos)...\n</p><p>This Boeing 737-5Y0 took its first flight on February 25, 1992...(c/n 25186/ 2236)\n</p><p>11/03/1992 TAESA XA-RKP\n03/06/1995 "
+  },
+  "File:Spengler Cup 1932 LTC Praha -Akademischer EHC Zürich.png": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Spengler_Cup_1932_LTC_Praha_-Akademischer_EHC_Z%C3%BCrich.png/1280px-Spengler_Cup_1932_LTC_Praha_-Akademischer_EHC_Z%C3%BCrich.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_1932_LTC_Praha_-Akademischer_EHC_Z%C3%BCrich.png",
+   "artist": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+   "license": "Public domain",
+   "date": "1932-12",
+   "desc": "Spengler cup 1932. Match LTC Praha-Akademischer EHC Zürich, Karel Hromádka scores."
+  },
+  "File:Spengler Cup 2012 Logo.png": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Spengler_Cup_2012_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2012_Logo.png",
+   "artist": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+   "license": "Public domain",
+   "date": "",
+   "desc": "Logo des <a href=\"https://de.wikipedia.org/wiki/Spengler_Cup\" class=\"extiw\" title=\"de:Spengler Cup\">Spengler Cup</a> seit 2012"
+  },
+  "File:Spengler Cup Davos (2111907401).jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Spengler_Cup_Davos_%282111907401%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_Davos_(2111907401).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/12615511@N08\">ntn6</a> from Winterthur, Switzerland",
+   "license": "CC BY-SA 2.0",
+   "date": "2007-12-15 11:34",
+   "desc": "Spengler Cup Davos 2006. Michel Riesen."
+  },
+  "File:Spengler Cup Davos (2112685230).jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/84/Spengler_Cup_Davos_%282112685230%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_Davos_(2112685230).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/12615511@N08\">ntn6</a> from Winterthur, Switzerland",
+   "license": "CC BY-SA 2.0",
+   "date": "2006-12-26 17:02",
+   "desc": "Spengler Cup Davos 2006. Jonas Hiller"
+  },
+  "File:Spengler Cup Davos (2112685468).jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Spengler_Cup_Davos_%282112685468%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_Davos_(2112685468).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/12615511@N08\">ntn6</a> from Winterthur, Switzerland",
+   "license": "CC BY-SA 2.0",
+   "date": "2007-12-15 11:34",
+   "desc": "Spengler Cup Davos 2006. Vaillant Arena."
+  },
+  "File:Spengler Cup.JPG": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Spengler_Cup.JPG/1280px-Spengler_Cup.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup.JPG",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Alaney2k\" title=\"User:Alaney2k\">Alaney2k</a>",
+   "license": "CC BY 3.0",
+   "date": "2008-09-07",
+   "desc": "1988 Spengler Cup, on display in the Hockey Hall of Fame in Toronto."
+  },
+  "File:Un'azione tra l'Hockey Club Milano e il Berliner Schlittschuhclub durante la Coppa Spengler 1928.png": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/33/Un%27azione_tra_l%27Hockey_Club_Milano_e_il_Berliner_Schlittschuhclub_durante_la_Coppa_Spengler_1928.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Un%27azione_tra_l%27Hockey_Club_Milano_e_il_Berliner_Schlittschuhclub_durante_la_Coppa_Spengler_1928.png",
+   "artist": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+   "license": "Public domain",
+   "date": "1928",
+   "desc": "Un'azione tra l'Hockey Club Milano e il Berliner Schlittschuhclub durante la Coppa Spengler 1928."
+  },
+  "File:Vailant.arena.davos.spengler.cup.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Vailant.arena.davos.spengler.cup.jpg/1280px-Vailant.arena.davos.spengler.cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Vailant.arena.davos.spengler.cup.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Fcbasel1989&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Fcbasel1989 (page does not exist)\">Fcbasel1989</a>",
+   "license": "CC BY-SA 3.0",
+   "date": "2012-06-25",
+   "desc": "vailant.arena.davos.spengler.cup"
+  }
  },
- "Category:Victoria Cup": {
-  "error": "HTTP Error 429: Too Many Requests"
+ "Category:2013 Spengler Cup": {
+  "File:Anthony Stewart 2013.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Anthony_Stewart_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Anthony_Stewart_2013.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-29 15:20:39",
+   "desc": "Anthony Stewart of Team Canada during the 2013 Spengler Cup tournament.\nPhoto: Micheline Veluvolu"
+  },
+  "File:Byron Ritchie.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Byron_Ritchie.jpg/1280px-Byron_Ritchie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Byron_Ritchie.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-29 14:45:21",
+   "desc": "Byron Ritchie of Team Canada during the 2013 Spengler Cup Tournament.\nPhoto: Micheline Veluvolu"
+  },
+  "File:David Nemirovsky.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/27/David_Nemirovsky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Nemirovsky.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-27 09:04:52",
+   "desc": "David Nemirovsky of CSKA Moscow during the 2013 Spengler Cup tournament.\nPhoto: Micheline Veluvolu"
+  },
+  "File:Jim Vandermeer 2013.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Jim_Vandermeer_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Jim_Vandermeer_2013.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-29 14:23:43",
+   "desc": "Jim Vandermeer of Team Canada during the 2013 Spengler Cup tournament.\nPhoto: Micheline Veluvolu"
+  },
+  "File:Joel Armia 12-29-2013.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Joel_Armia_12-29-2013.jpg/1280px-Joel_Armia_12-29-2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Joel_Armia_12-29-2013.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-29 14:18:23",
+   "desc": "Joel Armia (33) and Kevin Sundher (92) of the Rochester Americans; Anthony Stewart (22), Chris Mason (31) and various other players of Team Canada during the 2013 Spengler Cup tournament.\nPhoto: Micheline Veluvolu"
+  },
+  "File:Oleg Saprykin.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/87/Oleg_Saprykin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Oleg_Saprykin.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-27 09:08:03",
+   "desc": "Oleg Saprykin of CSKA Moscow during the 2013 Spengler Cup Tournament.\nPhoto: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 01.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Spengler_Cup_2013_01.jpg/1280px-Spengler_Cup_2013_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_01.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-27 08:57:33",
+   "desc": "Photo: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 02.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Spengler_Cup_2013_02.jpg/1280px-Spengler_Cup_2013_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_02.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-27 09:02:04",
+   "desc": "Matt Hackett of the Rochester Americans and Nikolai Prokhorkin of CSKA Moscow during the 2013 Spengler Cup tournament.\nPhoto: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 03.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Spengler_Cup_2013_03.jpg/1280px-Spengler_Cup_2013_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_03.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-27 09:04:52",
+   "desc": "David Nemirovsky of CSKA Moscow and Matt MacKenzie of the Rochester Americans during the 2013 Spengler Cup tournament.\nPhoto: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 04.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Spengler_Cup_2013_04.jpg/1280px-Spengler_Cup_2013_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_04.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-27 09:08:03",
+   "desc": "Jérome Gauthier-Leduc of the Rochester Americans and Oleg Saprykin of CSKA Moscow during the 2013 Spengler Cup Tournament.\nPhoto: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 05.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Spengler_Cup_2013_05.jpg/1280px-Spengler_Cup_2013_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_05.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-27 09:12:48",
+   "desc": "Dan Catenacci (43) and Chad Ruhwedel (5) of the Rochester Americans; Ivan Nepryaev of CSKA Moscow during the 2013 Spengler Cup tournament.\nPhoto: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 06.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Spengler_Cup_2013_06.jpg/1280px-Spengler_Cup_2013_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_06.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-27 09:24:06",
+   "desc": "Matt MacKenzie of the Rochester Americans during the 2013 Spengler Cup tournament.\nPhoto: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 07.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Spengler_Cup_2013_07.jpg/1280px-Spengler_Cup_2013_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_07.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-27 09:48:50",
+   "desc": "Photo: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 08.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Spengler_Cup_2013_08.jpg/1280px-Spengler_Cup_2013_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_08.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-29 14:18:23",
+   "desc": "Joel Armia (33) and Kevin Sundher (92) of the Rochester Americans; Anthony Stewart (22), Chris Mason (31) and various other players of Team Canada during the 2013 Spengler Cup tournament.\nPhoto: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 09.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Spengler_Cup_2013_09.jpg/1280px-Spengler_Cup_2013_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_09.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-29 14:18:29",
+   "desc": "Photo: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 10.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Spengler_Cup_2013_10.jpg/1280px-Spengler_Cup_2013_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_10.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-29 14:19:02",
+   "desc": "Jim Vandermeer of Team Canada and Alex Hutchings of the Rochester Americans during the 2013 Spengler Cup tournament.\nPhoto: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 11.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Spengler_Cup_2013_11.jpg/1280px-Spengler_Cup_2013_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_11.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-29 14:19:14",
+   "desc": "Photo: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 12.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Spengler_Cup_2013_12.jpg/1280px-Spengler_Cup_2013_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_12.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-29 14:23:43",
+   "desc": "Jim Vandermeer of Team Canada and Johan Larsson of the Rochester Americans during the 2013 Spengler Cup tournament.\nPhoto: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 13.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Spengler_Cup_2013_13.jpg/1280px-Spengler_Cup_2013_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_13.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-29 14:45:21",
+   "desc": "Byron Ritchie of Team Canada and Phil Varone of the Rochester Americans during the 2013 Spengler Cup Tournament.\nPhoto: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 14.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Spengler_Cup_2013_14.jpg/1280px-Spengler_Cup_2013_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_14.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-29 14:45:27",
+   "desc": "Derrick Walser of Team Canada and Dan Catenacci of the Rochester Americans during the 2013 Spengler Cup tournament.\nPhoto: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 15.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Spengler_Cup_2013_15.jpg/1280px-Spengler_Cup_2013_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_15.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-29 14:46:51",
+   "desc": "Photo: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 16.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Spengler_Cup_2013_16.jpg/1280px-Spengler_Cup_2013_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_16.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-29 15:06:52",
+   "desc": "Photo: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 17.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Spengler_Cup_2013_17.jpg/1280px-Spengler_Cup_2013_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_17.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-29 15:20:39",
+   "desc": "Anthony Stewart of Team Canada and Brayden McNabb of the Rochester Americans during the 2013 Spengler Cup tournament.\nPhoto: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 18.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Spengler_Cup_2013_18.jpg/1280px-Spengler_Cup_2013_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_18.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-29 15:20:40",
+   "desc": "Brayden McNabb of the Rochester Americans and Anthony Stewart of Team Canada during the 2013 Spengler Cup Tournament.\nPhoto: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 19.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Spengler_Cup_2013_19.jpg/1280px-Spengler_Cup_2013_19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_19.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-29 15:31:19",
+   "desc": "Jason Williams of Team Canada and Jérome Gauthier-Leduc of the Rochester Americans during the 2013 Spengler Cup tournament.\nPhoto: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 20.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Spengler_Cup_2013_20.jpg/1280px-Spengler_Cup_2013_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_20.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-26 09:05:12",
+   "desc": "Frederick Roy of the Rochester Americans and Tobias Stephan of Genève-Servette HC during the 2013 Spengler Cup tournament. Photo: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 21.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Spengler_Cup_2013_21.jpg/1280px-Spengler_Cup_2013_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_21.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-26 09:13:28",
+   "desc": "Dan Catenacci of the Rochester Americans and Eliot Antonietti of Genève-Servette HC during the 2013 Spengler Cup tournament.\nPhoto: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 22.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Spengler_Cup_2013_22.jpg/1280px-Spengler_Cup_2013_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_22.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-26 09:13:38",
+   "desc": "Luke Adam of the Rochester Americans and Arnaud Jacquemet of Genève-Servette HC during the 2013 Spengler Cup tournament.\nPhoto: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 23.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Spengler_Cup_2013_23.jpg/1280px-Spengler_Cup_2013_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_23.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-26 09:14:04",
+   "desc": "Photo: Micheline Veluvolu"
+  },
+  "File:Spengler Cup 2013 24.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Spengler_Cup_2013_24.jpg/1280px-Spengler_Cup_2013_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Spengler_Cup_2013_24.jpg",
+   "artist": "TheAHL",
+   "license": "CC BY 2.0",
+   "date": "2013-12-26 09:58:05",
+   "desc": "Photo: Micheline Veluvolu"
+  }
  },
- "Category:Champions Hockey League": {
-  "error": "HTTP Error 429: Too Many Requests"
- },
- "Category:Ice hockey in Zürich": {
-  "error": "HTTP Error 429: Too Many Requests"
- },
- "search:ZSC Lions": {
-  "error": "HTTP Error 429: Too Many Requests"
- },
- "search:Zürcher Schlittschuh Club": {
-  "error": "HTTP Error 429: Too Many Requests"
- },
- "search:ZSC Eishockey": {
-  "error": "HTTP Error 429: Too Many Requests"
- },
- "search:Hallenstadion Eishockey": {
-  "error": "HTTP Error 429: Too Many Requests"
- },
- "search:Dolder Eisbahn": {
-  "error": "HTTP Error 429: Too Many Requests"
- },
- "search:ZSC Meister": {
-  "error": "HTTP Error 429: Too Many Requests"
+ "search:ZSC Lions": {},
+ "search:Zürcher Schlittschuh Club": {},
+ "search:Dolder Kunsteisbahn": {},
+ "search:Hallenstadion Eishockey": {},
+ "search:Victoria Cup 2009": {
+  "File:2010 World Cup Fever - panoramio.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2010_World_Cup_Fever_-_panoramio.jpg/1280px-2010_World_Cup_Fever_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2010_World_Cup_Fever_-_panoramio.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161023141956/http://www.panoramio.com/user/4816215?with_photo_id=52617102\">Azwi</a>",
+   "license": "CC BY-SA 3.0",
+   "date": "Taken on 11 December 2009",
+   "desc": "2010 World Cup Fever"
+  },
+  "File:Australian Football 2008 International Cup.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Australian_Football_2008_International_Cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Australian_Football_2008_International_Cup.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Rulesfan\" title=\"User:Rulesfan\">Rulesfan</a>",
+   "license": "Public domain",
+   "date": "",
+   "desc": "Canadian Aussie Rules player evades Nauruan opponent at 2008 International Cup"
+  },
+  "File:Celebration for the Geelong Football Club.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Celebration_for_the_Geelong_Football_Club.jpg/1280px-Celebration_for_the_Geelong_Football_Club.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Celebration_for_the_Geelong_Football_Club.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/11845250@N00\">Paul Coster</a>",
+   "license": "CC BY 2.0",
+   "date": "2009-09-26 18:53",
+   "desc": "Celebration for the Geelong Football Club. <a href=\"https://en.wikipedia.org/wiki/Cameron_Ling\" class=\"extiw\" title=\"wikipedia:Cameron Ling\">Wikipedia:Cameron Ling</a>, the club's then vice-captain, is seen holding up the cup, along with Cameron Mooney."
+  },
+  "File:Chris johnson.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/30/Chris_johnson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Chris_johnson.jpg",
+   "artist": "<a href=\"https://en.wikipedia.org/wiki/User:Rulesfan\" class=\"extiw\" title=\"en:User:Rulesfan\">Rulesfan</a> (<a href=\"https://en.wikipedia.org/wiki/User_talk:Rulesfan\" class=\"extiw\" title=\"en:User talk:Rulesfan\">talk</a>) (<a href=\"https://en.wikipedia.org/wiki/Special:ListFiles/Rulesfan\" class=\"extiw\" title=\"en:Special:ListFiles/Rulesfan\">Uploads</a>)",
+   "license": "Public domain",
+   "date": "2007-03-17",
+   "desc": "Chris Johnson, Australian rules footballer\nI created this image with my own camera - please do not delete ! --<a href=\"https://en.wikipedia.org/wiki/User:Rulesfan\" class=\"extiw\" title=\"en:User:Rulesfan\">Rulesfan|</a> (<a href=\"https://en.wikipedia.org/wiki/User_talk:Rulesfan\" class=\"extiw\" title=\"en"
+  },
+  "File:Cup and Saucer Set With Black Transfer Images of Palaces From the 1904 World's Fair Made by Carlsbad Victoria.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Cup_and_Saucer_Set_With_Black_Transfer_Images_of_Palaces_From_the_1904_World%27s_Fair_Made_by_Carlsbad_Victoria.jpg/1280px-Cup_and_Saucer_Set_With_Black_Transfer_Images_of_Palaces_From_the_1904_World%27s_Fair_Made_by_Carlsbad_Victoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Cup_and_Saucer_Set_With_Black_Transfer_Images_of_Palaces_From_the_1904_World%27s_Fair_Made_by_Carlsbad_Victoria.jpg",
+   "artist": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+   "license": "Public domain",
+   "date": "1904",
+   "desc": "White ceramic cup and saucer set has black transfer images of numerous palaces from the 1904 World's Fair and was made by Carlsbad Victoria, Austria<br>Title: Cup and Saucer Set With Black Transfer Images of Palaces From the 1904 World's Fair Made by Carlsbad Victoria"
+  },
+  "File:Cup cake tower (4285927165).jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Cup_cake_tower_%284285927165%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Cup_cake_tower_(4285927165).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/25287507@N02\">Rexness</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2009-08-09 00:09",
+   "desc": "Made for an engagement party that turned into a \"surprise\" wedding."
+  },
+  "File:Cup cake tower (4285928635).jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Cup_cake_tower_%284285928635%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Cup_cake_tower_(4285928635).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/25287507@N02\">Rexness</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2009-08-09 00:10",
+   "desc": "Cup cake tower"
+  },
+  "File:Cup cake tower (4285929225).jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Cup_cake_tower_%284285929225%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Cup_cake_tower_(4285929225).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/25287507@N02\">Rexness</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2009-08-09 00:10",
+   "desc": "Closeup. The cakes were white chocolate mud cakes."
+  },
+  "File:Cup cake tower (4286670158).jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Cup_cake_tower_%284286670158%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Cup_cake_tower_(4286670158).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/25287507@N02\">Rexness</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2009-08-09 00:10",
+   "desc": "Ness made &amp; iced the cakes, I provided the finishing touches with the silver dots!"
+  },
+  "File:Cup cake tower (4286670622).jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/99/Cup_cake_tower_%284286670622%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Cup_cake_tower_(4286670622).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/25287507@N02\">Rexness</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2009-08-09 00:10",
+   "desc": "Cup cake tower"
+  },
+  "File:Cup cake tower (4286672216).jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/59/Cup_cake_tower_%284286672216%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Cup_cake_tower_(4286672216).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/25287507@N02\">Rexness</a>",
+   "license": "CC BY-SA 2.0",
+   "date": "2009-08-09 00:10",
+   "desc": "Cup cake tower"
+  },
+  "File:Hotel Reina Victoria.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Hotel_Reina_Victoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Hotel_Reina_Victoria.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/60013589@N00\">Lothar Wilhelm</a> from Frankfurt am Main, Germany",
+   "license": "CC BY-SA 2.0",
+   "date": "2009-02-16 08:24",
+   "desc": "next stop on our travel through Chile. Valparaiso.. not my cup of tea really. Pretty rotten and torn down. Reminds me a bit of Lisbon in the late 90ies. Not very safe either."
+  },
+  "File:Lingy (cropped).jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/17/Lingy_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Lingy_(cropped).jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/11845250@N00\">Paul Coster</a>",
+   "license": "CC BY 2.0",
+   "date": "2009-09-26 18:53",
+   "desc": "Celebration for the Geelong Football Club. <a href=\"https://en.wikipedia.org/wiki/Cameron_Ling\" class=\"extiw\" title=\"wikipedia:Cameron Ling\">Wikipedia:Cameron Ling</a>, the club's then vice-captain, is seen holding up the cup, along with Cameron Mooney."
+  },
+  "File:Nova Victoria, 79 Buckingham Palace Rd, City of Westminster, London.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Nova_Victoria%2C_79_Buckingham_Palace_Rd%2C_City_of_Westminster%2C_London.jpg/1280px-Nova_Victoria%2C_79_Buckingham_Palace_Rd%2C_City_of_Westminster%2C_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Nova_Victoria,_79_Buckingham_Palace_Rd,_City_of_Westminster,_London.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2018-05-13 11:53:24",
+   "desc": "The Nova Victoria building and Nova Complex, 79 Buckingham Palace Rd, Victoria, London.<br>The complex, approved in 2009, and completed by 2017 at a cost of £380m, is winner of the <a href=\"https://en.wikipedia.org/wiki/Carbuncle_Cup\" class=\"extiw\" title=\"en:Carbuncle Cup\">Carbuncle Cup</a> as the u"
+  },
+  "File:Nova Victoria, 79 Buckingham Palace Rd Victoria, external maintenance 01.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Nova_Victoria%2C_79_Buckingham_Palace_Rd_Victoria%2C_external_maintenance_01.jpg/1280px-Nova_Victoria%2C_79_Buckingham_Palace_Rd_Victoria%2C_external_maintenance_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Nova_Victoria,_79_Buckingham_Palace_Rd_Victoria,_external_maintenance_01.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2018-05-13 11:53:12",
+   "desc": "Window cleaning the Nova Victoria building, 79 Buckingham Palace Rd, City of Westminster, London.<br>The building, approved in 2009, and completed by 2017 at a cost of £380m, is winner of the <a href=\"https://en.wikipedia.org/wiki/Carbuncle_Cup\" class=\"extiw\" title=\"en:Carbuncle Cup\">Carbuncle Cup</"
+  },
+  "File:Nova Victoria, 79 Buckingham Palace Rd Victoria, external maintenance 02.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Nova_Victoria%2C_79_Buckingham_Palace_Rd_Victoria%2C_external_maintenance_02.jpg/1280px-Nova_Victoria%2C_79_Buckingham_Palace_Rd_Victoria%2C_external_maintenance_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Nova_Victoria,_79_Buckingham_Palace_Rd_Victoria,_external_maintenance_02.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>",
+   "license": "CC BY-SA 4.0",
+   "date": "2018-05-13 11:54:14",
+   "desc": "Window cleaning the Nova Victoria building, 79 Buckingham Palace Rd, City of Westminster, London.<br>The building, approved in 2009, and completed by 2017 at a cost of £380m, is winner of the <a href=\"https://en.wikipedia.org/wiki/Carbuncle_Cup\" class=\"extiw\" title=\"en:Carbuncle Cup\">Carbuncle Cup</"
+  },
+  "File:Olivia Newton-John in Lexus IS 250C at Melbourne Cup Parade.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Olivia_Newton-John_in_Lexus_IS_250C_at_Melbourne_Cup_Parade.jpg/1280px-Olivia_Newton-John_in_Lexus_IS_250C_at_Melbourne_Cup_Parade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Olivia_Newton-John_in_Lexus_IS_250C_at_Melbourne_Cup_Parade.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/10559879@N00\">Alpha</a> from Melbourne, Australia",
+   "license": "CC BY-SA 2.0",
+   "date": "2009-11-02",
+   "desc": "<p><a rel=\"nofollow\" class=\"external text\" href=\"http://www.flemington.com.au/Melbourne-Cup-Carnival-Pin-andamp-Win-2.html\">Pin &amp; Win - Melbourne Cup Carnival</a>\n<i></i>\nThe Victoria Racing Club are proud to launch the Melbourne Cup Community Fund and announce the Olivia Newton-John Cancer and "
+  },
+  "File:Pearson Coconut Cup 1780.JPG": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Pearson_Coconut_Cup_1780.JPG/1280px-Pearson_Coconut_Cup_1780.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Pearson_Coconut_Cup_1780.JPG",
+   "artist": "Spencer P. Klein",
+   "license": "CC BY 3.0",
+   "date": "2009-11-11",
+   "desc": "One of the three coconut cups that Captain Pearson had mounted in silver by Wakelin &amp; Taylor in 1780, the year after his famous encounter with John Paul Jones. They were described as having \"round silver beaded feet\" in the company ledger which is held at the Victoria &amp; Albert Museum in Lond"
+  },
+  "File:QV-gambling.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/QV-gambling.jpg/1280px-QV-gambling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:QV-gambling.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Fluteflute\" title=\"User:Fluteflute\">Fluteflute</a>",
+   "license": "CC BY-SA 3.0",
+   "date": "2009-09-16",
+   "desc": "MS Queen Victoria Gambling"
+  },
+  "File:Red Medusa coffee wares and ashtray, V&A London 01.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Red_Medusa_coffee_wares_and_ashtray%2C_V%26A_London_01.jpg/1280px-Red_Medusa_coffee_wares_and_ashtray%2C_V%26A_London_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_Medusa_coffee_wares_and_ashtray,_V%26A_London_01.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:14GTR\" title=\"User:14GTR\">14GTR</a>",
+   "license": "CC0",
+   "date": "2024-09-16 14:32:17",
+   "desc": "Red Medusa coffee wares and ashtray, hand-paste porcelain, silkscreen-printed in enamels made by Rosenthal AG at Selb, Bavaria. 'Ikarus' shape by Paul Wunderlich with a pattern by Gianni Versace. Designed 1993, made 2008-9. Victoria and Albert Museum, London, item number C.220-1 to 224-2009"
+  },
+  "File:Red Medusa coffee wares and ashtray, V&A London 02.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Red_Medusa_coffee_wares_and_ashtray%2C_V%26A_London_02.jpg/1280px-Red_Medusa_coffee_wares_and_ashtray%2C_V%26A_London_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_Medusa_coffee_wares_and_ashtray,_V%26A_London_02.jpg",
+   "artist": "<a href=\"//commons.wikimedia.org/wiki/User:14GTR\" title=\"User:14GTR\">14GTR</a>",
+   "license": "CC0",
+   "date": "2024-09-16 14:32:17",
+   "desc": "Red Medusa coffee wares and ashtray, hand-paste porcelain, silkscreen-printed in enamels made by Rosenthal AG at Selb, Bavaria. 'Ikarus' shape by Paul Wunderlich with a pattern by Gianni Versace. Designed 1993, made 2008-9. Victoria and Albert Museum, London, item number C.220-1 to 224-2009"
+  },
+  "File:Victoria Azarenka 2009.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/87/Victoria_Azarenka_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Victoria_Azarenka_2009.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/8053388@N06\">ataelw</a>",
+   "license": "CC BY 2.0",
+   "date": "2009-08-15 11:53",
+   "desc": "Azarenka_0007"
+  },
+  "File:Victoria Daily Times (1924-06-18) (IA victoriadailytimes19240618).pdf": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Victoria_Daily_Times_%281924-06-18%29_%28IA_victoriadailytimes19240618%29.pdf/page1-1280px-Victoria_Daily_Times_%281924-06-18%29_%28IA_victoriadailytimes19240618%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Victoria_Daily_Times_(1924-06-18)_(IA_victoriadailytimes19240618).pdf",
+   "artist": "",
+   "license": "Public domain",
+   "date": "",
+   "desc": "<div class=\"description\">\n<p>Historic newspaper from British Columbia - Canada\n</p>\n<br>Subjects: British Columbia; Newspapers</div>"
+  },
+  "File:Victoria Pendleton, Lulu Zheng in Manchester.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/89/Victoria_Pendleton%2C_Lulu_Zheng_in_Manchester.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:Victoria_Pendleton,_Lulu_Zheng_in_Manchester.jpg",
+   "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/33442021@N00\">johnthescone</a> from Sheffield",
+   "license": "CC BY 2.0",
+   "date": "2008-10-31 22:09",
+   "desc": "<p>1st <a href=\"https://en.wikipedia.org/wiki/Victoria_Pendleton\" class=\"extiw\" title=\"en:Victoria Pendleton\">Victoria Pendleton</a> (Sky+HD), \n</p>\n2nd <a href=\"https://fr.wikipedia.org/wiki/Lulu_Zheng\" class=\"extiw\" title=\"fr:Lulu Zheng\">Lulu Zheng</a> (China) at UCI Track World Cup 2008 in Manche"
+  },
+  "File:WLA vanda Cup and saucer Swiss late 17th century.jpg": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/47/WLA_vanda_Cup_and_saucer_Swiss_late_17th_century.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "page": "https://commons.wikimedia.org/wiki/File:WLA_vanda_Cup_and_saucer_Swiss_late_17th_century.jpg",
+   "artist": "Wikipedia Loves Art participant \"<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/groups/wikipedia_loves_art/pool/tags/UK_FGR/\">UK_FGR</a>\"",
+   "license": "CC BY 2.5",
+   "date": "Taken in February 2009",
+   "desc": "<p>Cup and saucer<br>\nSwiss<br>\nLate 17th century<br>\nPainted enamel on copper, mounted with gold rims<br>\nSigned 'les.freres.Huaut.pin'<br>\nPainted by members of the Huaut family<br>\nJones Collection<br>\nMuseum nos. 957-1882 and 957a-1882\n</p>\n<div style=\"width:100%; border:1px solid #aaaaaa; backg"
+  },
+  "File:WLA vanda English Tea Set 18th century.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/WLA_vanda_English_Tea_Set_18th_century.jpg/1280px-WLA_vanda_English_Tea_Set_18th_century.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:WLA_vanda_English_Tea_Set_18th_century.jpg",
+   "artist": "Wikipedia Loves Art participant \"<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/groups/wikipedia_loves_art/pool/tags/Opal_Art_Seekers_4/\">Opal_Art_Seekers_4</a>\"",
+   "license": "CC BY 2.5",
+   "date": "Taken in February 2009",
+   "desc": "<p>Tea service, tea spoons and sugar nippers, set out on a tripod table<br>\n<br>\nTEA SERVICE<br>\nEnglish, Chelsea<br>\n1759-69<br>\nPink ground, with white and gold decoration. Picture panels of differing musical scenes, with birds and flowers. Service consists of sugar bowl and cover, teapot, large b"
+  },
+  "File:WLA vanda Glass cup and saucer Germany.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/WLA_vanda_Glass_cup_and_saucer_Germany.jpg/1280px-WLA_vanda_Glass_cup_and_saucer_Germany.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:WLA_vanda_Glass_cup_and_saucer_Germany.jpg",
+   "artist": "Wikipedia Loves Art participant \"<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/groups/wikipedia_loves_art/pool/tags/veronikab/\">veronikab</a>\"",
+   "license": "CC BY 2.5",
+   "date": "Taken in February 2009",
+   "desc": "<p>Cup and saucer, Germany<br>\nAbout 1700-50<br>\n8897\n</p>\n<div style=\"width:100%; border:1px solid #aaaaaa; background:#f2f2f2; padding:0; text-align:center;\"><b>Wikipedia Loves Art at the Victoria and Albert Museum</b><br>\n<p>This photo of item # <b><a rel=\"nofollow\" class=\"external text\" href=\"ht"
+  },
+  "File:WLA vanda Mughal Two cups Cobalt Blue Glass with gilt floral decoration.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/WLA_vanda_Mughal_Two_cups_Cobalt_Blue_Glass_with_gilt_floral_decoration.jpg/1280px-WLA_vanda_Mughal_Two_cups_Cobalt_Blue_Glass_with_gilt_floral_decoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:WLA_vanda_Mughal_Two_cups_Cobalt_Blue_Glass_with_gilt_floral_decoration.jpg",
+   "artist": "Wikipedia Loves Art participant \"<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/groups/wikipedia_loves_art/pool/tags/va_va_val/\">va_va_val</a>\"",
+   "license": "CC BY-SA 2.5",
+   "date": "Taken in February 2009",
+   "desc": "<p>Two cups <br>\nCobalt blue glass with gilt floral decoration<br>\nMughal<br>\nEarly 18th century<br>\nC.140-1936 and C.141-1936<br>\nFrom the Wilfred Buckley collection, given by Mrs Buckley in memory of her husband<br>\n<br>\nSaucer<br>\nCobalt blue glass with gilt decoration<br>\nMughal<br>\n18th century"
+  },
+  "File:WLA vanda Sake cups.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/WLA_vanda_Sake_cups.jpg/1280px-WLA_vanda_Sake_cups.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:WLA_vanda_Sake_cups.jpg",
+   "artist": "Wikipedia Loves Art participant \"<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/groups/wikipedia_loves_art/pool/tags/UK_FGR/\">UK_FGR</a>\"",
+   "license": "CC BY-SA 2.5",
+   "date": "Taken in February 2009",
+   "desc": "<p>Sake cup<br>\nWood covered in gold lacquer with silver and black tagidashi-e lacquer, gold and red takamaki-e lacquer<br>\nDragon, clouds and Mount Fuji<br>\nAbout 1800-1850<br>\nMuseum no. W.36-1952\n</p>\n<div style=\"width:100%; border:1px solid #aaaaaa; background:#f2f2f2; padding:0; text-align:cent"
+  },
+  "File:Wine-cup-shah-jahan-detail.jpg": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Wine-cup-shah-jahan-detail.jpg/1280px-Wine-cup-shah-jahan-detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Wine-cup-shah-jahan-detail.jpg",
+   "artist": "",
+   "license": "CC BY-SA 3.0",
+   "date": "1657<div style=\"display: none;\">date QS:P571,+1657-00-00T00:00:00Z/9</div>",
+   "desc": ""
+  }
  }
 }
