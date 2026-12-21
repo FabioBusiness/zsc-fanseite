@@ -475,60 +475,101 @@ function setupTabs(selector, attr, onChange) {
 }
 
 
-// ---------- Eis-Effekt: Puck folgt der Maus im Hero ----------
+// ---------- Eis-Spiel: Puck auf dem Feld, Maus ist der Schläger ----------
 function setupIce() {
   const hero = $(".hero"), cv = $("#hero-ice");
   if (!hero || !cv || !matchMedia("(hover: hover) and (pointer: fine)").matches || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   const ctx = cv.getContext("2d");
-  let w = 0, h = 0, dpr = 1, raf = 0, inside = false;
-  const target = { x: 0, y: 0 }, puck = { x: 0, y: 0 }, trail = [];
+  const R = 13, STICK = 16, FRICTION = 0.985, MAX = 28;
+  let w = 0, h = 0, raf = 0, inside = false, placed = false;
+  const stick = { x: -99, y: -99, px: -99, py: -99, vx: 0, vy: 0 };
+  const puck = { x: 0, y: 0, vx: 0, vy: 0 }, trail = [];
   const size = () => {
-    dpr = Math.min(devicePixelRatio || 1, 2);
+    const dpr = Math.min(devicePixelRatio || 1, 2);
     w = hero.clientWidth; h = hero.clientHeight;
     cv.width = w * dpr; cv.height = h * dpr;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    if (!placed) { puck.x = w * 0.62; puck.y = h * 0.82; placed = true; }
+    puck.x = Math.min(Math.max(puck.x, R + 16), w - R - 16);
+    puck.y = Math.min(Math.max(puck.y, R + 4), h - R - 4);
+    draw();
   };
-  const frame = () => {
-    puck.x += (target.x - puck.x) * 0.18;
-    puck.y += (target.y - puck.y) * 0.18;
-    if (inside) trail.push({ x: puck.x, y: puck.y, life: 1 });
-    trail.forEach((t) => (t.life -= 0.03));
-    while (trail.length && trail[0].life <= 0) trail.shift();
+  const drawPuck = () => {
+    const { x, y } = puck;
+    ctx.fillStyle = "rgba(0, 0, 0, 0.45)";
+    ctx.beginPath(); ctx.ellipse(x + 3, y + 7, R + 1, 7, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = "#050505";
+    ctx.fillRect(x - R, y - 3, R * 2, 7);
+    ctx.beginPath(); ctx.ellipse(x, y + 4, R, 6, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = "#1e1e1e";
+    ctx.beginPath(); ctx.ellipse(x, y - 3, R, 6, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.strokeStyle = "rgba(255, 255, 255, 0.4)"; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.ellipse(x, y - 3, R - 1, 5.3, 0, Math.PI * 1.05, Math.PI * 1.75); ctx.stroke();
+  };
+  const drawStick = () => {
+    const { x, y } = stick;
+    ctx.save(); ctx.lineCap = "round"; ctx.lineJoin = "round";
+    // Schaft (schräg nach oben rechts) mit rotem Tape-Griff
+    ctx.strokeStyle = "#f2f2f2"; ctx.lineWidth = 6;
+    ctx.beginPath(); ctx.moveTo(x + 10, y - 2); ctx.lineTo(x + 62, y - 92); ctx.stroke();
+    ctx.strokeStyle = "#e3242b"; ctx.lineWidth = 7;
+    ctx.beginPath(); ctx.moveTo(x + 54, y - 78); ctx.lineTo(x + 64, y - 96); ctx.stroke();
+    // Schaufel mit blauem Tape
+    ctx.strokeStyle = "#f2f2f2"; ctx.lineWidth = 8;
+    ctx.beginPath(); ctx.moveTo(x + 12, y - 2); ctx.quadraticCurveTo(x - 4, y + 4, x - 22, y + 1); ctx.stroke();
+    ctx.strokeStyle = "#2a6ebb"; ctx.lineWidth = 6;
+    ctx.beginPath(); ctx.moveTo(x + 4, y + 1); ctx.quadraticCurveTo(x - 6, y + 4, x - 20, y + 1); ctx.stroke();
+    ctx.restore();
+  };
+  function draw() {
     ctx.clearRect(0, 0, w, h);
-    // Lichtschein auf dem Eis
-    if (inside) {
-      const g = ctx.createRadialGradient(puck.x, puck.y, 0, puck.x, puck.y, 170);
-      g.addColorStop(0, "rgba(160, 200, 255, 0.16)");
-      g.addColorStop(1, "rgba(160, 200, 255, 0)");
-      ctx.fillStyle = g; ctx.fillRect(puck.x - 170, puck.y - 170, 340, 340);
-    }
-    // Eisspur
+    const g = ctx.createRadialGradient(puck.x, puck.y, 0, puck.x, puck.y, 130);
+    g.addColorStop(0, "rgba(160, 200, 255, 0.14)"); g.addColorStop(1, "rgba(160, 200, 255, 0)");
+    ctx.fillStyle = g; ctx.fillRect(puck.x - 130, puck.y - 130, 260, 260);
     ctx.lineCap = "round";
     for (let i = 1; i < trail.length; i++) {
-      const a = trail[i - 1], b = trail[i];
-      ctx.strokeStyle = `rgba(220, 235, 255, ${b.life * 0.35})`;
-      ctx.lineWidth = 2 + b.life * 6;
-      ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+      const p0 = trail[i - 1], p1 = trail[i];
+      ctx.strokeStyle = `rgba(220, 235, 255, ${p1.life * 0.3})`; ctx.lineWidth = 2 + p1.life * 6;
+      ctx.beginPath(); ctx.moveTo(p0.x, p0.y); ctx.lineTo(p1.x, p1.y); ctx.stroke();
     }
-    // Puck (leicht schräg von oben gesehen)
-    if (inside) {
-      ctx.fillStyle = "rgba(0, 0, 0, 0.45)";
-      ctx.beginPath(); ctx.ellipse(puck.x + 3, puck.y + 7, 17, 8, 0, 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = "#050505";
-      ctx.fillRect(puck.x - 16, puck.y - 3, 32, 7);
-      ctx.beginPath(); ctx.ellipse(puck.x, puck.y + 4, 16, 7, 0, 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = "#1c1c1c";
-      ctx.beginPath(); ctx.ellipse(puck.x, puck.y - 3, 16, 7, 0, 0, Math.PI * 2); ctx.fill();
-      ctx.strokeStyle = "rgba(255, 255, 255, 0.35)"; ctx.lineWidth = 1;
-      ctx.beginPath(); ctx.ellipse(puck.x, puck.y - 3, 15, 6.3, 0, Math.PI * 1.05, Math.PI * 1.75); ctx.stroke();
+    drawPuck();
+    if (inside) drawStick();
+  }
+  const step = () => {
+    stick.vx = stick.x - stick.px; stick.vy = stick.y - stick.py;
+    stick.px = stick.x; stick.py = stick.y;
+    // Schläger trifft Puck
+    const dx = puck.x - stick.x, dy = puck.y - stick.y, d = Math.hypot(dx, dy);
+    if (inside && d < R + STICK && d > 0) {
+      const nx = dx / d, ny = dy / d;
+      puck.x = stick.x + nx * (R + STICK); puck.y = stick.y + ny * (R + STICK);
+      const push = Math.max(0, stick.vx * nx + stick.vy * ny);
+      puck.vx += nx * (push * 1.15 + 1.5) + stick.vx * 0.25;
+      puck.vy += ny * (push * 1.15 + 1.5) + stick.vy * 0.25;
     }
-    raf = inside || trail.length ? requestAnimationFrame(frame) : 0;
+    const sp = Math.hypot(puck.vx, puck.vy);
+    if (sp > MAX) { puck.vx *= MAX / sp; puck.vy *= MAX / sp; }
+    puck.x += puck.vx; puck.y += puck.vy;
+    puck.vx *= FRICTION; puck.vy *= FRICTION;
+    // Bande: abprallen
+    const minX = R + 16, maxX = w - R - 16, minY = R + 4, maxY = h - R - 4;
+    if (puck.x < minX) { puck.x = minX; puck.vx = Math.abs(puck.vx) * 0.8; }
+    if (puck.x > maxX) { puck.x = maxX; puck.vx = -Math.abs(puck.vx) * 0.8; }
+    if (puck.y < minY) { puck.y = minY; puck.vy = Math.abs(puck.vy) * 0.8; }
+    if (puck.y > maxY) { puck.y = maxY; puck.vy = -Math.abs(puck.vy) * 0.8; }
+    const moving = Math.hypot(puck.vx, puck.vy) > 0.05;
+    if (!moving) { puck.vx = 0; puck.vy = 0; }
+    if (moving) trail.push({ x: puck.x, y: puck.y, life: 1 });
+    trail.forEach((t) => (t.life -= 0.035));
+    while (trail.length && trail[0].life <= 0) trail.shift();
+    draw();
+    raf = inside || moving || trail.length ? requestAnimationFrame(step) : 0;
   };
-  const start = () => { if (!raf) raf = requestAnimationFrame(frame); };
+  const start = () => { if (!raf) raf = requestAnimationFrame(step); };
   hero.addEventListener("pointermove", (e) => {
     const r = hero.getBoundingClientRect();
-    target.x = e.clientX - r.left; target.y = e.clientY - r.top;
-    if (!inside) { inside = true; puck.x = target.x; puck.y = target.y; hero.classList.add("is-skating"); }
+    stick.x = e.clientX - r.left; stick.y = e.clientY - r.top;
+    if (!inside) { inside = true; stick.px = stick.x; stick.py = stick.y; hero.classList.add("is-skating"); }
     start();
   });
   hero.addEventListener("pointerleave", () => { inside = false; hero.classList.remove("is-skating"); start(); });

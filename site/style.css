@@ -413,7 +413,8 @@ tr:last-child td { border-bottom: 0; }
 .kpis dl { margin: 0; }
 
 /* Eis-Effekt im Hero */
-.hero__ice { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 2; }
+.hero__ice { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
 .hero__inner { z-index: 1; }
 .hero.is-skating { cursor: none; }
 .hero.is-skating a, .hero.is-skating button { cursor: pointer; }
+.hero.is-skating .card { cursor: default; }
