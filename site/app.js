@@ -319,16 +319,38 @@ function newsMeta(n, fmt) {
   return `<span class="news__meta"><span class="src ${SOURCE_CLASS[n.source] || ""}">${esc(n.source)}</span>${esc(fmt.format(new Date(n.date)))}${cat}</span>`;
 }
 
+function newsGroup(dateStr) {
+  const d = new Date(dateStr + "T12:00");
+  const today = new Date(); today.setHours(12, 0, 0, 0);
+  const diff = Math.round((today - d) / 864e5);
+  if (diff <= 0) return "Heute";
+  if (diff === 1) return "Gestern";
+  if (diff < 7) return "Diese Woche";
+  return new Intl.DateTimeFormat("de-CH", { month: "long", year: "numeric" }).format(d);
+}
+
 function renderNews(items) {
   state.news = items;
-  const fmt = new Intl.DateTimeFormat("de-CH", { day: "numeric", month: "short" });
+  const day = new Intl.DateTimeFormat("de-CH", { weekday: "short", day: "numeric", month: "short" });
   const list = state.newsFilter && state.newsFilter !== "alle" ? items.filter((n) => n.source === state.newsFilter) : items;
-  swap($("#news-list"), list.map((n) => `
-    <li><a href="${esc(n.url)}" target="_blank" rel="noopener">
-      ${newsMeta(n, fmt)}
-      <span class="news__title">${esc(n.title)}</span>
-      <span class="news__src">Weiterlesen bei ${esc(n.source === "ZSC Lions" ? "zsclions.ch" : n.source === "National League" ? "nationalleague.ch" : "srf.ch")} ↗</span>
-    </a></li>`).join("") || `<li class="empty">Keine News in dieser Kategorie.</li>`);
+  const groups = [];
+  for (const n of list) {
+    const g = newsGroup(n.date);
+    if (!groups.length || groups[groups.length - 1].name !== g) groups.push({ name: g, items: [] });
+    groups[groups.length - 1].items.push(n);
+  }
+  swap($("#news-list"), groups.map((g) => `
+    <li class="news-group">
+      <h3 class="news-group__title">${esc(g.name)}</h3>
+      <ul class="news-rows">${g.items.map((n) => `
+        <li><a class="news-row" href="${esc(n.url)}" target="_blank" rel="noopener">
+          <span class="news-row__date">${esc(day.format(new Date(n.date + "T12:00")))}</span>
+          <span class="src ${SOURCE_CLASS[n.source] || ""}">${esc(n.source)}</span>
+          <span class="news-row__title">${esc(n.title)}${n.category === "Disziplinar" ? ` <span class="news__flag">Strafe / Sperre</span>` : ""}</span>
+          <span class="news-row__go" aria-hidden="true">↗</span>
+        </a></li>`).join("")}
+      </ul>
+    </li>`).join("") || `<li class="empty">Keine News in dieser Kategorie.</li>`);
 }
 
 // ---------- Übersicht ----------
