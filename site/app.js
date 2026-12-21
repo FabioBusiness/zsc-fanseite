@@ -397,7 +397,7 @@ function renderOverview(standings, games, players, news) {
 
 // ---------- Unterseiten (Navigation über #name) ----------
 
-const VIEWS = ["start", "spiele", "tabelle", "stats", "news", "community"];
+const VIEWS = ["start", "spiele", "tabelle", "stats", "news", "community", "club"];
 
 let firstView = true;
 
@@ -481,7 +481,7 @@ function setupIce() {
   if (!hero || !cv || !rinkSvg || !matchMedia("(hover: hover) and (pointer: fine)").matches || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   hero.classList.add("hero--game");
   const ctx = cv.getContext("2d");
-  const R = 12, STICK = 14, FRICTION = 0.986, MAX = 26;
+  const R = 12, FRICTION = 0.986, MAX = 22;
   // Masse im SVG-Spielfeld (viewBox 600 x 300)
   const V = { x0: 6, y0: 6, x1: 594, y1: 294, r: 90, goalL: 50, goalR: 550, mouth: 22, depth: 16 };
   let w = 0, h = 0, raf = 0, inside = false, S = 1, L = 0, T = 0;
@@ -630,13 +630,16 @@ function setupIce() {
       if (puck.z <= 0) { puck.z = 0; puck.vz = Math.abs(puck.vz) > 4 ? -puck.vz * 0.35 : 0; if (!puck.vz) puck.live = true; }
     }
     if (puck.live && !celebrate) {
-      const dx = puck.x - stick.x, dy = puck.y - stick.y, d = Math.hypot(dx, dy);
-      if (inside && d < R + STICK && d > 0) {
-        const nx = dx / d, ny = dy / d;
-        puck.x = stick.x + nx * (R + STICK); puck.y = stick.y + ny * (R + STICK);
-        const push = Math.max(0, stick.vx * nx + stick.vy * ny);
-        puck.vx += nx * (push * 1.1 + 1.2) + stick.vx * 0.25;
-        puck.vy += ny * (push * 1.1 + 1.2) + stick.vy * 0.25;
+      // Trefferzone = die ganze Schaufel (Linie), nicht nur ein Punkt
+      if (inside) {
+        const n = hitSeg(puck, R + 5, [stick.x - 20, stick.y + 1, stick.x + 11, stick.y - 1]);
+        if (n) {
+          // Relativ-Geschwindigkeit zwischen Puck und Schläger: wenig Rückprall, Puck "klebt" leicht an der Schaufel
+          const rvx = puck.vx - stick.vx, rvy = puck.vy - stick.vy, vn = rvx * n.nx + rvy * n.ny;
+          if (vn < 0) { puck.vx -= 1.25 * vn * n.nx; puck.vy -= 1.25 * vn * n.ny; }
+          const tx = -n.ny, ty = n.nx, vt = (puck.vx - stick.vx) * tx + (puck.vy - stick.vy) * ty;
+          puck.vx -= vt * 0.3 * tx; puck.vy -= vt * 0.3 * ty;
+        }
       }
       const sp = Math.hypot(puck.vx, puck.vy);
       if (sp > MAX) { puck.vx *= MAX / sp; puck.vy *= MAX / sp; }
@@ -683,11 +686,90 @@ function setupIce() {
   size();
 }
 
+
+// ---------- Über den ZSC: Zeitstrahl ----------
+// kind: title = Meistertitel, cup = internationaler Titel, arena = Stadion, club = Vereinsgeschichte
+const HISTORY = [
+  { year: "1930", kind: "club", title: "Gründung", short: "Der Zürcher Schlittschuh-Club wird am 15. Oktober gegründet.",
+    text: "Am 15. Oktober 1930 wird in Zürich der Zürcher Schlittschuh-Club gegründet, kurz ZSC. Gespielt wird unter freiem Himmel auf der Kunsteisbahn Dolder hoch über der Stadt. Das Gründungsjahr steckt bis heute im Namen dieser Fanseite." },
+  { year: "1936", kind: "title", title: "Erster Meistertitel", short: "Nur sechs Jahre nach der Gründung ist der ZSC Schweizer Meister.",
+    text: "Schon 1936 holt der junge Club seinen ersten Schweizer Meistertitel. Der ZSC gehört damit früh zu den grossen Namen im Schweizer Eishockey." },
+  { year: "1944", kind: "cup", title: "Spengler Cup", short: "Zwei Siege in Davos: 1944 und 1945.",
+    text: "1944 und 1945 gewinnt der ZSC den Spengler Cup in Davos, das traditionsreichste Klubturnier im Eishockey." },
+  { year: "1949", kind: "title", title: "Zweiter Titel", short: "Meistertitel Nummer zwei.",
+    text: "1949 wird der ZSC zum zweiten Mal Schweizer Meister. Es ist der letzte Titel der Dolder-Zeit." },
+  { year: "1950", kind: "arena", title: "Hallenstadion", short: "Umzug ins Hallenstadion in Oerlikon.",
+    text: "1950 zieht der ZSC ins Hallenstadion in Zürich-Oerlikon. Für mehr als 70 Jahre wird die Halle zur Heimat des Clubs und zu einem der bekanntesten Eishockey-Tempel der Schweiz." },
+  { year: "1961", kind: "title", title: "Dritter Titel", short: "Meister im Hallenstadion.",
+    text: "1961 folgt der dritte Meistertitel. Danach beginnt eine lange Durststrecke von fast 40 Jahren ohne Titel." },
+  { year: "1981", kind: "club", title: "Lift-Jahre", short: "Ein ständiges Auf und Ab zwischen NLA und NLB.",
+    text: "Die 1980er-Jahre sind schwierig: Zwischen 1981 und 1989 steigt der ZSC mehrmals auf und wieder ab. Erst mit dem Aufstieg 1989 setzt sich der Club wieder dauerhaft in der höchsten Liga fest." },
+  { year: "1997", kind: "club", title: "Fusion: ZSC Lions", short: "Fusion mit der Eishockey-Abteilung des GC. Neuer Name: ZSC Lions.",
+    text: "1997 fusioniert der ZSC mit der Eishockey-Abteilung der Grasshoppers. Der neue Club heisst ZSC Lions. Der ursprünglich geplante Name «Zürich Lions» scheitert am Widerstand der Fans, das «ZSC» bleibt. Aus dem GC-Teil entstehen die GCK Lions als Farmteam." },
+  { year: "2000", kind: "title", title: "Titel nach 39 Jahren", short: "Das Ende der langen Durststrecke.",
+    text: "Im Jahr 2000 ist es endlich wieder so weit: Die ZSC Lions schlagen im Final den HC Lugano und holen den ersten Meistertitel seit 1961." },
+  { year: "2001", kind: "title", title: "Titelverteidigung", short: "Erneut Meister gegen Lugano, dazu der Continental Cup.",
+    text: "2001 verteidigen die Lions den Titel, wieder im Final gegen Lugano. Dazu kommen 2001 und 2002 zwei Siege im europäischen Continental Cup." },
+  { year: "2008", kind: "title", title: "Sechster Titel", short: "Meister gegen Genève-Servette.",
+    text: "2008 gewinnen die ZSC Lions im Final gegen Genève-Servette ihren sechsten Meistertitel." },
+  { year: "2009", kind: "cup", title: "Champions League & Victoria Cup", short: "Erster Sieger der Champions Hockey League, dann Sieg gegen die Chicago Blackhawks.",
+    text: "2009 gewinnen die ZSC Lions als erstes Team überhaupt die Champions Hockey League, im Final gegen Metallurg Magnitogorsk. Im September schlagen sie im Victoria Cup sogar das NHL-Team Chicago Blackhawks mit 2:1." },
+  { year: "2012", kind: "title", title: "Das Wunder von Bern", short: "Meister in letzter Sekunde gegen den SC Bern.",
+    text: "2012 drehen die Lions im Final gegen den SC Bern einen 1:3-Rückstand in der Serie. Im entscheidenden siebten Spiel in Bern fällt das Siegtor wenige Sekunden vor Schluss. Einer der berühmtesten Momente der Clubgeschichte." },
+  { year: "2014", kind: "title", title: "Achter Titel", short: "Meister gegen den EHC Kloten.",
+    text: "2014 holen die ZSC Lions im Zürcher Final gegen den EHC Kloten den achten Meistertitel." },
+  { year: "2018", kind: "title", title: "Neunter Titel", short: "Meister gegen Lugano, nach einer schwierigen Qualifikation.",
+    text: "2018 starten die Lions nur als Siebte in die Playoffs und werden trotzdem Meister, im Final gegen den HC Lugano." },
+  { year: "2022", kind: "arena", title: "Swiss Life Arena", short: "Neue eigene Heimat in Zürich-Altstetten.",
+    text: "Im Oktober 2022 bezieht der ZSC die Swiss Life Arena in Zürich-Altstetten, das erste eigene Stadion der Clubgeschichte. Der Abschied aus dem Hallenstadion nach 72 Jahren ist emotional." },
+  { year: "2024", kind: "title", title: "Zehnter Titel", short: "Meister in Spiel 7 gegen Lausanne, der erste Titel in der neuen Arena.",
+    text: "2024 gewinnen die ZSC Lions den Final gegen Lausanne mit 4:3 Siegen und feiern Meistertitel Nummer zehn, den ersten in der Swiss Life Arena." },
+  { year: "2025", kind: "cup", title: "Doppel-Triumph", short: "Champions Hockey League und elfter Meistertitel.",
+    text: "Im Februar 2025 gewinnen die Lions zum zweiten Mal die Champions Hockey League, 2:1 im Final gegen Färjestad. Im April folgt die Titelverteidigung in der Meisterschaft, wieder gegen Lausanne: Meistertitel Nummer elf." },
+  { year: "2026", kind: "club", title: "Halbfinal", short: "Der Titel-Hattrick scheitert im Halbfinal an Davos.",
+    text: "2026 wollen die Lions als erstes Team seit Langem den dritten Titel in Serie holen. Im Halbfinal ist gegen den HC Davos aber Schluss." },
+  { year: "Heute", kind: "now", title: "Saison 2026/27", short: "Die aktuelle Saison: Tabelle, Spiele und Stats auf dieser Seite.",
+    text: "Die Geschichte geht weiter. Wie es in der aktuellen Saison läuft, siehst du in der Tabelle, bei den Spielen und in den Stats.", link: ["#tabelle", "Zur Tabelle"] },
+];
+const KIND_LABEL = { title: "Meistertitel", cup: "Internationaler Titel", arena: "Stadion", club: "Club", now: "Heute" };
+
+function renderHistory() {
+  const line = $("#history-line"), detail = $("#history-detail");
+  if (!line) return;
+  line.innerHTML = HISTORY.map((e, i) => `
+    <li class="hist hist--${e.kind}">
+      <button type="button" class="hist__dot" data-i="${i}" aria-label="${esc(e.year)}: ${esc(e.title)}">
+        <span class="hist__year">${esc(e.year)}</span>
+        <span class="hist__tip" role="tooltip"><b>${esc(e.title)}</b>${esc(e.short)}</span>
+      </button>
+    </li>`).join("");
+  const show = (i) => {
+    const e = HISTORY[i];
+    line.querySelectorAll(".hist__dot").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.i === i)));
+    detail.className = `history__detail hist--${e.kind}`;
+    detail.innerHTML = `
+      <p class="kicker">${esc(KIND_LABEL[e.kind])}</p>
+      <h3><span>${esc(e.year)}</span> ${esc(e.title)}</h3>
+      <p>${esc(e.text)}</p>
+      ${e.link ? `<a class="btn" href="${e.link[0]}">${esc(e.link[1])} →</a>` : ""}
+      <div class="history__nav">
+        <button type="button" data-step="-1" ${i === 0 ? "disabled" : ""}>‹ Früher</button>
+        <button type="button" data-step="1" ${i === HISTORY.length - 1 ? "disabled" : ""}>Später ›</button>
+      </div>`;
+    detail.querySelectorAll("[data-step]").forEach((b) => b.addEventListener("click", () => show(i + +b.dataset.step)));
+    detail.classList.remove("is-in"); void detail.offsetWidth; detail.classList.add("is-in");
+    line.querySelector(`[data-i="${i}"]`)?.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+  };
+  line.addEventListener("click", (ev) => { const b = ev.target.closest(".hist__dot"); if (b) show(+b.dataset.i); });
+  show(0);
+}
+
 async function main() {
   applyView(location.hash.startsWith("#spiel-") ? "spiel" : VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : "start");
   firstView = false;
   addEventListener("hashchange", showView);
   setupIce();
+  renderHistory();
   const [standings, games, players, news, meta, logos, highlights] = await Promise.all(
     ["standings", "games", "players", "news", "meta", "logos", "highlights"].map((n) => load(n).catch(() => null))
   );
