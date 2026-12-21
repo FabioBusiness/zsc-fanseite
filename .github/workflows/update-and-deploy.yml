@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
   pages: write
   id-token: write
 
@@ -27,6 +28,8 @@ jobs:
           python-version: "3.12"
       - name: Daten von zsclions.ch holen
         run: python scripts/update_data.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Geänderte Daten speichern
         run: |
           git config user.name "zsc-daten-bot"

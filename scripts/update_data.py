@@ -7,13 +7,15 @@ Nur Python-Standardbibliothek, damit nichts installiert werden muss.
 
 import html
 import json
+import os
 import re
 import sys
 import time
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 BASE = "https://www.zsclions.ch"
 OUT = Path(__file__).resolve().parent.parent / "site" / "data"
@@ -450,7 +452,7 @@ def update_game_details(games, max_new=40):
     """Lädt Details für gespielte Spiele. Bereits gespeicherte Spiele (älter als 3 Tage) werden nicht neu geladen."""
     folder = OUT / "games"
     folder.mkdir(exist_ok=True)
-    now = datetime.now()
+    now = datetime.now(ZoneInfo("Europe/Zurich")).replace(tzinfo=None)  # Spielzeiten sind Schweizer Zeit
     fetched = 0
     for g in games:
         if not g["played"] or not g.get("detail") or not g.get("id"):
@@ -562,10 +564,45 @@ def get_highlights(games):
         day = datetime.fromisoformat(g["date"]).date()
         for v in entries:
             pub = datetime.fromisoformat(v["published"]).date()
-            if 0 <= (pub - day).days <= 3 and _has_team(v["title"], g["home"]) and _has_team(v["title"], g["guest"]):
+            if 0 <= (pub - day).days <= 1 and _has_team(v["title"], g["home"]) and _has_team(v["title"], g["guest"]):
                 known[g["id"]] = v
                 break
     return known
+
+
+
+def report_missing_highlights(games, known):
+    """Meldet per GitHub-Issue (Fabio bekommt eine E-Mail), wenn 1 Tag nach einem Spiel kein Video gefunden wurde.
+    Jedes Spiel wird nur einmal gemeldet."""
+    token, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
+    path = OUT / "highlights_reported.json"
+    reported = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+    now = datetime.now(ZoneInfo("Europe/Zurich")).replace(tzinfo=None)  # Spielzeiten sind Schweizer Zeit
+    missing = []
+    for g in games:
+        if not g.get("played") or g["id"] in known or g["id"] in reported or g.get("league") != "NL":
+            continue
+        start = datetime.fromisoformat(g["date"])
+        if timedelta(hours=26) <= now - start <= timedelta(days=4):
+            missing.append(g)
+    if not missing or not token or not repo:
+        return
+    for g in missing:
+        body = (f"Für das Spiel **{g['home']} – {g['guest']}** vom {g['dateLabel']} "
+                f"({g['homeScore']}:{g['guestScore']}) wurde 1 Tag nach dem Spiel kein Video auf dem "
+                "YouTube-Kanal der National League gefunden.\n\nDie Seite zeigt für dieses Spiel deshalb keine Zusammenfassung. "
+                "Du kannst diese Meldung schliessen, sobald du sie gesehen hast.")
+        req = urllib.request.Request(
+            f"https://api.github.com/repos/{repo}/issues", method="POST",
+            data=json.dumps({"title": f"Kein Video gefunden: {g['home']} – {g['guest']} ({g['dateLabel']})", "body": body}).encode(),
+            headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"})
+        try:
+            urllib.request.urlopen(req, timeout=20).read()
+            reported.append(g["id"])
+            print(f"Meldung erstellt: kein Video für {g['id']}")
+        except Exception as e:
+            print(f"FAIL Meldung {g['id']}: {e}", file=sys.stderr)
+    path.write_text(json.dumps(reported), encoding="utf-8")
 
 
 def main():
@@ -587,6 +624,7 @@ def main():
                     hl = get_highlights(data)
                     (OUT / "highlights.json").write_text(json.dumps(hl, ensure_ascii=False, indent=1), encoding="utf-8")
                     print(f"ok   highlights ({len(hl)})")
+                    report_missing_highlights(data, hl)
                 except Exception as e:
                     print(f"FAIL highlights: {e}", file=sys.stderr)
             (OUT / f"{name}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
