@@ -474,10 +474,73 @@ function setupTabs(selector, attr, onChange) {
   }));
 }
 
+
+// ---------- Eis-Effekt: Puck folgt der Maus im Hero ----------
+function setupIce() {
+  const hero = $(".hero"), cv = $("#hero-ice");
+  if (!hero || !cv || !matchMedia("(hover: hover) and (pointer: fine)").matches || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const ctx = cv.getContext("2d");
+  let w = 0, h = 0, dpr = 1, raf = 0, inside = false;
+  const target = { x: 0, y: 0 }, puck = { x: 0, y: 0 }, trail = [];
+  const size = () => {
+    dpr = Math.min(devicePixelRatio || 1, 2);
+    w = hero.clientWidth; h = hero.clientHeight;
+    cv.width = w * dpr; cv.height = h * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  };
+  const frame = () => {
+    puck.x += (target.x - puck.x) * 0.18;
+    puck.y += (target.y - puck.y) * 0.18;
+    if (inside) trail.push({ x: puck.x, y: puck.y, life: 1 });
+    trail.forEach((t) => (t.life -= 0.03));
+    while (trail.length && trail[0].life <= 0) trail.shift();
+    ctx.clearRect(0, 0, w, h);
+    // Lichtschein auf dem Eis
+    if (inside) {
+      const g = ctx.createRadialGradient(puck.x, puck.y, 0, puck.x, puck.y, 170);
+      g.addColorStop(0, "rgba(160, 200, 255, 0.16)");
+      g.addColorStop(1, "rgba(160, 200, 255, 0)");
+      ctx.fillStyle = g; ctx.fillRect(puck.x - 170, puck.y - 170, 340, 340);
+    }
+    // Eisspur
+    ctx.lineCap = "round";
+    for (let i = 1; i < trail.length; i++) {
+      const a = trail[i - 1], b = trail[i];
+      ctx.strokeStyle = `rgba(220, 235, 255, ${b.life * 0.35})`;
+      ctx.lineWidth = 2 + b.life * 6;
+      ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+    }
+    // Puck (leicht schräg von oben gesehen)
+    if (inside) {
+      ctx.fillStyle = "rgba(0, 0, 0, 0.45)";
+      ctx.beginPath(); ctx.ellipse(puck.x + 3, puck.y + 7, 17, 8, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = "#050505";
+      ctx.fillRect(puck.x - 16, puck.y - 3, 32, 7);
+      ctx.beginPath(); ctx.ellipse(puck.x, puck.y + 4, 16, 7, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = "#1c1c1c";
+      ctx.beginPath(); ctx.ellipse(puck.x, puck.y - 3, 16, 7, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.strokeStyle = "rgba(255, 255, 255, 0.35)"; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.ellipse(puck.x, puck.y - 3, 15, 6.3, 0, Math.PI * 1.05, Math.PI * 1.75); ctx.stroke();
+    }
+    raf = inside || trail.length ? requestAnimationFrame(frame) : 0;
+  };
+  const start = () => { if (!raf) raf = requestAnimationFrame(frame); };
+  hero.addEventListener("pointermove", (e) => {
+    const r = hero.getBoundingClientRect();
+    target.x = e.clientX - r.left; target.y = e.clientY - r.top;
+    if (!inside) { inside = true; puck.x = target.x; puck.y = target.y; hero.classList.add("is-skating"); }
+    start();
+  });
+  hero.addEventListener("pointerleave", () => { inside = false; hero.classList.remove("is-skating"); start(); });
+  new ResizeObserver(size).observe(hero);
+  size();
+}
+
 async function main() {
   applyView(location.hash.startsWith("#spiel-") ? "spiel" : VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : "start");
   firstView = false;
   addEventListener("hashchange", showView);
+  setupIce();
   const [standings, games, players, news, meta, logos, highlights] = await Promise.all(
     ["standings", "games", "players", "news", "meta", "logos", "highlights"].map((n) => load(n).catch(() => null))
   );
