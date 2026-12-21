@@ -312,13 +312,23 @@ function renderGoalies(goalies) {
 
 // ---------- News ----------
 
+const SOURCE_CLASS = { "ZSC Lions": "src--club", "National League": "src--nl", "SRF Sport": "src--srf" };
+
+function newsMeta(n, fmt) {
+  const cat = n.category === "Disziplinar" ? `<span class="news__flag">Strafe / Sperre</span>` : "";
+  return `<span class="news__meta"><span class="src ${SOURCE_CLASS[n.source] || ""}">${esc(n.source)}</span>${esc(fmt.format(new Date(n.date)))}${cat}</span>`;
+}
+
 function renderNews(items) {
+  state.news = items;
   const fmt = new Intl.DateTimeFormat("de-CH", { day: "numeric", month: "short" });
-  $("#news-list").innerHTML = items.map((n) => `
+  const list = state.newsFilter && state.newsFilter !== "alle" ? items.filter((n) => n.source === state.newsFilter) : items;
+  swap($("#news-list"), list.map((n) => `
     <li><a href="${esc(n.url)}" target="_blank" rel="noopener">
-      <span class="news__meta">${esc(fmt.format(new Date(n.date)))} · ${esc(n.category)}</span>
+      ${newsMeta(n, fmt)}
       <span class="news__title">${esc(n.title)}</span>
-    </a></li>`).join("");
+      <span class="news__src">Weiterlesen bei ${esc(n.source === "ZSC Lions" ? "zsclions.ch" : n.source === "National League" ? "nationalleague.ch" : "srf.ch")} ↗</span>
+    </a></li>`).join("") || `<li class="empty">Keine News in dieser Kategorie.</li>`);
 }
 
 // ---------- Übersicht ----------
@@ -342,8 +352,8 @@ function renderOverview(standings, games, players, news) {
   }
   if (news) {
     const fmt = new Intl.DateTimeFormat("de-CH", { day: "numeric", month: "short" });
-    $("#ov-news").innerHTML = news.slice(0, 4).map((n) => `
-      <li><a href="${esc(n.url)}" target="_blank" rel="noopener"><span class="news__meta">${esc(fmt.format(new Date(n.date)))} · ${esc(n.category)}</span>
+    $("#ov-news").innerHTML = news.slice(0, 5).map((n) => `
+      <li><a href="${esc(n.url)}" target="_blank" rel="noopener">${newsMeta(n, fmt)}
       <span class="ov-news__title">${esc(n.title)}</span></a></li>`).join("");
   }
 }
@@ -421,6 +431,7 @@ async function main() {
   if (meta?.updated) $("#updated").textContent = new Date(meta.updated).toLocaleString("de-CH", { dateStyle: "medium", timeStyle: "short" });
 
   setupTabs("[data-games]", "games", (v) => { state.gamesView = v; renderGames(); });
+  setupTabs("[data-news]", "news", (v) => { state.newsFilter = v; renderNews(state.news || []); });
   setupTabs("[data-sort]", "sort", (v) => { state.sortKey = v; renderSkaters(); });
   setupTabs("[data-gd]", "gd", (v) => {
     $("#gd-verlauf").hidden = v !== "verlauf";

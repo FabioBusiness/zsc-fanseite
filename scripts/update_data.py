@@ -237,26 +237,94 @@ def get_player_stats():
 
 
 # ---------- News ----------
+# Drei Quellen, jeweils nur Titel + Link + Quelle (keine Artikeltexte):
+#  1. zsclions.ch Newsroom, nur Artikel zur 1. Mannschaft
+#  2. National League (RSS), nur Meldungen mit ZSC-Bezug (z.B. Sperren, Bussen)
+#  3. SRF Sport, nur Artikel mit ZSC-Bezug
 
-NEWS_RE = re.compile(
-    r'<time datetime="([\d-]+)">.*?href="/news/newsroom/[^"]*"><span>([^<]*)</span>.*?'
-    r'<a class="c-card__link" title="([^"]*)" href="([^"]+)"',
-    re.S,
-)
+CLUB_SKIP = {"Frauen", "Fun", "TV", "Lions TV", "Highlights", "Nachwuchs", "GCK Lions", "Business", "Gastronomie", "Jobs"}
+DISCIPLINE_RE = re.compile(r"Spielsperre|Busse|gebüsst|Verfahren|Disziplinar|Sperre", re.I)
+ZSC_RE = re.compile(r"\bZSC\b|ZSC Lions|Zürcher Löwen", re.I)
 
 
-def get_news(limit=12):
-    page = fetch(BASE + "/news/newsroom/")
-    seen, items = set(), []
-    for date, cat, title, href in NEWS_RE.findall(page):
-        url = abs_url(href)
-        if url in seen:
+def roster_names():
+    f = OUT / "players.json"
+    if not f.exists():
+        return []
+    d = json.loads(f.read_text(encoding="utf-8"))
+    return [p["name"] for p in d.get("skaters", []) + d.get("goalies", []) if " " in p["name"]]
+
+
+def club_news():
+    page = fetch(BASE + "/news/newsroom/zsc-lions/")
+    items = []
+    for card in re.split(r'<div class="c-card c-card--news', page)[1:]:
+        date = first(r'datetime="([\d-]+)"', card)
+        tags = [clean(x) for x in re.findall(r'href="/news/newsroom/[^"]*"><span>([^<]*)</span>', card)]
+        title = clean(first(r'c-card__link" title="([^"]*)"', card))
+        href = first(r'c-card__link" title="[^"]*" href="([^"]+)"', card)
+        if not (date and title and href) or "ZSC Lions" not in tags or CLUB_SKIP & set(tags):
             continue
-        seen.add(url)
-        items.append({"date": date, "category": clean(cat), "title": clean(title), "url": url})
-        if len(items) >= limit:
-            break
+        cat = next((t for t in tags if t not in {"ZSC Lions", "Artikel", "Matchbilder"} and not re.match(r"\d{4}/\d{2}", t)), "News")
+        items.append({"date": date, "title": title, "url": abs_url(href), "source": "ZSC Lions", "category": cat})
     return items
+
+
+def league_news(names):
+    xml = fetch("https://www.nationalleague.ch/rss-feed/")
+    items = []
+    for it in re.findall(r"<item>(.*?)</item>", xml, re.S)[:150]:
+        def tag(k):
+            v = first(rf"<{k}>(.*?)</{k}>", it)
+            return clean(re.sub(r"<!\[CDATA\[|\]\]>", "", v))
+        title, link, desc = tag("title"), tag("link"), strip_tags(html.unescape(tag("description")))
+        text = f"{title} {desc}"
+        if not (ZSC_RE.search(text) or any(n in text for n in names)):
+            continue
+        try:
+            date = datetime.strptime(tag("pubDate")[:25].strip(), "%a, %d %b %Y %H:%M:%S").date().isoformat()
+        except ValueError:
+            continue
+        if (datetime.now().date() - datetime.fromisoformat(date).date()).days > 120:
+            continue
+        cat = "Disziplinar" if DISCIPLINE_RE.search(title) else "Liga"
+        items.append({"date": date, "title": title, "url": link, "source": "National League", "category": cat})
+    return items
+
+
+def srf_news(names):
+    page = fetch("https://www.srf.ch/sport/eishockey/national-league")
+    items = []
+    for a in re.findall(r'<a href="(/sport/eishockey/[^"]+)"\s+class="teaser[^"]*"([^>]*)>(.*?)</a>', page, re.S):
+        href, attrs, body = a
+        title = clean(html.unescape(first(r'data-title="([^"]*)"', attrs)))
+        date = first(r'data-date-published="(\d{4}-\d{2}-\d{2})', attrs)
+        kicker = clean(first(r'teaser__kicker-text">(.*?)</span>', body))
+        text = f"{kicker} {title}"
+        if not title or not date or not (ZSC_RE.search(text) or re.search(r"\bLions\b", text) or "zsc" in href):
+            continue
+        items.append({"date": date, "title": title, "url": "https://www.srf.ch" + href, "source": "SRF Sport", "category": "Bericht"})
+    return items
+
+
+def get_news(limit=40):
+    names = roster_names()
+    items, failed = [], []
+    for name, fn in [("club", club_news), ("league", lambda: league_news(names)), ("srf", lambda: srf_news(names))]:
+        try:
+            items += fn()
+        except Exception as e:  # eine ausgefallene Quelle soll die anderen nicht blockieren
+            failed.append(name)
+            print(f"News-Quelle {name} fehlgeschlagen: {e}", file=sys.stderr)
+    if len(failed) == 3:
+        raise RuntimeError("alle News-Quellen fehlgeschlagen")
+    seen, out = set(), []
+    for it in sorted(items, key=lambda x: x["date"], reverse=True):
+        if it["url"] in seen:
+            continue
+        seen.add(it["url"])
+        out.append(it)
+    return out[:limit]
 
 
 # ---------- Spiel-Details (Tore, Strafen, Statistik) ----------

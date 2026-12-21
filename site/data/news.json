@@ -1,68 +1,170 @@
 [
  {
   "date": "2026-12-21",
-  "category": "Vorberichte",
   "title": "Letzte Chancen auf Punkte",
-  "url": "https://www.zsclions.ch/news/artikel/letzte-chancen-auf-punkte/"
- },
- {
-  "date": "2026-12-21",
-  "category": "Fun",
-  "title": "Your ultimate ZSC-Player: Rudolfs Balcers",
-  "url": "https://www.zsclions.ch/news/artikel/your-ultimate-zsc-player-rudolfs-balcers/"
- },
- {
-  "date": "2026-12-21",
-  "category": "Frauen",
-  "title": "ZSC Family-Day powered by ewz",
-  "url": "https://www.zsclions.ch/news/artikel/zsc-family-day-powered-by-ewz/"
- },
- {
-  "date": "2026-12-19",
-  "category": "TV",
-  "title": "Highlights vs. Ambri",
-  "url": "https://www.zsclions.ch/news/artikel/highlights-vs-ambri19122026/"
- },
- {
-  "date": "2026-12-19",
-  "category": "Matchberichte",
-  "title": "Unfassbares Drama in der Leventina",
-  "url": "https://www.zsclions.ch/news/artikel/in-der-leventina-nichts-neues/"
- },
- {
-  "date": "2026-12-18",
-  "category": "TV",
-  "title": "Interview vs. Bern",
-  "url": "https://www.zsclions.ch/news/artikel/interview-vs-bern18122026/"
- },
- {
-  "date": "2026-12-18",
-  "category": "Matchberichte",
-  "title": "Zürcher geben Sieg aus der Hand",
-  "url": "https://www.zsclions.ch/news/artikel/zuercher-geben-sieg-aus-der-hand/"
- },
- {
-  "date": "2026-12-18",
-  "category": "TV",
-  "title": "Highlights vs. Bern",
-  "url": "https://www.zsclions.ch/news/artikel/highlights-vs-bern18122026/"
- },
- {
-  "date": "2026-12-21",
-  "category": "2026/27",
-  "title": "Zwei Löwinnen im WM-Aufgebot der U18",
-  "url": "https://www.zsclions.ch/news/artikel/zwei-loewinnen-im-wm-aufgebot-der-u18/"
+  "url": "https://www.zsclions.ch/news/artikel/letzte-chancen-auf-punkte/",
+  "source": "ZSC Lions",
+  "category": "Vorberichte"
  },
  {
   "date": "2026-12-20",
-  "category": "Matchberichte",
-  "title": "ZSC Lions Frauen verlieren gegen Meister Zug",
-  "url": "https://www.zsclions.ch/news/artikel/zsc-lions-frauen-verlieren-gegen-meister-zug/"
+  "title": "Ambri schreibt mit Spektakel-Aufholjagd Geschichte",
+  "url": "https://www.srf.ch/sport/eishockey/national-league/6-5-n-v-gegen-zsc-lions-ambri-schreibt-mit-spektakel-aufholjagd-geschichte",
+  "source": "SRF Sport",
+  "category": "Bericht"
  },
  {
   "date": "2026-12-19",
-  "category": "Matchberichte",
-  "title": "ZSC Lions Frauen stehen im Cup-Halbfinal",
-  "url": "https://www.zsclions.ch/news/artikel/zsc-lions-frauen-stehen-im-cup-halbfinal/"
+  "title": "Unfassbares Drama in der Leventina",
+  "url": "https://www.zsclions.ch/news/artikel/in-der-leventina-nichts-neues/",
+  "source": "ZSC Lions",
+  "category": "Matchberichte"
+ },
+ {
+  "date": "2026-12-19",
+  "title": "Zug stoppt die Tigers – ZSC gibt 5:2-Vorsprung preis",
+  "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-samstag-zug-stoppt-die-tigers-zsc-gibt-5-2-vorsprung-preis",
+  "source": "SRF Sport",
+  "category": "Bericht"
+ },
+ {
+  "date": "2026-12-18",
+  "title": "Zürcher geben Sieg aus der Hand",
+  "url": "https://www.zsclions.ch/news/artikel/zuercher-geben-sieg-aus-der-hand/",
+  "source": "ZSC Lions",
+  "category": "Matchberichte"
+ },
+ {
+  "date": "2026-12-18",
+  "title": "Bern zwingt auch ZSC in die Knie – Lugano schlägt Zug",
+  "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-freitag-bern-zwingt-auch-zsc-in-die-knie-lugano-schlaegt-zug",
+  "source": "SRF Sport",
+  "category": "Bericht"
+ },
+ {
+  "date": "2026-12-17",
+  "title": "Zurück zum Siegen finden",
+  "url": "https://www.zsclions.ch/news/artikel/zurueck-zum-siegen-finden/",
+  "source": "ZSC Lions",
+  "category": "Vorberichte"
+ },
+ {
+  "date": "2026-12-17",
+  "title": "Fabio Schwarz wird neuer Headcoach der U17-/U18-Nati",
+  "url": "https://www.zsclions.ch/news/artikel/fabio-schwarz-wird-neuer-headcoach-der-u17-u18-nationalmannschaft/",
+  "source": "ZSC Lions",
+  "category": "Medienmitteilungen"
+ },
+ {
+  "date": "2026-12-17",
+  "title": "Eine Spielsperre und Busse gegen Denis Malgin",
+  "url": "https://www.nationalleague.ch/news/eine-spielsperre-und-busse-gegen-denis-malgin/",
+  "source": "National League",
+  "category": "Disziplinar"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Solider Auftritt wird nicht belohnt",
+  "url": "https://www.zsclions.ch/news/artikel/solider-auftritt-wird-nicht-belohnt/",
+  "source": "ZSC Lions",
+  "category": "Matchberichte"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Langnauer Festspiele in Davos – ZSC verliert erneut",
+  "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-mittwoch-langnauer-festspiele-in-davos-zsc-verliert-erneut",
+  "source": "SRF Sport",
+  "category": "Bericht"
+ },
+ {
+  "date": "2026-12-06",
+  "title": "Eine Spielsperre und Busse gegen Willy Riedi",
+  "url": "https://www.nationalleague.ch/news/eine-spielsperre-und-busse-gegen-willy-riedi/",
+  "source": "National League",
+  "category": "Disziplinar"
+ },
+ {
+  "date": "2026-12-06",
+  "title": "Davos fügt dem ZSC die 1. Auswärtspleite zu – Kloten neu Letzter",
+  "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-sonntag-davos-fuegt-dem-zsc-die-1-auswaertspleite-zu-kloten-neu-letzter",
+  "source": "SRF Sport",
+  "category": "Bericht"
+ },
+ {
+  "date": "2026-12-05",
+  "title": "Seltene Niederlage für die Lions – Davos weiter in der Krise",
+  "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-samstag-seltene-niederlage-fuer-die-lions-davos-weiter-in-der-krise",
+  "source": "SRF Sport",
+  "category": "Bericht"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "ZSC müht sich gegen Ajoie zum Sieg – Davoser Tief hält an",
+  "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-sonntag-zsc-mueht-sich-gegen-ajoie-zum-sieg-davoser-tief-haelt-an",
+  "source": "SRF Sport",
+  "category": "Bericht"
+ },
+ {
+  "date": "2026-11-27",
+  "title": "Lausanne beendet SCB-Siegesserie – ZSC zittert sich zum Sieg",
+  "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-freitag-lausanne-beendet-scb-siegesserie-zsc-zittert-sich-zum-sieg",
+  "source": "SRF Sport",
+  "category": "Bericht"
+ },
+ {
+  "date": "2026-11-27",
+  "title": "Nach 19 Jahren: Geering und der ZSC gehen getrennte Wege",
+  "url": "https://www.srf.ch/sport/eishockey/national-league/keine-vertragsverlaengerung-nach-19-jahren-geering-und-der-zsc-gehen-getrennte-wege",
+  "source": "SRF Sport",
+  "category": "Bericht"
+ },
+ {
+  "date": "2026-11-19",
+  "title": "Vom 0:2 zum 5:2: Lions glückt Reaktion in Lausanne",
+  "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-donnerstag-vom-0-2-zum-5-2-lions-glueckt-reaktion-in-lausanne",
+  "source": "SRF Sport",
+  "category": "Bericht"
+ },
+ {
+  "date": "2026-11-14",
+  "title": "4 Tore im Schlussdrittel: Zug fügt dem ZSC die 2. Niederlage zu",
+  "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-samstag-4-tore-im-schlussdrittel-zug-fuegt-dem-zsc-die-2-niederlage-zu",
+  "source": "SRF Sport",
+  "category": "Bericht"
+ },
+ {
+  "date": "2026-11-12",
+  "title": "4:3 n.P. in Biel: Lions zeigen Moral und Nervenstärke",
+  "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-donnerstag-4-3-n-p-in-biel-lions-zeigen-moral-und-nervenstaerke",
+  "source": "SRF Sport",
+  "category": "Bericht"
+ },
+ {
+  "date": "2026-10-31",
+  "title": "Ambri und ZSC feiern Derbysiege – Zug kantert Bern nieder",
+  "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-samstag-ambri-und-zsc-feiern-derbysiege-zug-kantert-bern-nieder",
+  "source": "SRF Sport",
+  "category": "Bericht"
+ },
+ {
+  "date": "2026-10-30",
+  "title": "Zug mit nächstem Heimsieg – ZSC im Shootout erfolgreich",
+  "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-freitag-zug-mit-naechstem-heimsieg-zsc-im-shootout-erfolgreich",
+  "source": "SRF Sport",
+  "category": "Bericht"
+ },
+ {
+  "date": "2026-10-27",
+  "title": "ZSC weiter eine Klasse für sich – Tigers deklassieren Lausanne",
+  "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-dienstag-zsc-weiter-eine-klasse-fuer-sich-tigers-deklassieren-lausanne",
+  "source": "SRF Sport",
+  "category": "Bericht"
+ },
+ {
+  "date": "2026-10-25",
+  "title": "SCB siegt dank Merelä – ZSC Lions legen los wie die Feuerwehr",
+  "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-sonntag-scb-siegt-dank-merelae-zsc-lions-legen-los-wie-die-feuerwehr",
+  "source": "SRF Sport",
+  "category": "Bericht"
  }
 ]

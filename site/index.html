@@ -179,7 +179,12 @@
       <div class="wrap">
         <div class="section__head">
           <h2>News</h2>
-          <p class="muted">Schlagzeilen vom Club. Ein Klick öffnet den Originalartikel.</p>
+          <div class="tabs" role="tablist">
+            <button role="tab" aria-selected="true" data-news="alle">Alle</button>
+            <button role="tab" aria-selected="false" data-news="ZSC Lions">Club</button>
+            <button role="tab" aria-selected="false" data-news="National League">Liga & Strafen</button>
+            <button role="tab" aria-selected="false" data-news="SRF Sport">SRF Sport</button>
+          </div>
         </div>
         <ul class="news" id="news-list"></ul>
       </div>
@@ -209,8 +214,7 @@
   <footer class="footer">
     <div class="wrap">
       <img class="footer__logo" src="logo-dark.svg" alt="Züri 1930" width="92" height="70">
-      <p><strong>Inoffizielle Fanseite, nicht mit den ZSC Lions verbunden.</strong> Daten und Schlagzeilen stammen von
-        <a href="https://www.zsclions.ch" rel="noopener">zsclions.ch</a>.</p>
+      <p><strong>Inoffizielle Fanseite, nicht mit den ZSC Lions verbunden.</strong> Daten von <a href="https://www.zsclions.ch" rel="noopener">zsclions.ch</a>. News verlinkt auf die Originalquellen: <a href="https://www.zsclions.ch" rel="noopener">zsclions.ch</a>, <a href="https://www.nationalleague.ch" rel="noopener">nationalleague.ch</a> und <a href="https://www.srf.ch/sport" rel="noopener">srf.ch</a>.</p>
       <p class="muted">Zuletzt aktualisiert: <span id="updated">–</span></p>
     </div>
   </footer>

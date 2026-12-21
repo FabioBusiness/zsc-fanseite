@@ -356,3 +356,14 @@ tr:last-child td { border-bottom: 0; }
 .gd-legend .gd-side--r { justify-content: flex-start; flex-direction: row-reverse; text-align: right; }
 .gd-legend .gd-side:not(.is-zsc) { color: inherit; }
 .gd-legend .logo { width: 36px; height: 36px; padding: 3px; }
+
+/* News-Quellen */
+.news__meta { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.src { display: inline-block; padding: 2px 8px; border-radius: 99px; font-size: 0.72rem; font-weight: 700; color: #fff; background: var(--muted); text-transform: none; letter-spacing: 0; }
+.src--club { background: var(--blue); }
+.src--nl { background: #111; }
+.src--srf { background: #af001e; }
+.news__flag { font-size: 0.72rem; font-weight: 700; color: var(--red); border: 1px solid var(--red); border-radius: 99px; padding: 1px 8px; }
+.news__src { font-size: 0.8rem; color: var(--muted); font-weight: 600; }
+.news li:first-child .news__src { color: #b4bcc8; }
+.news li:first-child .src--nl { background: #fff; color: #111; }
