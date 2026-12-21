@@ -403,14 +403,18 @@ let firstView = true;
 
 function applyView(view) {
   document.querySelectorAll(".view").forEach((v) => (v.hidden = v.dataset.view !== view));
-  document.querySelectorAll("[data-nav]").forEach((a) => a.setAttribute("aria-current", a.dataset.nav === (view === "spiel" ? "spiele" : view) ? "page" : "false"));
+  const navOf = { spiel: "spiele", station: "club" };
+  document.querySelectorAll("[data-nav]").forEach((a) => a.setAttribute("aria-current", a.dataset.nav === (navOf[view] || view) ? "page" : "false"));
+  if (view === "club") requestAnimationFrame(() => window.dispatchEvent(new Event("roadresize")));
   window.scrollTo({ top: 0, behavior: "instant" });
 }
 
 function showView() {
   const id = location.hash.slice(1);
   const isGame = id.startsWith("spiel-");
-  const view = isGame ? "spiel" : VIEWS.includes(id) ? id : "start";
+  const isStation = id.startsWith("zsc-");
+  const view = isGame ? "spiel" : isStation ? "station" : VIEWS.includes(id) ? id : "start";
+  if (isStation) showStation(+id.slice(4));
   if (isGame && state.games.length) {
     showGame(id.slice(6));
     document.querySelectorAll("[data-gd]").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.gd === "verlauf")));
@@ -733,40 +737,105 @@ const HISTORY = [
 ];
 const KIND_LABEL = { title: "Meistertitel", cup: "Internationaler Titel", arena: "Stadion", club: "Club", now: "Heute" };
 
+const TROPHY = `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.3A5 5 0 0 1 13 14.9V17h3v2H8v-2h3v-2.1A5 5 0 0 1 8.3 12H8a4 4 0 0 1-4-4V5h3V3Zm0 4H6v1a2 2 0 0 0 1.2 1.8A5 5 0 0 1 7 9V7Zm10 0v2c0 .3 0 .5-.1.8A2 2 0 0 0 18 8V7h-1ZM6 20h12v2H6v-2Z"/></svg>`;
+const isTrophy = (e) => e.kind === "title" || e.kind === "cup";
+
+// Geschwungene Strasse mit Lichtstrahl, der beim Scrollen nach unten wandert
 function renderHistory() {
-  const line = $("#history-line");
-  if (!line) return;
-  line.innerHTML = HISTORY.map((e, i) => `
-    <li class="tl__item tl--${e.kind}">
-      <span class="tl__year">${esc(e.year)}</span>
-      <span class="tl__dot" aria-hidden="true"></span>
-      <div class="tl__card">
-        <button type="button" class="tl__head" aria-expanded="false" aria-controls="tl-${i}">
-          <span class="tl__kind">${esc(KIND_LABEL[e.kind])}</span>
-          <strong class="tl__title">${esc(e.title)}</strong>
-          <span class="tl__short">${esc(e.short)}</span>
-        </button>
-        <div class="tl__more" id="tl-${i}"><div>
-          <p>${esc(e.text)}</p>
-          ${e.link ? `<a class="tl__link" href="${e.link[0]}">${esc(e.link[1])} →</a>` : ""}
-        </div></div>
-      </div>
+  const road = $("#road"), stops = $("#history-line"), tip = $("#road-tip");
+  if (!road || !stops) return;
+  const svg = $("#road-svg"), base = $("#road-base"), lane = $("#road-lane"), glow = $("#road-glow"), beam = $("#road-beam"), head = $("#road-head");
+  const GAP = 170, TOP = 90;
+  stops.innerHTML = HISTORY.map((e, i) => `
+    <li class="stop stop--${e.kind} ${i % 2 ? "stop--r" : "stop--l"}" data-i="${i}">
+      <a class="stop__node" href="#zsc-${i}" aria-label="${esc(e.year)}: ${esc(e.title)}">${isTrophy(e) ? `<span class="stop__cup">${TROPHY}</span>` : `<span class="stop__dot"></span>`}</a>
+      <a class="stop__label" href="#zsc-${i}" tabindex="-1"><span class="stop__year">${esc(e.year)}</span><span class="stop__title">${esc(e.title)}</span></a>
     </li>`).join("");
-  line.addEventListener("click", (ev) => {
-    const b = ev.target.closest(".tl__head"); if (!b) return;
-    const open = b.getAttribute("aria-expanded") !== "true";
-    b.setAttribute("aria-expanded", String(open));
-    b.closest(".tl__item").classList.toggle("is-open", open);
-  });
-  // Stationen erscheinen beim Scrollen
-  if ("IntersectionObserver" in window) {
-    const io = new IntersectionObserver((ents) => ents.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("is-seen"); io.unobserve(en.target); } }), { rootMargin: "0px 0px -8% 0px" });
-    line.querySelectorAll(".tl__item").forEach((li) => { li.classList.add("tl--reveal"); io.observe(li); });
+  let pts = [], len = 0;
+  const layout = () => {
+    const w = road.clientWidth;
+    if (!w) return;
+    // Auf schmalen Bildschirmen schlängelt sich die Strasse am linken Rand, die Texte stehen rechts
+    const narrow = w < 700;
+    road.classList.toggle("road--narrow", narrow);
+    const amp = narrow ? 22 : Math.min(w * 0.22, 260), cx = narrow ? 52 : w / 2;
+    pts = HISTORY.map((_, i) => ({ x: cx + (i % 2 ? amp : -amp) * (i === 0 ? 0.0 : 1), y: TOP + i * GAP }));
+    const h = TOP * 2 + (HISTORY.length - 1) * GAP;
+    road.style.height = h + "px";
+    svg.setAttribute("viewBox", `0 0 ${w} ${h}`); svg.setAttribute("width", w); svg.setAttribute("height", h);
+    $("#beam-grad").setAttribute("y2", h);
+    // weiche Kurve durch alle Stationen
+    let d = `M ${cx} 0 C ${cx} ${TOP * 0.6}, ${pts[0].x} ${pts[0].y - TOP * 0.4}, ${pts[0].x} ${pts[0].y}`;
+    for (let i = 1; i < pts.length; i++) {
+      const p0 = pts[i - 1], p1 = pts[i], my = (p1.y - p0.y) * 0.55;
+      d += ` C ${p0.x} ${p0.y + my}, ${p1.x} ${p1.y - my}, ${p1.x} ${p1.y}`;
+    }
+    const last = pts[pts.length - 1];
+    d += ` C ${last.x} ${last.y + TOP * 0.5}, ${cx} ${h - TOP * 0.5}, ${cx} ${h}`;
+    [base, lane, glow, beam].forEach((p) => p.setAttribute("d", d));
+    len = beam.getTotalLength();
+    [glow, beam].forEach((p) => { p.style.strokeDasharray = `${len} ${len}`; });
+    stops.querySelectorAll(".stop").forEach((li, i) => { li.style.left = pts[i].x + "px"; li.style.top = pts[i].y + "px"; });
+    onScroll();
+  };
+  // Wie weit der Strahl reicht: bis zur Bildschirmmitte
+  const lenAtY = (y) => { let lo = 0, hi = len; for (let k = 0; k < 18; k++) { const m = (lo + hi) / 2; if (beam.getPointAtLength(m).y < y) lo = m; else hi = m; } return lo; };
+  function onScroll() {
+    if (!len || road.closest(".view").hidden) return;
+    const r = road.getBoundingClientRect();
+    const y = Math.max(0, Math.min(r.height, innerHeight * 0.6 - r.top));
+    const l = lenAtY(y);
+    [glow, beam].forEach((p) => { p.style.strokeDashoffset = len - l; });
+    const pt = beam.getPointAtLength(l);
+    head.setAttribute("cx", pt.x); head.setAttribute("cy", pt.y); head.style.opacity = l > 2 ? 1 : 0;
+    stops.querySelectorAll(".stop").forEach((li, i) => li.classList.toggle("is-lit", pts[i] && pts[i].y <= y + 4));
   }
+  addEventListener("scroll", onScroll, { passive: true });
+  addEventListener("roadresize", layout);
+  new ResizeObserver(layout).observe(road);
+  layout();
+  // Vorschau beim Darüberfahren
+  const showTip = (li) => {
+    const e = HISTORY[+li.dataset.i];
+    tip.innerHTML = `<p class="kicker">${esc(KIND_LABEL[e.kind])} · ${esc(e.year)}</p><b>${esc(e.title)}</b><p>${esc(e.short)}</p><span class="road__more">Klick für die ganze Geschichte →</span>`;
+    tip.className = `road__tip tip--${e.kind} ${li.classList.contains("stop--r") ? "tip--l" : "tip--r"}`;
+    tip.style.left = li.style.left; tip.style.top = li.style.top;
+    tip.hidden = false;
+  };
+  stops.addEventListener("pointerover", (ev) => { const li = ev.target.closest(".stop"); if (li && ev.pointerType === "mouse") showTip(li); });
+  stops.addEventListener("pointerout", (ev) => { const li = ev.target.closest(".stop"); if (li && !li.contains(ev.relatedTarget)) tip.hidden = true; });
+  stops.addEventListener("focusin", (ev) => { const li = ev.target.closest(".stop"); if (li) showTip(li); });
+  stops.addEventListener("focusout", () => (tip.hidden = true));
+}
+
+// Detailseite einer Station
+function showStation(i) {
+  const e = HISTORY[i];
+  if (!e) { location.hash = "#club"; return; }
+  const prev = HISTORY[i - 1], next = HISTORY[i + 1];
+  $("#station-hero").className = `club-hero station-hero station--${e.kind}`;
+  $("#station-hero").innerHTML = `
+    <div class="wrap station-hero__in">
+      ${isTrophy(e) ? `<span class="station-hero__cup">${TROPHY}</span>` : ""}
+      <p class="kicker">${esc(KIND_LABEL[e.kind])}</p>
+      <p class="station-hero__year">${esc(e.year)}</p>
+      <h2>${esc(e.title)}</h2>
+      <p class="club-hero__lead">${esc(e.short)}</p>
+    </div>`;
+  $("#station-body").innerHTML = `
+    <a class="gd-back" href="#club">Zum Zeitstrahl</a>
+    <p class="station-text">${esc(e.text)}</p>
+    ${e.link ? `<a class="tl__link" href="${e.link[0]}">${esc(e.link[1])} →</a>` : ""}
+    <nav class="station-nav" aria-label="Weitere Stationen">
+      ${prev ? `<a class="station-nav__card" href="#zsc-${i - 1}"><span>‹ Früher</span><b>${esc(prev.year)} · ${esc(prev.title)}</b></a>` : "<span></span>"}
+      ${next ? `<a class="station-nav__card station-nav__card--next" href="#zsc-${i + 1}"><span>Später ›</span><b>${esc(next.year)} · ${esc(next.title)}</b></a>` : ""}
+    </nav>`;
 }
 
 async function main() {
-  applyView(location.hash.startsWith("#spiel-") ? "spiel" : VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : "start");
+  const h0 = location.hash.slice(1);
+  if (h0.startsWith("zsc-")) showStation(+h0.slice(4));
+  applyView(h0.startsWith("spiel-") ? "spiel" : h0.startsWith("zsc-") ? "station" : VIEWS.includes(h0) ? h0 : "start");
   firstView = false;
   addEventListener("hashchange", showView);
   setupIce();

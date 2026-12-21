@@ -193,16 +193,38 @@
       </div>
     </section>
 
-    <section class="section view" data-view="club">
-      <div class="wrap">
-        <div class="section__head">
+    <section class="view club-view" data-view="club">
+      <div class="club-hero">
+        <div class="wrap">
+          <p class="kicker">Seit 1930</p>
           <h2>Über den ZSC</h2>
-          <p class="muted">Von der Gründung 1930 bis heute. Klick auf eine Station für die ganze Geschichte.</p>
+          <p class="club-hero__lead">Von der Gründung auf der Dolder bis zur Swiss Life Arena. Scroll den Weg hinunter, fahr über eine Station für eine Vorschau und klick für die ganze Geschichte.</p>
+          <p class="history__legend"><span class="lg lg--title">Meistertitel</span><span class="lg lg--cup">Internationaler Titel</span><span class="lg lg--club">Club</span><span class="lg lg--arena">Stadion</span></p>
         </div>
-        <p class="history__legend"><span class="lg lg--title">Meistertitel</span><span class="lg lg--cup">Internationaler Titel</span><span class="lg lg--club">Club</span><span class="lg lg--arena">Stadion</span></p>
-        <ol class="tl" id="history-line"></ol>
-        <p class="history__src muted">Quellen: <a href="https://de.wikipedia.org/wiki/ZSC_Lions" target="_blank" rel="noopener">Wikipedia</a>, <a href="https://www.zsclions.ch" target="_blank" rel="noopener">zsclions.ch</a>, <a href="https://www.srf.ch/sport/eishockey" target="_blank" rel="noopener">SRF Sport</a>.</p>
       </div>
+      <div class="road" id="road">
+        <svg class="road__svg" id="road-svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="beam-grad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1000">
+              <stop offset="0" stop-color="#2a6ebb"/><stop offset="1" stop-color="#e3242b"/>
+            </linearGradient>
+            <filter id="beam-glow" x="-50%" y="-10%" width="200%" height="120%"><feGaussianBlur stdDeviation="7"/></filter>
+          </defs>
+          <path class="road__base" id="road-base"/>
+          <path class="road__lane" id="road-lane"/>
+          <path class="road__glow" id="road-glow" stroke="url(#beam-grad)" filter="url(#beam-glow)"/>
+          <path class="road__beam" id="road-beam" stroke="url(#beam-grad)"/>
+          <circle class="road__head" id="road-head" r="7"/>
+        </svg>
+        <ol class="road__stops" id="history-line"></ol>
+        <div class="road__tip" id="road-tip" role="tooltip" hidden></div>
+      </div>
+      <div class="wrap"><p class="history__src">Quellen: <a href="https://de.wikipedia.org/wiki/ZSC_Lions" target="_blank" rel="noopener">Wikipedia</a>, <a href="https://www.zsclions.ch" target="_blank" rel="noopener">zsclions.ch</a>, <a href="https://www.srf.ch/sport/eishockey" target="_blank" rel="noopener">SRF Sport</a>.</p></div>
+    </section>
+
+    <section class="view club-view" data-view="station">
+      <div class="club-hero station-hero" id="station-hero"></div>
+      <div class="wrap station-body" id="station-body"></div>
     </section>
 
     <section class="section view" data-view="community">
