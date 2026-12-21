@@ -62,17 +62,17 @@
  {
   "rank": 5,
   "team": "SCL Tigers",
-  "gp": 32,
+  "gp": 33,
   "pts": 51,
-  "diff": 21,
+  "diff": 19,
   "w": 15,
   "otw": 0,
   "sow": 1,
   "sol": 0,
   "otl": 4,
-  "l": 12,
-  "gf": 109,
-  "ga": 88
+  "l": 13,
+  "gf": 110,
+  "ga": 91
  },
  {
   "rank": 6,
@@ -121,6 +121,21 @@
  },
  {
   "rank": 9,
+  "team": "Fribourg-Gottéron",
+  "gp": 30,
+  "pts": 43,
+  "diff": 14,
+  "w": 12,
+  "otw": 1,
+  "sow": 1,
+  "sol": 2,
+  "otl": 1,
+  "l": 13,
+  "gf": 87,
+  "ga": 73
+ },
+ {
+  "rank": 10,
   "team": "HC Ajoie",
   "gp": 31,
   "pts": 42,
@@ -133,21 +148,6 @@
   "l": 13,
   "gf": 96,
   "ga": 104
- },
- {
-  "rank": 10,
-  "team": "Fribourg-Gottéron",
-  "gp": 29,
-  "pts": 40,
-  "diff": 12,
-  "w": 11,
-  "otw": 1,
-  "sow": 1,
-  "sol": 2,
-  "otl": 1,
-  "l": 13,
-  "gf": 84,
-  "ga": 72
  },
  {
   "rank": 11,

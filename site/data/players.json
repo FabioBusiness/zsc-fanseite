@@ -66,7 +66,7 @@
    "pim": 16,
    "plusMinus": 7,
    "sog": 63,
-   "toi": "17:44"
+   "toi": "17:45"
   },
   {
    "nr": "44",
@@ -78,7 +78,7 @@
    "pim": 28,
    "plusMinus": 14,
    "sog": 66,
-   "toi": "21:31"
+   "toi": "21:33"
   },
   {
    "nr": "27",
@@ -114,7 +114,7 @@
    "pim": 4,
    "plusMinus": 1,
    "sog": 52,
-   "toi": "17:01"
+   "toi": "17:02"
   },
   {
    "nr": "6",
@@ -261,18 +261,6 @@
    "toi": "12:07"
   },
   {
-   "nr": "84",
-   "name": "Nino Niedermann",
-   "gp": 6,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 2,
-   "plusMinus": 0,
-   "sog": 1,
-   "toi": "04:14"
-  },
-  {
    "nr": "86",
    "name": "Victor Oejdemark",
    "gp": 1,
@@ -294,7 +282,7 @@
    "pim": 0,
    "plusMinus": 0,
    "sog": 0,
-   "toi": "06:35"
+   "toi": "06:23"
   },
   {
    "nr": "80",
@@ -319,6 +307,18 @@
    "plusMinus": -2,
    "sog": 4,
    "toi": "08:23"
+  },
+  {
+   "nr": "84",
+   "name": "Nino Niedermann",
+   "gp": 6,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pim": 2,
+   "plusMinus": 0,
+   "sog": 1,
+   "toi": "04:14"
   }
  ],
  "goalies": [
