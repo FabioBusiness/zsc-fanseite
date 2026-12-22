@@ -262,30 +262,6 @@
   },
   {
    "nr": "86",
-   "name": "Noah Greuter",
-   "gp": 7,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 2,
-   "plusMinus": -2,
-   "sog": 4,
-   "toi": "08:23"
-  },
-  {
-   "nr": "84",
-   "name": "Nino Niedermann",
-   "gp": 6,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 2,
-   "plusMinus": 0,
-   "sog": 1,
-   "toi": "04:14"
-  },
-  {
-   "nr": "86",
    "name": "Victor Oejdemark",
    "gp": 1,
    "g": 0,
@@ -319,6 +295,30 @@
    "plusMinus": 0,
    "sog": 3,
    "toi": "11:09"
+  },
+  {
+   "nr": "86",
+   "name": "Noah Greuter",
+   "gp": 7,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pim": 2,
+   "plusMinus": -2,
+   "sog": 4,
+   "toi": "08:23"
+  },
+  {
+   "nr": "84",
+   "name": "Nino Niedermann",
+   "gp": 6,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pim": 2,
+   "plusMinus": 0,
+   "sog": 1,
+   "toi": "04:14"
   }
  ],
  "goalies": [
