@@ -1,0 +1,272 @@
+{
+ "events": [
+  {
+   "time": "07:27",
+   "period": "1",
+   "team": "guest",
+   "player": "Hofer",
+   "type": "goal",
+   "score": "0:1",
+   "assists": [
+    "Andersson",
+    "Stampfli"
+   ]
+  },
+  {
+   "time": "08:00",
+   "period": "1",
+   "team": "home",
+   "player": "Sigrist",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Cross-Check"
+  },
+  {
+   "time": "08:00",
+   "period": "1",
+   "team": "home",
+   "player": "Sigrist",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "08:00",
+   "period": "1",
+   "team": "guest",
+   "player": "Andersson",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Übertriebene Härte"
+  },
+  {
+   "time": "19:15",
+   "period": "1",
+   "team": "home",
+   "player": "Lehtonen",
+   "type": "goal",
+   "score": "1:1",
+   "assists": [
+    "Balcers",
+    "Knak"
+   ]
+  },
+  {
+   "time": "20:44",
+   "period": "2",
+   "team": "guest",
+   "player": "Iakovenko",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "22:21",
+   "period": "2",
+   "team": "home",
+   "player": "Frödén",
+   "type": "goal",
+   "score": "2:1",
+   "assists": [
+    "Balcers",
+    "Malgin"
+   ]
+  },
+  {
+   "time": "27:26",
+   "period": "2",
+   "team": "guest",
+   "player": "Sylvegard",
+   "type": "goal",
+   "score": "2:2",
+   "assists": [
+    "Rajala"
+   ]
+  },
+  {
+   "time": "30:55",
+   "period": "2",
+   "team": "home",
+   "player": "Malgin",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Cross-Check"
+  },
+  {
+   "time": "34:28",
+   "period": "2",
+   "team": "home",
+   "player": "Grant",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "36:06",
+   "period": "2",
+   "team": "guest",
+   "player": "Andersson",
+   "type": "goal",
+   "score": "2:3",
+   "assists": [
+    "Hofer",
+    "Sylvegard"
+   ]
+  },
+  {
+   "time": "52:41",
+   "period": "3",
+   "team": "guest",
+   "player": "Bärtschi",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Halten"
+  },
+  {
+   "time": "52:47",
+   "period": "3",
+   "team": "home",
+   "player": "Knak",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Haken"
+  },
+  {
+   "time": "58:21",
+   "period": "3",
+   "team": "home",
+   "player": "Hrubec",
+   "type": "goalie",
+   "note": "OUT"
+  },
+  {
+   "time": "59:19",
+   "period": "3",
+   "team": "home",
+   "player": "Knak",
+   "type": "goal",
+   "score": "3:3",
+   "assists": [
+    "Balcers",
+    "Kukan"
+   ]
+  },
+  {
+   "time": "59:19",
+   "period": "3",
+   "team": "home",
+   "player": "Hrubec",
+   "type": "goalie",
+   "note": "IN"
+  },
+  {
+   "time": "61:03",
+   "period": "OT",
+   "team": "guest",
+   "player": "Hofer",
+   "type": "penalty",
+   "minutes": 2,
+   "reason": "Beinstellen"
+  },
+  {
+   "time": "62:22",
+   "period": "OT",
+   "team": "guest",
+   "player": "Rajala",
+   "type": "goal",
+   "score": "3:4",
+   "assists": [
+    "Vermin"
+   ]
+  },
+  {
+   "time": "62:22",
+   "period": "OT",
+   "team": "home",
+   "player": "Balcers",
+   "type": "penalty",
+   "minutes": 10,
+   "reason": "Unsportliches Verhalten"
+  }
+ ],
+ "bestPlayers": [
+  {
+   "nr": "62",
+   "name": "Denis Malgin"
+  }
+ ],
+ "spectators": "12’000",
+ "arena": "Swiss Life Arena",
+ "referees": "Mikko Kaukokari Stefan Fonselius",
+ "linesmen": "Dominik Schlegel Valentin Meusy",
+ "stats": {
+  "sog": [
+   40,
+   20
+  ],
+  "missed": [
+   10,
+   12
+  ],
+  "blocked": [
+   14,
+   25
+  ],
+  "faceoffs": [
+   43,
+   24
+  ],
+  "pim": [
+   20,
+   8
+  ],
+  "ppg": [
+   1,
+   1
+  ],
+  "sogByPeriod": {
+   "labels": [
+    "1P",
+    "2P",
+    "3P",
+    "OT"
+   ],
+   "home": [
+    9,
+    17,
+    13,
+    1
+   ],
+   "guest": [
+    7,
+    7,
+    5,
+    1
+   ]
+  },
+  "foPct": [
+   63.24,
+   36.36
+  ],
+  "ppTime": [
+   "03:02",
+   "05:44"
+  ],
+  "ppOpp": [
+   3,
+   4
+  ],
+  "ppPct": [
+   33.33,
+   25.0
+  ],
+  "pkPct": [
+   75.0,
+   66.67
+  ],
+  "abbr": [
+   "ZSC",
+   "EHCB"
+  ]
+ }
+}

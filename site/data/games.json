@@ -629,20 +629,21 @@
   "hasDetail": true
  },
  {
-  "id": "20271105000238",
-  "detail": "/1-mannschaft/spielplan/detail/20271105000238/",
-  "date": "2027-01-02T19:45",
-  "dateLabel": "SA 02.01.27",
+  "id": "20271105000231",
+  "detail": "/1-mannschaft/spielplan/detail/20271105000231/",
+  "date": "2026-12-23T19:45",
+  "dateLabel": "MI 23.12.26",
   "time": "19:45",
   "league": "NL",
   "home": "ZSC Lions",
-  "guest": "EV Zug",
-  "played": false,
-  "homeScore": null,
-  "guestScore": null,
-  "periods": "",
-  "overtime": false,
-  "shootout": false
+  "guest": "EHC Biel-Bienne",
+  "played": true,
+  "homeScore": 3,
+  "guestScore": 4,
+  "periods": "1:1 / 1:2 / 1:0 / 0:1 / n.V",
+  "overtime": true,
+  "shootout": false,
+  "hasDetail": true
  },
  {
   "id": "20271105000242",
