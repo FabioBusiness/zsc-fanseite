@@ -117,6 +117,18 @@
    "toi": "16:56"
   },
   {
+   "nr": "46",
+   "name": "Dean Kukan",
+   "gp": 31,
+   "g": 3,
+   "a": 10,
+   "pts": 13,
+   "pim": 10,
+   "plusMinus": -2,
+   "sog": 51,
+   "toi": "19:12"
+  },
+  {
    "nr": "6",
    "name": "Yannick Weber",
    "gp": 30,
@@ -127,18 +139,6 @@
    "plusMinus": 21,
    "sog": 44,
    "toi": "18:05"
-  },
-  {
-   "nr": "46",
-   "name": "Dean Kukan",
-   "gp": 31,
-   "g": 3,
-   "a": 9,
-   "pts": 12,
-   "pim": 10,
-   "plusMinus": -2,
-   "sog": 51,
-   "toi": "19:12"
   },
   {
    "nr": "8",
@@ -189,6 +189,18 @@
    "toi": "18:01"
   },
   {
+   "nr": "73",
+   "name": "Kimo Gruber",
+   "gp": 21,
+   "g": 2,
+   "a": 5,
+   "pts": 7,
+   "pim": 6,
+   "plusMinus": 7,
+   "sog": 16,
+   "toi": "09:22"
+  },
+  {
    "nr": "14",
    "name": "Chris Baltisberger",
    "gp": 23,
@@ -199,18 +211,6 @@
    "plusMinus": 1,
    "sog": 14,
    "toi": "04:42"
-  },
-  {
-   "nr": "73",
-   "name": "Kimo Gruber",
-   "gp": 21,
-   "g": 2,
-   "a": 4,
-   "pts": 6,
-   "pim": 6,
-   "plusMinus": 7,
-   "sog": 16,
-   "toi": "09:22"
   },
   {
    "nr": "4",
@@ -261,6 +261,30 @@
    "toi": "12:08"
   },
   {
+   "nr": "80",
+   "name": "Lionel Dedial",
+   "gp": 2,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pim": 0,
+   "plusMinus": 0,
+   "sog": 3,
+   "toi": "11:09"
+  },
+  {
+   "nr": "86",
+   "name": "Noah Greuter",
+   "gp": 8,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pim": 2,
+   "plusMinus": -2,
+   "sog": 5,
+   "toi": "08:29"
+  },
+  {
    "nr": "84",
    "name": "Nino Niedermann",
    "gp": 7,
@@ -295,30 +319,6 @@
    "plusMinus": -1,
    "sog": 0,
    "toi": "06:23"
-  },
-  {
-   "nr": "80",
-   "name": "Lionel Dedial",
-   "gp": 2,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 0,
-   "plusMinus": 0,
-   "sog": 3,
-   "toi": "11:09"
-  },
-  {
-   "nr": "86",
-   "name": "Noah Greuter",
-   "gp": 8,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 2,
-   "plusMinus": -2,
-   "sog": 5,
-   "toi": "08:29"
   }
  ],
  "goalies": [
