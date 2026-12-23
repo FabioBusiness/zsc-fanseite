@@ -43,7 +43,10 @@
    "player": "Gignac",
    "type": "goal",
    "score": "1:0",
-   "assists": []
+   "assists": [
+    "Hügli",
+    "Lindroth"
+   ]
   },
   {
    "time": "18:26",
@@ -211,7 +214,7 @@
   ],
   "blocked": [
    13,
-   22
+   21
   ],
   "faceoffs": [
    26,
