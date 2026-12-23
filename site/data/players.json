@@ -261,42 +261,6 @@
    "toi": "12:08"
   },
   {
-   "nr": "80",
-   "name": "Lionel Dedial",
-   "gp": 2,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 0,
-   "plusMinus": 0,
-   "sog": 3,
-   "toi": "11:09"
-  },
-  {
-   "nr": "86",
-   "name": "Noah Greuter",
-   "gp": 8,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 2,
-   "plusMinus": -2,
-   "sog": 5,
-   "toi": "08:29"
-  },
-  {
-   "nr": "84",
-   "name": "Nino Niedermann",
-   "gp": 7,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 2,
-   "plusMinus": 0,
-   "sog": 2,
-   "toi": "03:50"
-  },
-  {
    "nr": "86",
    "name": "Victor Oejdemark",
    "gp": 1,
@@ -319,6 +283,42 @@
    "plusMinus": -1,
    "sog": 0,
    "toi": "06:23"
+  },
+  {
+   "nr": "80",
+   "name": "Lionel Dedial",
+   "gp": 2,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pim": 0,
+   "plusMinus": 0,
+   "sog": 3,
+   "toi": "11:09"
+  },
+  {
+   "nr": "19",
+   "name": "Noah Greuter",
+   "gp": 8,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pim": 2,
+   "plusMinus": -2,
+   "sog": 5,
+   "toi": "08:29"
+  },
+  {
+   "nr": "84",
+   "name": "Nino Niedermann",
+   "gp": 7,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pim": 2,
+   "plusMinus": 0,
+   "sog": 2,
+   "toi": "03:50"
   }
  ],
  "goalies": [
