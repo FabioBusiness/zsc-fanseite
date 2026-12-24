@@ -13,8 +13,8 @@
    "name": "Denis Malgin",
    "gp": 31,
    "g": 8,
-   "a": 30,
-   "pts": 38,
+   "a": 29,
+   "pts": 37,
    "pim": 43,
    "plusMinus": 10,
    "sog": 89,
@@ -29,7 +29,7 @@
    "pts": 32,
    "pim": 14,
    "plusMinus": 16,
-   "sog": 78,
+   "sog": 77,
    "toi": "15:25"
   },
   {
@@ -49,11 +49,11 @@
    "name": "Simon Knak",
    "gp": 32,
    "g": 19,
-   "a": 10,
-   "pts": 29,
+   "a": 11,
+   "pts": 30,
    "pim": 9,
    "plusMinus": 7,
-   "sog": 67,
+   "sog": 68,
    "toi": "17:20"
   },
   {
@@ -76,7 +76,7 @@
    "a": 15,
    "pts": 22,
    "pim": 28,
-   "plusMinus": 14,
+   "plusMinus": 13,
    "sog": 71,
    "toi": "21:33"
   },
@@ -124,7 +124,7 @@
    "a": 11,
    "pts": 14,
    "pim": 10,
-   "plusMinus": -2,
+   "plusMinus": -1,
    "sog": 54,
    "toi": "19:18"
   },
@@ -261,30 +261,6 @@
    "toi": "12:13"
   },
   {
-   "nr": "84",
-   "name": "Nino Niedermann",
-   "gp": 8,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 2,
-   "plusMinus": -1,
-   "sog": 2,
-   "toi": "03:23"
-  },
-  {
-   "nr": "86",
-   "name": "Victor Oejdemark",
-   "gp": 1,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 0,
-   "plusMinus": 0,
-   "sog": 0,
-   "toi": "11:59"
-  },
-  {
    "nr": "9",
    "name": "Endo Meier",
    "gp": 1,
@@ -319,6 +295,30 @@
    "plusMinus": -3,
    "sog": 5,
    "toi": "08:04"
+  },
+  {
+   "nr": "84",
+   "name": "Nino Niedermann",
+   "gp": 8,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pim": 2,
+   "plusMinus": -1,
+   "sog": 2,
+   "toi": "03:23"
+  },
+  {
+   "nr": "86",
+   "name": "Victor Oejdemark",
+   "gp": 1,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pim": 0,
+   "plusMinus": 0,
+   "sog": 0,
+   "toi": "11:59"
   }
  ],
  "goalies": [
