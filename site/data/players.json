@@ -261,18 +261,6 @@
    "toi": "12:13"
   },
   {
-   "nr": "19",
-   "name": "Noah Greuter",
-   "gp": 9,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 2,
-   "plusMinus": -3,
-   "sog": 5,
-   "toi": "08:04"
-  },
-  {
    "nr": "84",
    "name": "Nino Niedermann",
    "gp": 8,
@@ -319,6 +307,18 @@
    "plusMinus": 0,
    "sog": 3,
    "toi": "11:09"
+  },
+  {
+   "nr": "86",
+   "name": "Noah Greuter",
+   "gp": 9,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pim": 2,
+   "plusMinus": -3,
+   "sog": 5,
+   "toi": "08:04"
   }
  ],
  "goalies": [
