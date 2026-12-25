@@ -261,30 +261,6 @@
    "toi": "12:13"
   },
   {
-   "nr": "9",
-   "name": "Endo Meier",
-   "gp": 1,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 0,
-   "plusMinus": -1,
-   "sog": 0,
-   "toi": "06:23"
-  },
-  {
-   "nr": "80",
-   "name": "Lionel Dedial",
-   "gp": 2,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 0,
-   "plusMinus": 0,
-   "sog": 3,
-   "toi": "11:09"
-  },
-  {
    "nr": "19",
    "name": "Noah Greuter",
    "gp": 9,
@@ -319,6 +295,30 @@
    "plusMinus": 0,
    "sog": 0,
    "toi": "11:59"
+  },
+  {
+   "nr": "9",
+   "name": "Endo Meier",
+   "gp": 1,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pim": 0,
+   "plusMinus": -1,
+   "sog": 0,
+   "toi": "06:23"
+  },
+  {
+   "nr": "80",
+   "name": "Lionel Dedial",
+   "gp": 2,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pim": 0,
+   "plusMinus": 0,
+   "sog": 3,
+   "toi": "11:09"
   }
  ],
  "goalies": [
