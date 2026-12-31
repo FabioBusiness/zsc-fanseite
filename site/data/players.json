@@ -261,6 +261,30 @@
    "toi": "12:13"
   },
   {
+   "nr": "84",
+   "name": "Nino Niedermann",
+   "gp": 8,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pim": 2,
+   "plusMinus": -1,
+   "sog": 2,
+   "toi": "03:23"
+  },
+  {
+   "nr": "86",
+   "name": "Victor Oejdemark",
+   "gp": 1,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pim": 0,
+   "plusMinus": 0,
+   "sog": 0,
+   "toi": "11:59"
+  },
+  {
    "nr": "9",
    "name": "Endo Meier",
    "gp": 1,
@@ -295,30 +319,6 @@
    "plusMinus": -3,
    "sog": 5,
    "toi": "08:04"
-  },
-  {
-   "nr": "84",
-   "name": "Nino Niedermann",
-   "gp": 8,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 2,
-   "plusMinus": -1,
-   "sog": 2,
-   "toi": "03:23"
-  },
-  {
-   "nr": "86",
-   "name": "Victor Oejdemark",
-   "gp": 1,
-   "g": 0,
-   "a": 0,
-   "pts": 0,
-   "pim": 0,
-   "plusMinus": 0,
-   "sog": 0,
-   "toi": "11:59"
   }
  ],
  "goalies": [
